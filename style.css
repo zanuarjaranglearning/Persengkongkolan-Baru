@@ -447,3 +447,25 @@ button:focus-visible, input:focus-visible, a:focus-visible, .option-item:focus-v
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+
+/* ==========================================================
+   Dukungan Teks Arab (RTL) untuk Mata Pelajaran Bahasa Arab
+   ========================================================== */
+.arabic-text {
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-family: "Amiri", "Traditional Arabic", "Scheherazade New", "Noto Naskh Arabic", serif;
+  font-size: 1.28em;
+  line-height: 1.9;
+  font-weight: 500;
+  display: inline-block;
+}
+.arabic-block {
+  direction: rtl;
+  text-align: right;
+  font-family: "Amiri", "Traditional Arabic", "Scheherazade New", "Noto Naskh Arabic", serif;
+  font-size: 1.32em;
+  line-height: 2.0;
+  padding: 6px 10px;
+}

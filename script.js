@@ -1,3 +1,3785 @@
+// DATA KISI-KISI & SOAL KIMIA KELAS XI (PAS GANJIL 2026/2027)
+const KIMIA_SUMMARY = {
+  title: "Ringkasan Kilat Kimia Kelas XI (PAS Ganjil)",
+  sections: [
+    {
+      category: "1. Ikatan Kimia",
+      points: [
+        "**Ikatan ion**: serah terima elektron antara **logam** (golongan IA, IIA) dan **nonlogam** (VIIA, VIA). Logam menjadi kation (+), nonlogam menjadi anion (−). Contoh: Mg (2 8 2) + Cl (2 8 7) → MgCl₂.",
+        "**Ikatan kovalen**: pemakaian bersama pasangan elektron antara **nonlogam dengan nonlogam**. Aturan oktet: 8 elektron valensi (duplet untuk H).",
+        "**Kovalen koordinasi**: pasangan elektron ikatan berasal dari **satu atom saja** (atom donor yang punya PEB). Atom penerima harus kekurangan elektron / punya orbital kosong.",
+        "  • Contoh: NH₄⁺ (NH₃ + H⁺), H₃O⁺ (H₂O + H⁺), SO₃, NH₃BF₃.",
+        "**Sifat senyawa ion**: titik leleh & titik didih **tinggi**, padatan tidak menghantarkan listrik, **lelehan/larutan menghantarkan**, rapuh.",
+        "**Sifat senyawa kovalen**: titik leleh & titik didih **rendah**, umumnya tidak menghantarkan listrik (kecuali yang terionisasi dalam air, mis. HCl).",
+        "**Konfigurasi elektron ion**: kation melepas elektron, jumlah elektron = Z − muatan. Anion menerima elektron, jumlah elektron = Z + muatan. Contoh: ion X²⁻ dengan 18 elektron → Z = 16."
+      ]
+    },
+    {
+      category: "2. Persamaan Reaksi & Konsep Mol",
+      points: [
+        "**Menyetarakan reaksi**: jumlah tiap atom di kiri = di kanan. Mulai dari atom yang muncul paling sedikit, atom O/H terakhir. **Koefisien = perbandingan mol = perbandingan volume gas** (suhu & tekanan sama).",
+        "**Konsep mol**: 1 mol = 6,02 × 10²³ partikel.",
+        "  • mol = massa / Mr  •  mol = partikel / 6,02×10²³",
+        "  • Volume gas **STP (0 °C, 1 atm)**: V = mol × 22,4 L.  **RTP (25 °C, 1 atm)**: V = mol × 24 L.",
+        "**Hukum Avogadro**: pada P dan T sama, volume gas sebanding dengan jumlah molekulnya. V₁/V₂ = n₁/n₂.",
+        "**Mr senyawa hidrat**: Mr garam anhidrat + x · Mr H₂O (Mr H₂O = 18). Contoh: CuSO₄·5H₂O = 159,5 + 90 = 249,5.",
+        "**Menentukan x (air kristal)**: hitung mol garam anhidrat sisa pemanasan dan mol air yang hilang (selisih massa), lalu x = mol air / mol garam."
+      ]
+    },
+    {
+      category: "3. Stoikiometri & Pereaksi Pembatas",
+      points: [
+        "**Langkah umum**: (1) setarakan reaksi, (2) ubah data zat yang diketahui menjadi mol, (3) bandingkan dengan **koefisien**, (4) ubah mol zat yang ditanya menjadi massa / volume.",
+        "**Menentukan Ar logam**: dari mol H₂ dan perbandingan koefisien, cari mol logam, lalu Ar = massa / mol.",
+        "**Pereaksi pembatas** = pereaksi yang **habis lebih dulu**. Cara: bagi mol tiap pereaksi dengan koefisiennya; **hasil bagi terkecil** adalah pereaksi pembatas.",
+        "  • Jumlah produk dan sisa pereaksi **selalu dihitung dari pereaksi pembatas**."
+      ]
+    },
+    {
+      category: "4. Termokimia",
+      points: [
+        "**Eksoterm**: sistem **melepas** kalor ke lingkungan, suhu lingkungan naik, ΔH < 0 (negatif). Contoh: pembakaran, respirasi, netralisasi, pelarutan NaOH.",
+        "**Endoterm**: sistem **menyerap** kalor dari lingkungan, suhu lingkungan turun, ΔH > 0 (positif). Contoh: fotosintesis, pelarutan KNO₃ / NH₄NO₃, penguraian CaCO₃, cold pack.",
+        "**Diagram tingkat energi**: produk lebih tinggi dari pereaksi → endoterm. Produk lebih rendah → eksoterm. ΔH = H produk − H pereaksi.",
+        "**Persamaan termokimia**: ΔH berlaku sesuai koefisien reaksi (per mol seperti yang tertulis). Jika koefisien dikali n, ΔH dikali n. Jika reaksi dibalik, tanda ΔH dibalik.",
+        "**Hukum Hess**: ΔH reaksi hanya bergantung pada keadaan awal dan akhir. Jumlahkan persamaan yang diketahui (balik / kalikan bila perlu) sampai menjadi reaksi target.",
+        "**Energi ikatan**: ΔH = Σ energi ikatan **pereaksi** (diputus) − Σ energi ikatan **produk** (dibentuk).",
+        "**Entalpi pembentukan standar (ΔHf°)**: ΔH reaksi = Σ ΔHf° produk − Σ ΔHf° pereaksi (dikali koefisien).",
+        "**Kalor reaksi**: q = mol × |ΔH| (per mol zat yang diketahui, sesuaikan dengan koefisien persamaan termokimia)."
+      ]
+    },
+    {
+      category: "5. Laju Reaksi",
+      points: [
+        "**Laju reaksi** = perubahan konsentrasi pereaksi (berkurang) atau produk (bertambah) per satuan waktu. v = −Δ[pereaksi]/Δt = +Δ[produk]/Δt. Satuan: M/s.",
+        "  • Perbandingan laju tiap zat = perbandingan koefisiennya.",
+        "**Faktor yang mempercepat reaksi**: konsentrasi lebih besar, suhu lebih tinggi, luas permukaan lebih besar (serbuk > keping), dan katalis.",
+        "  • Pada data percobaan, bandingkan dua percobaan yang **hanya berbeda satu variabel**.",
+        "**Katalis**: mempercepat reaksi dengan **menurunkan energi aktivasi** (Ea), tidak ikut habis bereaksi, dan **tidak mengubah ΔH**.",
+        "**Persamaan laju**: v = k[A]ˣ[B]ʸ. Orde ditentukan dari **data eksperimen**, bukan dari koefisien.",
+        "  • Jika [A] naik 2× dan laju naik 4× → orde 2. Naik 2× dan laju naik 2× → orde 1. Laju tetap → orde 0.",
+        "  • Orde total = x + y."
+      ]
+    },
+    {
+      category: "6. Kesetimbangan Kimia",
+      points: [
+        "**Kesetimbangan dinamis**: laju reaksi maju = laju reaksi balik; konsentrasi zat tetap (bukan berhenti bereaksi).",
+        "**Asas Le Chatelier**: jika kesetimbangan diganggu, sistem bergeser untuk **mengurangi gangguan**.",
+        "  • [Zat] ditambah → geser ke sisi lawan. Suhu naik → geser ke arah endoterm.",
+        "  • Tekanan naik (volume turun) → geser ke sisi dengan **jumlah mol gas lebih kecil**. Jika jumlah mol gas sama, tidak bergeser.",
+        "  • **Katalis tidak menggeser kesetimbangan**, hanya mempercepat tercapainya kesetimbangan.",
+        "**Tetapan kesetimbangan (Kc)** = [produk] pangkat koefisien / [pereaksi] pangkat koefisien. Gunakan **konsentrasi (M = mol/volume)**. Zat padat dan cairan murni tidak dimasukkan."
+      ]
+    }
+  ]
+};
+
+const KIMIA_QUESTIONS = [
+  {
+    id: 1, category: "Ikatan Kimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan rumus senyawa dan jenis ikatan dari nomor atom dua unsur",
+    stimulus: "Unsur X memiliki nomor atom 12 dan unsur Y memiliki nomor atom 17.",
+    question: "Rumus senyawa dan jenis ikatan yang terbentuk antara X dan Y adalah...",
+    options: [
+      { key: "A", text: "XY, ikatan ion" },
+      { key: "B", text: "XY₂, ikatan ion" },
+      { key: "C", text: "X₂Y, ikatan kovalen" },
+      { key: "D", text: "XY₂, ikatan kovalen" }
+    ],
+    answer: "B",
+    explanation: "X (Z = 12) = 2 8 2, melepas 2 elektron menjadi X²⁺ (logam). Y (Z = 17) = 2 8 7, menerima 1 elektron menjadi Y⁻ (nonlogam). Agar netral dibutuhkan 1 X²⁺ dan 2 Y⁻ → XY₂. Ikatan antara logam dan nonlogam adalah ikatan ion."
+  },
+  {
+    id: 2, category: "Ikatan Kimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan ikatan kovalen koordinasi dari struktur Lewis",
+    stimulus: "Struktur Lewis H₂O memperlihatkan atom O memiliki 2 pasang elektron bebas (PEB), sedangkan ion H⁺ tidak memiliki elektron sama sekali (orbital kosong).",
+    question: "Berdasarkan struktur Lewis tersebut, spesi yang mengandung ikatan kovalen koordinasi adalah...",
+    options: [
+      { key: "A", text: "CH₄" },
+      { key: "B", text: "H₃O⁺" },
+      { key: "C", text: "HCl" },
+      { key: "D", text: "H₂O" }
+    ],
+    answer: "B",
+    explanation: "Pada H₃O⁺, satu PEB milik atom O dipakai bersama dengan H⁺ yang tidak punya elektron. Pasangan elektron ikatan berasal dari satu atom (O) saja, sehingga terbentuk ikatan kovalen koordinasi."
+  },
+  {
+    id: 3, category: "Ikatan Kimia", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan jenis ikatan dari tabel titik leleh dan daya hantar listrik",
+    stimulus: "Data sifat dua senyawa:\n\n| Senyawa | Titik leleh | Daya hantar padatan | Daya hantar lelehan |\n| :--- | :---: | :---: | :---: |\n| P | 801 °C | Tidak menghantar | Menghantar |\n| Q | −114 °C | Tidak menghantar | Tidak menghantar |",
+    question: "Jenis ikatan yang terdapat pada senyawa P dan Q berturut-turut adalah...",
+    options: [
+      { key: "A", text: "Kovalen dan ion" },
+      { key: "B", text: "Ion dan ion" },
+      { key: "C", text: "Ion dan kovalen" },
+      { key: "D", text: "Kovalen dan kovalen" }
+    ],
+    answer: "C",
+    explanation: "P: titik leleh tinggi, lelehannya menghantarkan listrik (ada ion bebas) → senyawa ion. Q: titik leleh sangat rendah dan lelehannya tidak menghantarkan listrik (tidak ada ion) → senyawa kovalen."
+  },
+  {
+    id: 4, category: "Ikatan Kimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan nomor atom unsur dari konfigurasi elektron ion",
+    stimulus: "Ion X²⁻ memiliki konfigurasi elektron 2 8 8.",
+    question: "Nomor atom unsur X adalah...",
+    options: [
+      { key: "A", text: "14" },
+      { key: "B", text: "16" },
+      { key: "C", text: "18" },
+      { key: "D", text: "20" }
+    ],
+    answer: "B",
+    explanation: "Konfigurasi 2 8 8 = 18 elektron. Ion X²⁻ telah menerima 2 elektron, sehingga atom netral X memiliki 18 − 2 = 16 elektron. Nomor atom = jumlah proton = 16."
+  },
+  {
+    id: 5, category: "Persamaan Reaksi & Mol", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menentukan perbandingan koefisien pada reaksi pembakaran etanol",
+    stimulus: "Etanol (C₂H₅OH) dibakar sempurna dengan gas oksigen menghasilkan gas karbon dioksida dan uap air.",
+    question: "Perbandingan koefisien C₂H₅OH : O₂ : CO₂ : H₂O pada persamaan reaksi setara adalah...",
+    options: [
+      { key: "A", text: "1 : 2 : 2 : 3" },
+      { key: "B", text: "1 : 3 : 2 : 3" },
+      { key: "C", text: "2 : 3 : 4 : 6" },
+      { key: "D", text: "1 : 3 : 3 : 2" }
+    ],
+    answer: "B",
+    explanation: "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. C: 2 = 2, H: 6 = 6, O: 1 + 6 = 4 + 3 = 7. Perbandingan koefisien = 1 : 3 : 2 : 3."
+  },
+  {
+    id: 6, category: "Persamaan Reaksi & Mol", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menentukan koefisien zat hasil reaksi pada penyetaraan reaksi",
+    stimulus: "Persamaan reaksi (belum setara):\nAl + H₂SO₄ → Al₂(SO₄)₃ + H₂",
+    question: "Setelah disetarakan, koefisien reaksi H₂ adalah...",
+    options: [
+      { key: "A", text: "1" },
+      { key: "B", text: "2" },
+      { key: "C", text: "3" },
+      { key: "D", text: "4" }
+    ],
+    answer: "C",
+    explanation: "Reaksi setara: 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. Al₂(SO₄)₃ butuh 3 SO₄, maka H₂SO₄ = 3, sehingga H = 6 dan H₂ = 3."
+  },
+  {
+    id: 7, category: "Persamaan Reaksi & Mol", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan jumlah atom gas lain pada kondisi yang sama (Hukum Avogadro)",
+    stimulus: "Pada suhu dan tekanan tertentu, 4 L gas CH₄ mengandung 3,01 × 10²² molekul.",
+    question: "Pada suhu dan tekanan yang sama, jumlah atom dalam 6 L gas NH₃ adalah...",
+    options: [
+      { key: "A", text: "4,515 × 10²² atom" },
+      { key: "B", text: "9,03 × 10²² atom" },
+      { key: "C", text: "1,806 × 10²³ atom" },
+      { key: "D", text: "2,709 × 10²³ atom" }
+    ],
+    answer: "C",
+    explanation: "Volume sebanding dengan jumlah molekul: molekul NH₃ = 6/4 × 3,01 × 10²² = 4,515 × 10²². Setiap molekul NH₃ terdiri dari 4 atom (1 N + 3 H), jadi jumlah atom = 4 × 4,515 × 10²² = 1,806 × 10²³ atom."
+  },
+  {
+    id: 8, category: "Persamaan Reaksi & Mol", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menghitung Mr garam hidrat",
+    stimulus: "Garam terusi memiliki rumus kimia CuSO₄·5H₂O. (Ar H = 1; O = 16; S = 32; Cu = 63,5)",
+    question: "Massa molekul relatif (Mr) garam tersebut adalah...",
+    options: [
+      { key: "A", text: "159,5" },
+      { key: "B", text: "177,5" },
+      { key: "C", text: "249,5" },
+      { key: "D", text: "339,5" }
+    ],
+    answer: "C",
+    explanation: "Mr CuSO₄ = 63,5 + 32 + 4(16) = 159,5. Mr 5H₂O = 5 × 18 = 90. Mr CuSO₄·5H₂O = 159,5 + 90 = 249,5."
+  },
+  {
+    id: 9, category: "Persamaan Reaksi & Mol", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menghitung volume gas CO₂ dari massa es kering",
+    stimulus: "Es kering adalah CO₂ padat yang menyublim menjadi gas CO₂. Sebanyak 66 gram es kering menyublim seluruhnya. (Ar C = 12; O = 16)",
+    question: "Volume gas CO₂ yang dihasilkan pada keadaan standar (STP) adalah...",
+    options: [
+      { key: "A", text: "22,4 L" },
+      { key: "B", text: "33,6 L" },
+      { key: "C", text: "44,8 L" },
+      { key: "D", text: "67,2 L" }
+    ],
+    answer: "B",
+    explanation: "Mr CO₂ = 44. mol = 66/44 = 1,5 mol. Volume STP = 1,5 × 22,4 = 33,6 L."
+  },
+  {
+    id: 10, category: "Persamaan Reaksi & Mol", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan Mr gas dari data massa dan volume gas pembanding",
+    stimulus: "Pada suhu dan tekanan yang sama:\n• 2 L gas X memiliki massa 14 gram\n• 1 L gas O₂ memiliki massa 4 gram\n(Ar O = 16)",
+    question: "Massa molekul relatif (Mr) gas X adalah...",
+    options: [
+      { key: "A", text: "14" },
+      { key: "B", text: "28" },
+      { key: "C", text: "56" },
+      { key: "D", text: "112" }
+    ],
+    answer: "C",
+    explanation: "Pada P dan T sama, perbandingan mol = perbandingan volume. mol O₂ = 4/32 = 0,125 mol (1 L), maka 2 L gas X = 0,25 mol. Mr X = 14 / 0,25 = 56."
+  },
+  {
+    id: 11, category: "Persamaan Reaksi & Mol", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan nilai x pada rumus senyawa hidrat dari data pemanasan",
+    stimulus: "Sebanyak 24,6 gram kristal MgSO₄·xH₂O dipanaskan hingga semua air kristalnya menguap. Massa padatan MgSO₄ yang tersisa adalah 12 gram. (Ar H = 1; O = 16; Mg = 24; S = 32)",
+    question: "Nilai x pada rumus hidrat tersebut adalah...",
+    options: [
+      { key: "A", text: "3" },
+      { key: "B", text: "5" },
+      { key: "C", text: "7" },
+      { key: "D", text: "10" }
+    ],
+    answer: "C",
+    explanation: "Mr MgSO₄ = 120, mol = 12/120 = 0,1 mol. Massa air = 24,6 − 12 = 12,6 g, mol air = 12,6/18 = 0,7 mol. x = 0,7 / 0,1 = 7."
+  },
+  {
+    id: 12, category: "Stoikiometri", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menghitung massa pereaksi dari massa produk",
+    stimulus: "Logam magnesium dibakar menurut persamaan reaksi:\n2Mg + O₂ → 2MgO\n(Ar Mg = 24; O = 16)",
+    question: "Massa magnesium yang diperlukan untuk menghasilkan 20 gram MgO adalah...",
+    options: [
+      { key: "A", text: "6 gram" },
+      { key: "B", text: "12 gram" },
+      { key: "C", text: "24 gram" },
+      { key: "D", text: "40 gram" }
+    ],
+    answer: "B",
+    explanation: "Mr MgO = 40, mol MgO = 20/40 = 0,5 mol. Perbandingan koefisien Mg : MgO = 2 : 2, maka mol Mg = 0,5 mol. Massa Mg = 0,5 × 24 = 12 gram."
+  },
+  {
+    id: 13, category: "Stoikiometri", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan volume gas NH₃ dari persamaan reaksi",
+    stimulus: "Amonia dibuat dengan proses Haber:\nN₂(g) + 3H₂(g) → 2NH₃(g)\nSebanyak 14 gram gas N₂ direaksikan dengan gas H₂ berlebih. (Ar N = 14)",
+    question: "Volume gas NH₃ yang terbentuk pada keadaan standar (STP) adalah...",
+    options: [
+      { key: "A", text: "11,2 L" },
+      { key: "B", text: "22,4 L" },
+      { key: "C", text: "33,6 L" },
+      { key: "D", text: "44,8 L" }
+    ],
+    answer: "B",
+    explanation: "mol N₂ = 14/28 = 0,5 mol. Perbandingan N₂ : NH₃ = 1 : 2, maka mol NH₃ = 1 mol. Volume STP = 1 × 22,4 = 22,4 L."
+  },
+  {
+    id: 14, category: "Stoikiometri", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan Ar logam dari massa logam dan mol gas hidrogen",
+    stimulus: "Sebanyak 6,5 gram logam L (bervalensi 2) bereaksi dengan larutan HCl berlebih:\nL + 2HCl → LCl₂ + H₂\nGas H₂ yang dihasilkan sebanyak 0,1 mol.",
+    question: "Massa atom relatif (Ar) logam L adalah...",
+    options: [
+      { key: "A", text: "32,5" },
+      { key: "B", text: "65" },
+      { key: "C", text: "130" },
+      { key: "D", text: "6,5" }
+    ],
+    answer: "B",
+    explanation: "Perbandingan koefisien L : H₂ = 1 : 1, maka mol L = 0,1 mol. Ar L = massa / mol = 6,5 / 0,1 = 65."
+  },
+  {
+    id: 15, category: "Stoikiometri", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan pereaksi pembatas dan zat sisa dari jumlah mol pereaksi",
+    stimulus: "Sebanyak 2 mol gas N₂ direaksikan dengan 3 mol gas H₂ menurut reaksi:\nN₂(g) + 3H₂(g) → 2NH₃(g)",
+    question: "Pereaksi pembatas dan zat yang tersisa setelah reaksi adalah...",
+    options: [
+      { key: "A", text: "N₂ sebagai pembatas, sisa H₂ 3 mol" },
+      { key: "B", text: "H₂ sebagai pembatas, sisa N₂ 1 mol" },
+      { key: "C", text: "H₂ sebagai pembatas, sisa N₂ 0,5 mol" },
+      { key: "D", text: "Keduanya habis bereaksi" }
+    ],
+    answer: "B",
+    explanation: "Bagi mol dengan koefisien: N₂ = 2/1 = 2 dan H₂ = 3/3 = 1. Hasil bagi terkecil adalah H₂, jadi H₂ pereaksi pembatas. 3 mol H₂ bereaksi dengan 1 mol N₂, sehingga N₂ tersisa 2 − 1 = 1 mol."
+  },
+  {
+    id: 16, category: "Stoikiometri", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan massa CO₂ yang terbentuk pada pembakaran metana dengan pereaksi pembatas",
+    stimulus: "Sebanyak 16 gram CH₄ dibakar dengan 48 gram O₂:\nCH₄ + 2O₂ → CO₂ + 2H₂O\n(Ar H = 1; C = 12; O = 16)",
+    question: "Massa CO₂ yang terbentuk adalah...",
+    options: [
+      { key: "A", text: "22 gram" },
+      { key: "B", text: "33 gram" },
+      { key: "C", text: "44 gram" },
+      { key: "D", text: "66 gram" }
+    ],
+    answer: "B",
+    explanation: "mol CH₄ = 16/16 = 1 mol; mol O₂ = 48/32 = 1,5 mol. Perbandingan: CH₄ = 1/1 = 1, O₂ = 1,5/2 = 0,75. O₂ adalah pereaksi pembatas. mol CO₂ = ½ × 1,5 = 0,75 mol. Massa CO₂ = 0,75 × 44 = 33 gram."
+  },
+  {
+    id: 17, category: "Termokimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menentukan jenis reaksi dari perubahan suhu saat KNO₃ dilarutkan",
+    stimulus: "Sebanyak 1 sendok KNO₃ dilarutkan dalam gelas berisi air bersuhu 28 °C. Setelah diaduk, termometer menunjukkan suhu air turun menjadi 22 °C.",
+    question: "Peristiwa tersebut merupakan reaksi...",
+    options: [
+      { key: "A", text: "Eksoterm, kalor berpindah dari sistem ke lingkungan" },
+      { key: "B", text: "Eksoterm, kalor berpindah dari lingkungan ke sistem" },
+      { key: "C", text: "Endoterm, kalor berpindah dari lingkungan ke sistem" },
+      { key: "D", text: "Endoterm, kalor berpindah dari sistem ke lingkungan" }
+    ],
+    answer: "C",
+    explanation: "Suhu lingkungan (air) turun karena sistem (KNO₃ yang melarut) menyerap kalor dari lingkungan. Ini ciri reaksi endoterm dengan ΔH positif."
+  },
+  {
+    id: 18, category: "Termokimia", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan jenis reaksi dan tanda ΔH dari diagram tingkat energi",
+    stimulus: "Diagram tingkat energi suatu reaksi menunjukkan:\n\n| Keadaan | Entalpi (kJ) |\n| :--- | :---: |\n| Pereaksi | −200 |\n| Produk | −120 |",
+    question: "Jenis reaksi dan perubahan entalpi (ΔH) reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "Eksoterm, ΔH = −80 kJ" },
+      { key: "B", text: "Eksoterm, ΔH = +80 kJ" },
+      { key: "C", text: "Endoterm, ΔH = +80 kJ" },
+      { key: "D", text: "Endoterm, ΔH = −80 kJ" }
+    ],
+    answer: "C",
+    explanation: "ΔH = H produk − H pereaksi = (−120) − (−200) = +80 kJ. Produk berada pada tingkat energi lebih tinggi dari pereaksi, sehingga reaksi menyerap kalor (endoterm) dan ΔH bertanda positif."
+  },
+  {
+    id: 19, category: "Termokimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Mengidentifikasi peristiwa endoterm dari fenomena yang disajikan",
+    stimulus: "Perhatikan beberapa peristiwa berikut dalam kehidupan sehari-hari.",
+    question: "Peristiwa yang termasuk reaksi endoterm adalah...",
+    options: [
+      { key: "A", text: "Pembakaran kertas" },
+      { key: "B", text: "Fotosintesis pada daun" },
+      { key: "C", text: "Respirasi pada sel" },
+      { key: "D", text: "Pembentukan embun pada pagi hari" }
+    ],
+    answer: "B",
+    explanation: "Fotosintesis membutuhkan energi cahaya matahari (menyerap energi) sehingga tergolong endoterm. Pembakaran dan respirasi melepas kalor (eksoterm), begitu pula pengembunan yang melepas kalor."
+  },
+  {
+    id: 20, category: "Termokimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menafsirkan makna perubahan entalpi pada persamaan termokimia",
+    stimulus: "Persamaan termokimia pembakaran benzena:\nC₆H₆(l) + 15/2 O₂(g) → 6CO₂(g) + 3H₂O(l)    ΔH = −3.267 kJ",
+    question: "Makna dari perubahan entalpi reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "Pembakaran 1 mol benzena melepaskan kalor 3.267 kJ" },
+      { key: "B", text: "Pembakaran 1 mol benzena menyerap kalor 3.267 kJ" },
+      { key: "C", text: "Pembentukan 1 mol CO₂ melepaskan kalor 3.267 kJ" },
+      { key: "D", text: "Pembakaran 78 gram benzena menyerap kalor 3.267 kJ" }
+    ],
+    answer: "A",
+    explanation: "ΔH negatif berarti reaksi eksoterm (melepas kalor). Koefisien benzena = 1, sehingga pembakaran 1 mol C₆H₆ melepaskan kalor sebesar 3.267 kJ."
+  },
+  {
+    id: 21, category: "Termokimia", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menghitung ΔH reaksi target menggunakan Hukum Hess",
+    stimulus: "Diketahui:\n(1) C(s) + O₂(g) → CO₂(g)    ΔH = −394 kJ\n(2) H₂(g) + ½O₂(g) → H₂O(l)    ΔH = −286 kJ\n(3) CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)    ΔH = −890 kJ",
+    question: "Perubahan entalpi untuk reaksi C(s) + 2H₂(g) → CH₄(g) adalah...",
+    options: [
+      { key: "A", text: "−76 kJ" },
+      { key: "B", text: "+76 kJ" },
+      { key: "C", text: "−1.856 kJ" },
+      { key: "D", text: "+1.856 kJ" }
+    ],
+    answer: "A",
+    explanation: "Reaksi (1) tetap: −394. Reaksi (2) dikali 2: −572. Reaksi (3) dibalik: +890. Jumlah: −394 − 572 + 890 = −76 kJ."
+  },
+  {
+    id: 22, category: "Termokimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menghitung ΔH berdasarkan data energi ikatan",
+    stimulus: "Data energi ikatan rata-rata:\n\n| Ikatan | Energi (kJ/mol) |\n| :--- | :---: |\n| H–H | 436 |\n| Cl–Cl | 243 |\n| H–Cl | 432 |\n\nReaksi: H₂(g) + Cl₂(g) → 2HCl(g)",
+    question: "Perubahan entalpi reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "+185 kJ" },
+      { key: "B", text: "−185 kJ" },
+      { key: "C", text: "−679 kJ" },
+      { key: "D", text: "−864 kJ" }
+    ],
+    answer: "B",
+    explanation: "ΔH = Σ energi ikatan pereaksi − Σ energi ikatan produk = (436 + 243) − (2 × 432) = 679 − 864 = −185 kJ."
+  },
+  {
+    id: 23, category: "Termokimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menghitung entalpi pembakaran metana dari data entalpi pembentukan standar",
+    stimulus: "Data ΔHf° (kJ/mol): CH₄(g) = −75; CO₂(g) = −394; H₂O(l) = −286.\nReaksi pembakaran: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+    question: "Entalpi pembakaran metana adalah...",
+    options: [
+      { key: "A", text: "−1.041 kJ/mol" },
+      { key: "B", text: "−891 kJ/mol" },
+      { key: "C", text: "−605 kJ/mol" },
+      { key: "D", text: "+891 kJ/mol" }
+    ],
+    answer: "B",
+    explanation: "ΔH = Σ ΔHf° produk − Σ ΔHf° pereaksi = [(−394) + 2(−286)] − [(−75) + 0] = −966 + 75 = −891 kJ/mol. (ΔHf° O₂ = 0 karena unsur bebas.)"
+  },
+  {
+    id: 24, category: "Termokimia", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menghitung kalor yang dilepaskan pada penguraian NO berdasarkan persamaan termokimia",
+    stimulus: "Persamaan termokimia penguraian gas NO:\n2NO(g) → N₂(g) + O₂(g)    ΔH = −180 kJ\n(Ar N = 14; O = 16)",
+    question: "Kalor yang dilepaskan pada penguraian 30 gram NO adalah...",
+    options: [
+      { key: "A", text: "45 kJ" },
+      { key: "B", text: "90 kJ" },
+      { key: "C", text: "180 kJ" },
+      { key: "D", text: "360 kJ" }
+    ],
+    answer: "B",
+    explanation: "Mr NO = 30, mol NO = 30/30 = 1 mol. ΔH = −180 kJ untuk 2 mol NO, maka untuk 1 mol NO kalor yang dilepaskan = 180/2 = 90 kJ."
+  },
+  {
+    id: 25, category: "Termokimia", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Mengidentifikasi reaksi endoterm dalam kehidupan sehari-hari",
+    stimulus: "Beberapa contoh peristiwa dalam industri dan rumah tangga.",
+    question: "Peristiwa yang termasuk reaksi endoterm adalah...",
+    options: [
+      { key: "A", text: "Pembakaran minyak tanah pada kompor" },
+      { key: "B", text: "Penguraian batu kapur (CaCO₃) menjadi kapur tohor (CaO) pada pembuatan semen" },
+      { key: "C", text: "Reaksi kapur tohor dengan air pada pemadaman kapur" },
+      { key: "D", text: "Pembakaran gas alam pada pembangkit listrik" }
+    ],
+    answer: "B",
+    explanation: "Penguraian CaCO₃ membutuhkan pemanasan terus-menerus (menyerap kalor) sehingga bersifat endoterm. Pembakaran bahan bakar dan reaksi CaO dengan air melepas kalor (eksoterm)."
+  },
+  {
+    id: 26, category: "Laju Reaksi", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan percobaan dengan laju paling cepat dari data reaksi FeS dengan HCl",
+    stimulus: "Data percobaan reaksi 2 gram FeS dengan larutan HCl:\n\n| Percobaan | Bentuk FeS | [HCl] | Suhu |\n| :---: | :--- | :---: | :---: |\n| 1 | Keping | 1 M | 25 °C |\n| 2 | Serbuk | 1 M | 25 °C |\n| 3 | Keping | 2 M | 40 °C |\n| 4 | Serbuk | 2 M | 40 °C |",
+    question: "Reaksi yang berlangsung paling cepat terjadi pada percobaan nomor...",
+    options: [
+      { key: "A", text: "1" },
+      { key: "B", text: "2" },
+      { key: "C", text: "3" },
+      { key: "D", text: "4" }
+    ],
+    answer: "D",
+    explanation: "Percobaan 4 memiliki luas permukaan terbesar (serbuk), konsentrasi tertinggi (2 M), dan suhu tertinggi (40 °C). Ketiga faktor tersebut sama-sama mempercepat reaksi."
+  },
+  {
+    id: 27, category: "Laju Reaksi", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan faktor yang memengaruhi laju dari data percobaan CaCO₃ dengan HCl",
+    stimulus: "Reaksi CaCO₃ dengan larutan HCl 0,1 M pada suhu 25 °C:\n\n| Percobaan | Bentuk CaCO₃ (1 g) | Waktu gas terbentuk |\n| :---: | :--- | :---: |\n| 1 | Keping | 120 detik |\n| 2 | Serbuk | 40 detik |",
+    question: "Faktor yang memengaruhi laju reaksi berdasarkan data percobaan 1 dan 2 adalah...",
+    options: [
+      { key: "A", text: "Konsentrasi HCl" },
+      { key: "B", text: "Suhu reaksi" },
+      { key: "C", text: "Luas permukaan bidang sentuh" },
+      { key: "D", text: "Penambahan katalis" }
+    ],
+    answer: "C",
+    explanation: "Kedua percobaan hanya berbeda pada bentuk CaCO₃ (keping vs serbuk). Serbuk memiliki luas permukaan lebih besar sehingga tumbukan lebih banyak dan reaksi lebih cepat."
+  },
+  {
+    id: 28, category: "Laju Reaksi", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menentukan hubungan katalis dengan energi aktivasi",
+    stimulus: "Dalam industri, katalis banyak digunakan untuk mempercepat reaksi, misalnya V₂O₅ pada pembuatan asam sulfat.",
+    question: "Pernyataan yang benar tentang peran katalis adalah...",
+    options: [
+      { key: "A", text: "Menaikkan energi aktivasi dan mengubah ΔH reaksi" },
+      { key: "B", text: "Menurunkan energi aktivasi tanpa mengubah ΔH reaksi" },
+      { key: "C", text: "Menurunkan energi aktivasi dan menjadi produk reaksi" },
+      { key: "D", text: "Menaikkan suhu reaksi sehingga tumbukan lebih banyak" }
+    ],
+    answer: "B",
+    explanation: "Katalis menyediakan jalur reaksi dengan energi aktivasi lebih rendah sehingga reaksi lebih cepat. Katalis tidak ikut habis bereaksi dan tidak mengubah ΔH."
+  },
+  {
+    id: 29, category: "Laju Reaksi", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menentukan pengertian laju pembentukan produk",
+    stimulus: "Pada reaksi:\nN₂(g) + 3H₂(g) → 2NH₃(g)",
+    question: "Laju pembentukan NH₃ didefinisikan sebagai...",
+    options: [
+      { key: "A", text: "Berkurangnya konsentrasi NH₃ per satuan waktu" },
+      { key: "B", text: "Bertambahnya konsentrasi NH₃ per satuan waktu" },
+      { key: "C", text: "Berkurangnya konsentrasi N₂ per satuan waktu" },
+      { key: "D", text: "Bertambahnya jumlah mol H₂ per satuan waktu" }
+    ],
+    answer: "B",
+    explanation: "Laju reaksi dapat dinyatakan sebagai pengurangan konsentrasi pereaksi atau pertambahan konsentrasi produk per satuan waktu. NH₃ adalah produk, maka laju pembentukannya = bertambahnya [NH₃] per satuan waktu."
+  },
+  {
+    id: 30, category: "Laju Reaksi", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan persamaan laju reaksi dari tabel konsentrasi dan laju",
+    stimulus: "Data percobaan reaksi A + B → C:\n\n| Percobaan | [A] (M) | [B] (M) | Laju (M/s) |\n| :---: | :---: | :---: | :---: |\n| 1 | 0,1 | 0,1 | 2 |\n| 2 | 0,2 | 0,1 | 8 |\n| 3 | 0,1 | 0,2 | 4 |",
+    question: "Persamaan laju reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "v = k[A][B]" },
+      { key: "B", text: "v = k[A]²[B]" },
+      { key: "C", text: "v = k[A][B]²" },
+      { key: "D", text: "v = k[A]²[B]²" }
+    ],
+    answer: "B",
+    explanation: "Percobaan 1 dan 2 ([B] tetap): [A] naik 2×, laju naik 4× = 2², maka orde A = 2. Percobaan 1 dan 3 ([A] tetap): [B] naik 2×, laju naik 2× = 2¹, maka orde B = 1. Jadi v = k[A]²[B]."
+  },
+  {
+    id: 31, category: "Laju Reaksi", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan orde reaksi dan persamaan laju dari data H₂ dan NO",
+    stimulus: "Data percobaan reaksi antara gas H₂ dan NO:\n\n| Percobaan | [H₂] (M) | [NO] (M) | Laju (M/s) |\n| :---: | :---: | :---: | :---: |\n| 1 | 0,1 | 0,1 | 3 |\n| 2 | 0,2 | 0,1 | 6 |\n| 3 | 0,1 | 0,3 | 27 |",
+    question: "Persamaan laju reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "v = k[H₂][NO]" },
+      { key: "B", text: "v = k[H₂]²[NO]" },
+      { key: "C", text: "v = k[H₂][NO]²" },
+      { key: "D", text: "v = k[H₂]²[NO]²" }
+    ],
+    answer: "C",
+    explanation: "Percobaan 1 dan 2: [H₂] naik 2×, laju naik 2× → orde H₂ = 1. Percobaan 1 dan 3: [NO] naik 3×, laju naik 9× = 3² → orde NO = 2. Jadi v = k[H₂][NO]²."
+  },
+  {
+    id: 32, category: "Laju Reaksi", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menentukan hubungan laju antar zat berdasarkan persamaan reaksi",
+    stimulus: "Pada reaksi pembentukan SO₃:\n2SO₂(g) + O₂(g) → 2SO₃(g)",
+    question: "Pernyataan yang tepat mengenai laju reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "Laju berkurangnya SO₂ sama dengan laju berkurangnya O₂" },
+      { key: "B", text: "Laju berkurangnya SO₂ sama dengan laju bertambahnya SO₃" },
+      { key: "C", text: "Laju berkurangnya O₂ sama dengan laju bertambahnya SO₃" },
+      { key: "D", text: "Laju bertambahnya SO₃ setengah kali laju berkurangnya SO₂" }
+    ],
+    answer: "B",
+    explanation: "Perbandingan laju zat = perbandingan koefisien. SO₂ : O₂ : SO₃ = 2 : 1 : 2. Koefisien SO₂ dan SO₃ sama, sehingga laju berkurangnya SO₂ sama dengan laju bertambahnya SO₃. O₂ berkurang setengah kali lebih lambat."
+  },
+  {
+    id: 33, category: "Kesetimbangan", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Mudah",
+    indikator: "Menentukan faktor yang tidak memengaruhi posisi kesetimbangan",
+    stimulus: "Perhatikan faktor-faktor yang dapat diubah pada sistem kesetimbangan kimia.",
+    question: "Faktor yang TIDAK menggeser posisi kesetimbangan adalah...",
+    options: [
+      { key: "A", text: "Perubahan konsentrasi zat" },
+      { key: "B", text: "Perubahan suhu" },
+      { key: "C", text: "Penambahan katalis" },
+      { key: "D", text: "Perubahan volume (pada reaksi dengan jumlah mol gas berbeda)" }
+    ],
+    answer: "C",
+    explanation: "Katalis mempercepat reaksi maju dan reaksi balik sama besar sehingga hanya mempercepat tercapainya kesetimbangan, tanpa menggeser posisinya."
+  },
+  {
+    id: 34, category: "Kesetimbangan", type: "PG", level: "C3 (Menerapkan)", kategori_kisi: "Sedang",
+    indikator: "Menghitung nilai Kc dari data mol dan volume pada keadaan setimbang",
+    stimulus: "Pada reaksi N₂O₄(g) ⇌ 2NO₂(g), dalam bejana 2 liter pada kesetimbangan terdapat 0,2 mol N₂O₄ dan 0,4 mol NO₂.",
+    question: "Nilai tetapan kesetimbangan (Kc) reaksi tersebut adalah...",
+    options: [
+      { key: "A", text: "0,2" },
+      { key: "B", text: "0,4" },
+      { key: "C", text: "0,8" },
+      { key: "D", text: "2,5" }
+    ],
+    answer: "B",
+    explanation: "[N₂O₄] = 0,2/2 = 0,1 M dan [NO₂] = 0,4/2 = 0,2 M. Kc = [NO₂]² / [N₂O₄] = (0,2)² / 0,1 = 0,04 / 0,1 = 0,4."
+  },
+  {
+    id: 35, category: "Kesetimbangan", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan keadaan kesetimbangan setelah tekanan diperbesar dari gambaran partikel",
+    stimulus: "Sistem kesetimbangan: 2NO₂(g) ⇌ N₂O₄(g)\nPada keadaan setimbang awal, gambaran partikel dalam wadah:\n\n| Partikel | Jumlah |\n| :--- | :---: |\n| NO₂ | 4 |\n| N₂O₄ | 3 |\n\nKemudian tekanan sistem diperbesar dengan memperkecil volume, dan sistem mencapai kesetimbangan baru.",
+    question: "Gambaran partikel yang paling mungkin pada kesetimbangan baru adalah...",
+    options: [
+      { key: "A", text: "NO₂ = 4 dan N₂O₄ = 3 (tidak berubah)" },
+      { key: "B", text: "NO₂ = 2 dan N₂O₄ = 4" },
+      { key: "C", text: "NO₂ = 6 dan N₂O₄ = 2" },
+      { key: "D", text: "NO₂ = 0 dan N₂O₄ = 5" }
+    ],
+    answer: "B",
+    explanation: "Tekanan diperbesar → kesetimbangan bergeser ke sisi dengan jumlah mol gas lebih sedikit, yaitu ke kanan (1 mol N₂O₄ vs 2 mol NO₂). Setiap 2 NO₂ berubah menjadi 1 N₂O₄: NO₂ berkurang menjadi 2 dan N₂O₄ bertambah menjadi 4. Pilihan D tidak mungkin karena kesetimbangan masih mengandung kedua zat."
+  }
+];
+
+// DATA KISI-KISI & SOAL AKIDAH AKHLAK KELAS XI (PAS GANJIL 2026/2027)
+const AQIDAH_SUMMARY = {
+  title: "Ringkasan Kilat Akidah Akhlak Kelas XI (PAS Ganjil)",
+  sections: [
+    {
+      category: "1. Sejarah Ilmu Kalam & Peristiwa Tahkim",
+      points: [
+        "**Ilmu Kalam** = ilmu yang membahas akidah/ketuhanan dengan dalil naqli (Al-Qur'an & hadis) dan dalil aqli (akal). Awalnya muncul dari **konflik politik**, lalu berkembang menjadi perbedaan teologi.",
+        "**Rangkaian peristiwa**: wafatnya Nabi → empat Khulafaur Rasyidin → terbunuhnya **Utsman bin Affan** → **Perang Jamal** → **Perang Shiffin** (Ali bin Abi Thalib vs Muawiyah bin Abi Sufyan) → **Tahkim (arbitrase)**.",
+        "**Tahkim**: perundingan damai setelah pasukan Muawiyah mengangkat mushaf di ujung tombak. Wakil Ali: **Abu Musa al-Asy'ari**. Wakil Muawiyah: **Amr bin Ash**.",
+        "**Akibat tahkim**: sebagian pengikut Ali menolak arbitrase dengan slogan *\"La hukma illa lillah\"* (tidak ada hukum selain hukum Allah), lalu keluar dari barisan Ali. Mereka disebut **Khawarij** (kharaja = keluar).",
+        "  • Pertanyaan kunci yang diperdebatkan: **bagaimana status pelaku dosa besar?** Dari sinilah lahir Khawarij, Murji'ah, Mu'tazilah, dan seterusnya."
+      ]
+    },
+    {
+      category: "2. Aliran Ilmu Kalam: Khawarij, Murji'ah, Jabariyah, Qadariyah, Mu'tazilah",
+      points: [
+        "**Khawarij**: menolak tahkim; pelaku **dosa besar dianggap kafir**; menganggap pemimpin yang menerima tahkim sudah kafir. Tokoh: **Abdullah bin Wahab ar-Rasibi**. Pecahan: Azariqah, Najdat, Sufriyah, Ibadiyah.",
+        "**Murji'ah** (arja'a = menunda): pelaku dosa besar **tetap mukmin**; hukumannya **ditunda dan diserahkan kepada Allah** di akhirat. Kelemahan: bisa menyepelekan amal.",
+        "**Jabariyah** (jabr = terpaksa): manusia **tidak punya kehendak dan daya**; semua perbuatan ditentukan Allah. Tokoh: **Jahm bin Shafwan**. Dampak: sikap pasrah (fatalis) dan malas berusaha.",
+        "**Qadariyah** (qudrah = kuasa): manusia **bebas menentukan** dan bertanggung jawab atas perbuatannya. Tokoh: **Ma'bad al-Juhani**, **Ghailan ad-Dimasyqi**.",
+        "**Perbandingan cepat**: Jabariyah = manusia seperti wayang (tanpa pilihan). Qadariyah = manusia penentu nasib (bebas penuh). Ahlussunnah = **ikhtiar + tawakal + takdir Allah**.",
+        "**Mu'tazilah** (i'tazala = memisahkan diri): pendiri **Washil bin Atha'**, murid Hasan al-Basri. Mengutamakan akal. Tokoh lain: Abu Hudzail al-Allaf, an-Nazzham, al-Jubba'i.",
+        "  • **Al-Ushul al-Khamsah (5 prinsip)**: **At-Tauhid** (keesaan), **Al-'Adl** (keadilan), **Al-Wa'd wal Wa'id** (janji dan ancaman), **Al-Manzilah bain al-Manzilatain**, **Amar ma'ruf nahi munkar**.",
+        "  • **Al-Manzilah bain al-Manzilatain**: pelaku dosa besar **bukan mukmin dan bukan kafir**, melainkan **fasik** (posisi di antara keduanya)."
+      ]
+    },
+    {
+      category: "3. Ahlussunnah wal Jama'ah: Asy'ariyah & Maturidiyah",
+      points: [
+        "**Asy'ariyah**: pendiri **Abu al-Hasan al-Asy'ari** (Basrah, 260–324 H), dulu murid Mu'tazilah lalu keluar. Mengambil jalan tengah antara akal dan dalil naqli, dengan **wahyu sebagai rujukan utama**. Konsep **kasb**: Allah pencipta perbuatan, manusia berusaha (memperoleh) perbuatan itu.",
+        "**Maturidiyah**: pendiri **Abu Manshur al-Maturidi** (Samarkand, w. 333 H). Memberi **porsi lebih besar pada akal** dan kebebasan memilih manusia, tetapi tetap tunduk pada wahyu.",
+        "**Persamaan**: sama-sama Ahlussunnah wal Jama'ah, menolak ekstrem Mu'tazilah (akal di atas wahyu) dan ekstrem Jabariyah/Qadariyah. Bersikap **moderat (tawassuth)**: dalil naqli sebagai pedoman utama, akal sebagai alat memahami.",
+        "**Syiah**: berarti \"pengikut/pendukung\" Ali. Pokok ajaran khas: **imamah**, yaitu kepemimpinan umat harus dipegang oleh imam dari **keturunan Ali (ahlul bait)** yang ditunjuk berdasarkan nash/wasiat, dan imamah termasuk pokok ajaran. Cabang: Itsna 'Asyariyah (12 imam), Ismailiyah, Zaidiyah."
+      ]
+    },
+    {
+      category: "4. Tasawuf: Syariat, Tarikat, Hakikat, Ma'rifat",
+      points: [
+        "**Syariat**: aturan lahir yang ditetapkan Allah dan Rasul-Nya (salat, puasa, zakat, haji, hukum halal-haram). Contoh: salat dengan syarat, rukun, dan waktunya.",
+        "**Tarikat** (thariqah = jalan): **metode pembinaan spiritual** untuk mendekatkan diri kepada Allah melalui zikir, riyadhah/mujahadah (latihan jiwa), muhasabah, zuhud, wara', biasanya dengan bimbingan guru (mursyid).",
+        "**Hakikat**: menyadari **makna dan tujuan terdalam** di balik ibadah dan segala kejadian, bahwa semua bersumber dan bergantung pada Allah. Buahnya: ikhlas dan kesadaran penuh dalam beribadah.",
+        "**Ma'rifat**: mengenal Allah secara mendalam dengan hati (puncak). Lahir dari **ilmu + amal + kesucian jiwa**, tampak pada akhlak mulia: rendah hati, takut kepada Allah (QS. Fathir: 28), tulus, sabar.",
+        "**Catatan penting**: tingkatan ini **bukan menggantikan**. **Ma'rifat tidak menggugurkan kewajiban syariat**. Orang yang makin dekat kepada Allah justru makin taat. Tokoh sufi: Al-Ghazali, Rabi'ah al-Adawiyah, Dzun Nun al-Mishri, Al-Junaid."
+      ]
+    },
+    {
+      category: "5. Akhlak Tercela (Madzmumah)",
+      points: [
+        "**Membunuh & kekerasan**: dosa besar (QS. Al-Isra': 33; Al-Ma'idah: 32). Membunuh satu jiwa tanpa hak seperti membunuh seluruh manusia. **Mengendalikan emosi**: menahan marah dan memaafkan (QS. Ali Imran: 134), istighfar, berwudhu, mengubah posisi. Hadis: *orang kuat bukanlah yang menang bergulat, tetapi yang mampu menguasai dirinya saat marah* (HR. Bukhari-Muslim).",
+        "**Meminum khamr**: haram (QS. Al-Ma'idah: 90–91). Dampak: **merusak akal**, memicu permusuhan dan kebencian, melalaikan zikir dan salat, kecelakaan, kriminalitas. Hadis: *setiap yang memabukkan adalah khamr, dan setiap khamr haram* (HR. Muslim). Larangannya diturunkan **bertahap**.",
+        "**Perjudian (maisir)**: haram (QS. Al-Ma'idah: 90). Dampak: kecanduan, utang, pertengkaran, kemiskinan, merusak keluarga (termasuk **judi online**). Sikap tepat: menolak tegas, menjauhi, mengingatkan, dan melapor bila perlu.",
+        "**Mencuri**: hukum potong tangan dengan syarat ketat (QS. Al-Ma'idah: 38). Lawannya: **jujur dan amanah**. Menemukan barang orang lain wajib dikembalikan atau dilaporkan.",
+        "**Durhaka kepada orang tua (uququl walidain)**: dosa besar. Berkata \"ah\" pun dilarang (QS. Al-Isra': 23). **Birrul walidain**: berbicara santun, patuh dalam kebaikan, membantu, merawat, dan mendoakan. Hadis: *ridha Allah tergantung ridha orang tua* (HR. Tirmidzi).",
+        "**Memakan harta anak yatim**: orang yang memakannya secara zalim sebenarnya menelan api dalam perutnya (QS. An-Nisa': 10). **Korupsi (ghulul)** dan **suap (risywah)** adalah pengkhianatan amanah. Hadis: Rasulullah melaknat penyuap dan penerima suap (HR. Abu Dawud, Tirmidzi). Dana sosial harus **transparan, tepat sasaran, dan akuntabel**.",
+        "**Meninggalkan salat**: dosa besar, salat adalah tiang agama dan pembeda iman dengan kekufuran (HR. Tirmidzi). **Cara mengajak**: teladan, lemah lembut, salat berjamaah, pembiasaan sejak anak usia 7 tahun (HR. Abu Dawud).",
+        "**Menjaga kehormatan manusia**: darah, harta, dan kehormatan sesama muslim haram dinodai (khutbah wada'). Hindari merundung, ghibah, menghina (QS. Al-Hujurat: 11–12)."
+      ]
+    },
+    {
+      category: "6. Keteladanan: Fatimah az-Zahra & Uways al-Qarni",
+      points: [
+        "**Fatimah az-Zahra r.a.**: putri bungsu Rasulullah dari Khadijah, istri **Ali bin Abi Thalib**, ibu **Hasan dan Husain**. Julukan **az-Zahra** (yang bercahaya). Dijuluki penghulu wanita ahli surga.",
+        "  • **Sederhana**: mengerjakan sendiri pekerjaan rumah (menggiling gandum hingga tangannya melepuh), hidup dengan makanan seadanya.",
+        "  • **Sabar**: tabah menghadapi kesulitan hidup dan kehilangan ayahandanya. **Taat, dermawan, dan menjaga kehormatan diri.**",
+        "**Uways al-Qarni**: tabi'in dari **Qarn, Yaman**. Hidup semasa Nabi tetapi tidak sempat bertemu karena **merawat ibunya yang sudah tua dan lemah**.",
+        "  • Rasulullah mewasiatkan kepada Umar dan Ali agar meminta Uways **mendoakan ampunan**; doa Uways mustajab (HR. Muslim).",
+        "  • **Nilai teladan**: **birrul walidain**, **ikhlas** (tidak mencari pujian), zuhud, dan rendah hati.",
+        "**Penerapan**: hidup sederhana, sabar menghadapi ujian, berbakti kepada orang tua, dan melakukan kebaikan dengan ikhlas."
+      ]
+    }
+  ]
+};
+
+const AQIDAH_QUESTIONS = [
+  // ===== PILIHAN GANDA (1-20) =====
+  {
+    id: 1, category: "Ilmu Kalam", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis faktor munculnya aliran Khawarij setelah peristiwa tahkim",
+    stimulus: "Setelah Perang Shiffin, pasukan Muawiyah mengangkat mushaf di ujung tombak untuk berdamai. Ali bin Abi Thalib menerima tahkim. Sebagian pengikut Ali menolak keras dan berseru \"La hukma illa lillah\", lalu keluar dari barisan Ali.",
+    question: "Faktor utama yang melatarbelakangi munculnya Khawarij adalah...",
+    options: [
+      { key: "A", text: "Ali menerima tahkim sehingga dianggap menyerahkan hukum kepada manusia, bukan kepada Allah" },
+      { key: "B", text: "Ali menolak dilantik sebagai khalifah setelah wafatnya Utsman" },
+      { key: "C", text: "Muawiyah menang telak dalam Perang Shiffin" },
+      { key: "D", text: "Perbedaan pendapat tentang kebebasan kehendak manusia" }
+    ],
+    answer: "A",
+    explanation: "Khawarij (orang yang keluar) lahir dari kelompok pendukung Ali yang menolak tahkim. Mereka menganggap persoalan harus diputuskan dengan hukum Allah, bukan dengan arbitrase manusia."
+  },
+  {
+    id: 2, category: "Ilmu Kalam", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis pandangan Murji'ah tentang status pelaku dosa besar",
+    stimulus: "Seorang tokoh berpendapat bahwa seseorang yang telah beriman, meskipun melakukan dosa besar, tetap dianggap mukmin. Urusan dosanya tidak diputuskan di dunia, tetapi ditunda dan diserahkan kepada Allah di akhirat.",
+    question: "Pendapat tokoh tersebut sesuai dengan pandangan aliran...",
+    options: [
+      { key: "A", text: "Khawarij, karena pelaku dosa besar dianggap kafir" },
+      { key: "B", text: "Murji'ah, karena status pelaku dosa besar ditangguhkan kepada Allah" },
+      { key: "C", text: "Mu'tazilah, karena pelaku dosa besar berada di antara dua posisi" },
+      { key: "D", text: "Jabariyah, karena perbuatan manusia sepenuhnya ditentukan Allah" }
+    ],
+    answer: "B",
+    explanation: "Murji'ah berasal dari kata arja'a (menunda). Mereka menunda hukum pelaku dosa besar dan menyerahkannya kepada Allah; pelaku tetap dianggap mukmin."
+  },
+  {
+    id: 3, category: "Ilmu Kalam", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Membandingkan pandangan Jabariyah dan Qadariyah tentang perbuatan manusia",
+    stimulus: "Rudi berkata, \"Semua yang kulakukan sudah dipaksakan oleh Tuhan, aku hanya menjalani.\" Dina menjawab, \"Tidak. Manusia bebas menentukan pilihannya dan bertanggung jawab atas perbuatannya.\"",
+    question: "Perbandingan yang tepat atas kedua pendapat tersebut adalah...",
+    options: [
+      { key: "A", text: "Rudi mewakili Qadariyah dan Dina mewakili Jabariyah" },
+      { key: "B", text: "Rudi dan Dina sama-sama mewakili Jabariyah" },
+      { key: "C", text: "Rudi mewakili Jabariyah yang menafikan kehendak manusia, Dina mewakili Qadariyah yang menekankan kebebasan manusia" },
+      { key: "D", text: "Rudi dan Dina sama-sama mewakili pandangan Ahlussunnah wal Jama'ah" }
+    ],
+    answer: "C",
+    explanation: "Jabariyah berpandangan manusia dipaksa (tanpa daya dan kehendak). Qadariyah berpandangan manusia bebas berkehendak dan menentukan perbuatannya."
+  },
+  {
+    id: 4, category: "Ilmu Kalam", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis kedudukan pelaku dosa besar menurut Mu'tazilah",
+    stimulus: "Pak Hamid melakukan dosa besar tanpa sempat bertobat. Dalam diskusi, seorang pengikut Mu'tazilah berkata bahwa Pak Hamid tidak bisa disebut mukmin, tetapi juga tidak bisa disebut kafir.",
+    question: "Kedudukan Pak Hamid menurut Mu'tazilah berdasarkan prinsip Al-Manzilah bain al-Manzilatain adalah...",
+    options: [
+      { key: "A", text: "Mukmin sempurna" },
+      { key: "B", text: "Kafir yang keluar dari Islam" },
+      { key: "C", text: "Fasik, berada pada posisi di antara mukmin dan kafir" },
+      { key: "D", text: "Munafik yang pasti masuk neraka paling dalam" }
+    ],
+    answer: "C",
+    explanation: "Al-Manzilah bain al-Manzilatain berarti satu posisi di antara dua posisi. Pelaku dosa besar bukan mukmin dan bukan kafir, tetapi fasik."
+  },
+  {
+    id: 5, category: "Ahlussunnah & Syiah", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Mengidentifikasi tokoh pendiri aliran Asy'ariyah dan Maturidiyah",
+    stimulus: "Dua ulama merumuskan akidah Ahlussunnah wal Jama'ah pada masa yang berdekatan. Satu berasal dari Basrah (Irak) dan keluar dari Mu'tazilah, satu lagi berasal dari Samarkand (Asia Tengah).",
+    question: "Pasangan tokoh dan aliran yang tepat adalah...",
+    options: [
+      { key: "A", text: "Abu al-Hasan al-Asy'ari (Asy'ariyah) dan Abu Manshur al-Maturidi (Maturidiyah)" },
+      { key: "B", text: "Washil bin Atha' (Asy'ariyah) dan Abu Manshur al-Maturidi (Maturidiyah)" },
+      { key: "C", text: "Abu al-Hasan al-Asy'ari (Maturidiyah) dan Jahm bin Shafwan (Asy'ariyah)" },
+      { key: "D", text: "Ma'bad al-Juhani (Asy'ariyah) dan Abu Hudzail (Maturidiyah)" }
+    ],
+    answer: "A",
+    explanation: "Asy'ariyah didirikan Abu al-Hasan al-Asy'ari (Basrah). Maturidiyah didirikan Abu Manshur al-Maturidi (Samarkand). Washil bin Atha' adalah pendiri Mu'tazilah."
+  },
+  {
+    id: 6, category: "Ahlussunnah & Syiah", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis pokok ajaran Syiah tentang kepemimpinan umat Islam",
+    stimulus: "Dalam kajian perbandingan aliran, ditemukan satu aliran yang menempatkan persoalan kepemimpinan umat sebagai bagian dari pokok ajaran agama dan meyakini pemimpin yang sah hanyalah dari keturunan ahlul bait Nabi melalui Ali bin Abi Thalib.",
+    question: "Pokok ajaran Syiah yang dimaksud adalah...",
+    options: [
+      { key: "A", text: "Pemimpin dipilih melalui musyawarah umat tanpa memandang keturunan" },
+      { key: "B", text: "Imamah, yaitu kepemimpinan dari keturunan Ali yang ditunjuk berdasarkan nash dan menjadi pokok ajaran" },
+      { key: "C", text: "Pemimpin boleh dari siapa saja asal adil, termasuk hamba sahaya" },
+      { key: "D", text: "Pemimpin ditentukan sepenuhnya oleh akal tanpa wasiat" }
+    ],
+    answer: "B",
+    explanation: "Syiah memegang konsep imamah: kepemimpinan umat ada pada imam dari ahlul bait (keturunan Ali), ditunjuk lewat nash/wasiat. Pilihan C adalah pandangan Khawarij."
+  },
+  {
+    id: 7, category: "Ilmu Kalam", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis pandangan Jabariyah dalam kehidupan sehari-hari",
+    stimulus: "Seorang siswa tidak mau belajar menjelang ujian. Ia berkata, \"Hasil ujianku sudah ditakdirkan sejak awal, jadi belajar atau tidak hasilnya sama saja.\"",
+    question: "Sikap siswa tersebut mencerminkan pandangan Jabariyah karena...",
+    options: [
+      { key: "A", text: "Ia meyakini manusia memiliki kebebasan penuh untuk menentukan nasibnya" },
+      { key: "B", text: "Ia menganggap perbuatan manusia tanpa daya dan kehendak, sehingga usaha dianggap tidak berarti" },
+      { key: "C", text: "Ia memadukan ikhtiar dengan tawakal" },
+      { key: "D", text: "Ia menolak adanya takdir Allah" }
+    ],
+    answer: "B",
+    explanation: "Jabariyah memandang manusia terpaksa, tanpa daya dan kehendak. Akibatnya timbul sikap fatalis dan pasif. Padahal Islam mengajarkan ikhtiar disertai tawakal."
+  },
+  {
+    id: 8, category: "Ahlussunnah & Syiah", type: "PG", level: "C5 (Mengevaluasi)", kategori_kisi: "HOTS",
+    indikator: "Menentukan sikap moderat dalam memahami dalil naqli dan akal",
+    stimulus: "Empat siswa berdiskusi cara memahami ajaran agama. Andi hanya mau menerima hal yang masuk akal. Budi menolak berpikir dan hanya menghafal dalil. Citra menjadikan Al-Qur'an dan hadis sebagai pedoman utama, lalu memakai akal untuk memahami dan menjelaskannya. Dodi menyerahkan semua persoalan pada nasib.",
+    question: "Sikap yang paling mencerminkan pemikiran moderat Ahlussunnah wal Jama'ah adalah sikap...",
+    options: [
+      { key: "A", text: "Andi" },
+      { key: "B", text: "Budi" },
+      { key: "C", text: "Citra" },
+      { key: "D", text: "Dodi" }
+    ],
+    answer: "C",
+    explanation: "Ahlussunnah (Asy'ariyah dan Maturidiyah) menempuh jalan tengah: dalil naqli sebagai pedoman utama, akal sebagai alat memahami. Andi cenderung ke Mu'tazilah, Budi menolak akal, Dodi cenderung ke Jabariyah."
+  },
+  {
+    id: 9, category: "Ilmu Kalam", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis hubungan ikhtiar, doa, dan tanggung jawab manusia",
+    stimulus: "Seorang petani merawat sawahnya dengan sungguh-sungguh, berdoa agar panennya berhasil, dan siap menerima hasilnya sambil bertanggung jawab memperbaiki kesalahan jika gagal.",
+    question: "Hubungan ikhtiar, doa, dan tanggung jawab pada sikap petani tersebut adalah...",
+    options: [
+      { key: "A", text: "Doa sudah cukup sehingga ikhtiar tidak diperlukan" },
+      { key: "B", text: "Ikhtiar cukup tanpa doa karena hasil ditentukan usaha" },
+      { key: "C", text: "Ikhtiar dilakukan sungguh-sungguh, doa memohon pertolongan Allah, dan manusia bertanggung jawab atas pilihannya" },
+      { key: "D", text: "Tanggung jawab gugur jika hasilnya gagal karena sudah takdir" }
+    ],
+    answer: "C",
+    explanation: "Sikap yang seimbang: berusaha (ikhtiar), berdoa dan bertawakal, serta bertanggung jawab atas pilihan sendiri. Ini menghindari ekstrem Jabariyah (pasif) maupun ekstrem Qadariyah (merasa kuasa penuh)."
+  },
+  {
+    id: 10, category: "Tasawuf", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Mengidentifikasi penerapan syariat dalam pelaksanaan ibadah",
+    stimulus: "Dalam tasawuf, syariat adalah tingkatan pertama yang menjadi dasar bagi tingkatan berikutnya.",
+    question: "Contoh penerapan syariat dalam ibadah adalah...",
+    options: [
+      { key: "A", text: "Berzikir dan bangun malam sebagai latihan jiwa di bawah bimbingan guru" },
+      { key: "B", text: "Salat dengan memenuhi syarat, rukun, dan waktunya sesuai tuntunan Rasulullah" },
+      { key: "C", text: "Menyadari bahwa segala sesuatu bergantung pada Allah" },
+      { key: "D", text: "Merasakan kedekatan khusus dengan Allah di dalam hati" }
+    ],
+    answer: "B",
+    explanation: "Syariat adalah aturan lahir ibadah (syarat, rukun, tata cara). Pilihan A = tarikat, C = hakikat, D = ma'rifat."
+  },
+  {
+    id: 11, category: "Tasawuf", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis penerapan tarikat dalam pembinaan spiritual",
+    stimulus: "Seorang santri rutin berzikir setelah salat, bangun malam untuk bermunajat, mengurangi hal yang melalaikan, dan bermuhasabah di bawah bimbingan gurunya.",
+    question: "Kegiatan tersebut merupakan penerapan tingkatan...",
+    options: [
+      { key: "A", text: "Syariat, karena memenuhi hukum lahir ibadah" },
+      { key: "B", text: "Tarikat, karena merupakan metode pembinaan spiritual untuk mendekatkan diri kepada Allah" },
+      { key: "C", text: "Hakikat, karena menyingkap rahasia ketuhanan" },
+      { key: "D", text: "Ma'rifat, karena sudah mengenal Allah sepenuhnya" }
+    ],
+    answer: "B",
+    explanation: "Tarikat adalah jalan/metode melatih jiwa (riyadhah, mujahadah, zikir, muhasabah) dengan bimbingan guru untuk mendekatkan diri kepada Allah."
+  },
+  {
+    id: 12, category: "Tasawuf", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menentukan implementasi pemahaman hakikat dalam kehidupan",
+    stimulus: "Rina salat bukan sekadar menggugurkan kewajiban. Ia memahami salat sebagai wujud penghambaan dan sarana mengingat Allah, sehingga ia berusaha jujur dan tenang dalam kesehariannya.",
+    question: "Sikap Rina menunjukkan implementasi pemahaman hakikat, yaitu...",
+    options: [
+      { key: "A", text: "Menjalankan ibadah secara formal tanpa memikirkan maknanya" },
+      { key: "B", text: "Menyadari makna dan tujuan ibadah serta bahwa segala sesuatu bergantung pada Allah, sehingga beribadah dengan penuh kesadaran dan ikhlas" },
+      { key: "C", text: "Meninggalkan salat karena sudah merasa dekat dengan Allah" },
+      { key: "D", text: "Menunda ibadah sampai hati benar-benar khusyuk" }
+    ],
+    answer: "B",
+    explanation: "Hakikat adalah menyadari makna terdalam di balik amalan lahir. Hasilnya ibadah yang ikhlas, penuh kesadaran, dan berdampak pada akhlak."
+  },
+  {
+    id: 13, category: "Tasawuf", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis hubungan ilmu agama dan pembentukan akhlak",
+    stimulus: "Allah berfirman bahwa yang paling takut kepada-Nya di antara hamba-hamba-Nya adalah para ulama (QS. Fathir: 28). Seorang guru berkata bahwa orang yang semakin mengenal Allah akan semakin baik akhlaknya.",
+    question: "Hubungan ilmu agama dan pembentukan akhlak menurut tasawuf pada tingkat ma'rifat adalah...",
+    options: [
+      { key: "A", text: "Ilmu agama yang banyak tidak berpengaruh pada akhlak" },
+      { key: "B", text: "Semakin dalam ilmu dan pengenalan kepada Allah yang diamalkan, semakin tampak rendah hati, takut kepada Allah, dan mulia akhlaknya" },
+      { key: "C", text: "Orang yang berilmu boleh meremehkan orang lain karena lebih paham" },
+      { key: "D", text: "Akhlak mulia hanya dibutuhkan oleh orang awam" }
+    ],
+    answer: "B",
+    explanation: "Ma'rifat lahir dari ilmu, amal, dan kesucian jiwa, dan tampak dalam akhlak mulia seperti rendah hati, takut kepada Allah, dan tulus."
+  },
+  {
+    id: 14, category: "Akhlak Tercela", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menentukan cara mengendalikan emosi untuk menghindari tindakan kekerasan",
+    stimulus: "Saat diejek oleh temannya di depan kelas, Dimas sangat marah dan ingin memukul temannya.",
+    question: "Langkah yang paling tepat dilakukan Dimas sesuai ajaran Islam untuk mencegah kekerasan adalah...",
+    options: [
+      { key: "A", text: "Membalas ejekan agar tidak diremehkan" },
+      { key: "B", text: "Menahan marah, beristighfar, berwudhu, dan memaafkan" },
+      { key: "C", text: "Memendam dendam sampai ada kesempatan membalas" },
+      { key: "D", text: "Melampiaskan kemarahan dengan merusak barang" }
+    ],
+    answer: "B",
+    explanation: "Islam mengajarkan menahan amarah dan memaafkan (QS. Ali Imran: 134). Rasulullah bersabda orang kuat adalah yang mampu mengendalikan dirinya saat marah."
+  },
+  {
+    id: 15, category: "Akhlak Tercela", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis dampak khamr terhadap akal dan kehidupan sosial",
+    stimulus: "Sekelompok remaja berpesta minuman keras. Salah satunya mengemudi dalam keadaan mabuk hingga menabrak pengendara lain, lalu terjadi perkelahian dengan warga.",
+    question: "Kasus tersebut menunjukkan dampak khamr, yaitu...",
+    options: [
+      { key: "A", text: "Menambah ketenangan dan kemampuan berpikir" },
+      { key: "B", text: "Merusak akal sehingga hilang kendali dan menimbulkan permusuhan serta kerugian sosial" },
+      { key: "C", text: "Hanya berdampak pada kesehatan pribadi" },
+      { key: "D", text: "Tidak berpengaruh bila dikonsumsi dalam jumlah kecil" }
+    ],
+    answer: "B",
+    explanation: "Khamr merusak akal, memicu permusuhan dan kebencian, serta melalaikan dari mengingat Allah (QS. Al-Ma'idah: 90–91). Dampaknya meluas ke kehidupan sosial."
+  },
+  {
+    id: 16, category: "Akhlak Tercela", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menentukan tindakan tepat dalam menghadapi praktik perjudian",
+    stimulus: "Seorang teman mengajak Salma bermain judi online dengan iming-iming cepat kaya dan bonus besar.",
+    question: "Tindakan yang paling tepat dilakukan Salma adalah...",
+    options: [
+      { key: "A", text: "Mencoba sekali untuk mengetahui rasanya" },
+      { key: "B", text: "Ikut dengan modal kecil agar tidak dianggap sombong" },
+      { key: "C", text: "Menolak dengan tegas, menjelaskan bahwa judi haram dan merugikan, serta mengajak temannya berhenti" },
+      { key: "D", text: "Diam saja agar tidak berselisih" }
+    ],
+    answer: "C",
+    explanation: "Judi (maisir) haram karena menimbulkan permusuhan, kecanduan, dan kerugian (QS. Al-Ma'idah: 90). Sikap tepat adalah menolak tegas dan mengingatkan dengan baik."
+  },
+  {
+    id: 17, category: "Akhlak Tercela", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis penerapan kejujuran dan amanah dalam kehidupan",
+    stimulus: "Bendahara kelas menemukan dompet berisi uang di bawah meja. Teman-temannya berkata, \"Ambil saja sedikit, toh pemiliknya tidak tahu.\"",
+    question: "Sikap yang mencerminkan kejujuran dan amanah adalah...",
+    options: [
+      { key: "A", text: "Mengambil sedikit uang lalu mengembalikan dompetnya" },
+      { key: "B", text: "Menyimpan dompet dan menunggu pemiliknya mencari" },
+      { key: "C", text: "Melaporkan atau mengembalikan dompet berikut isinya utuh kepada pemiliknya atau guru" },
+      { key: "D", text: "Membagi uang itu untuk kas kelas tanpa sepengetahuan pemilik" }
+    ],
+    answer: "C",
+    explanation: "Barang temuan adalah amanah. Mengambilnya walaupun sedikit termasuk pencurian/pengkhianatan amanah. Harus dikembalikan utuh atau dilaporkan."
+  },
+  {
+    id: 18, category: "Akhlak Tercela", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menentukan penerapan birrul walidain dalam kehidupan keluarga",
+    stimulus: "Ibu meminta Aldi membantu membawa belanjaan saat ia sedang asyik bermain gawai.",
+    question: "Respons yang mencerminkan birrul walidain adalah...",
+    options: [
+      { key: "A", text: "Pura-pura tidak mendengar sampai ibu meminta lagi" },
+      { key: "B", text: "Menjawab dengan nada kesal \"ah, nanti dulu\"" },
+      { key: "C", text: "Menjawab dengan santun dan segera membantu" },
+      { key: "D", text: "Menyuruh adiknya sambil terus bermain" }
+    ],
+    answer: "C",
+    explanation: "Birrul walidain berarti berbakti: bertutur santun, patuh dalam kebaikan, dan membantu orang tua. Berkata \"ah\" pun dilarang (QS. Al-Isra': 23)."
+  },
+  {
+    id: 19, category: "Akhlak Tercela", type: "PG", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis penyalahgunaan amanah terhadap harta anak yatim",
+    stimulus: "Seorang paman mengelola warisan keponakannya yang yatim. Tanpa izin dan tanpa pengembalian, ia memakai sebagian harta itu untuk modal usaha pribadinya.",
+    question: "Perbuatan paman tersebut termasuk...",
+    options: [
+      { key: "A", text: "Pengelolaan amanah yang dibolehkan karena masih satu keluarga" },
+      { key: "B", text: "Penyalahgunaan amanah dan memakan harta anak yatim secara zalim yang diancam dalam QS. An-Nisa': 10" },
+      { key: "C", text: "Sedekah kepada keluarga sendiri" },
+      { key: "D", text: "Bentuk bisnis yang halal jika menguntungkan" }
+    ],
+    answer: "B",
+    explanation: "Harta anak yatim adalah amanah yang harus dijaga dan dikembangkan untuk kepentingan anak. Memakannya secara zalim berarti menelan api dalam perutnya (QS. An-Nisa': 10)."
+  },
+  {
+    id: 20, category: "Keteladanan Tokoh", type: "PG", level: "C5 (Mengevaluasi)", kategori_kisi: "HOTS",
+    indikator: "Menyimpulkan nilai keteladanan Fatimah az-Zahra dan Uways al-Qarni",
+    stimulus: "Fatimah az-Zahra mengerjakan sendiri pekerjaan rumahnya hingga tangannya melepuh dan hidup sederhana. Uways al-Qarni merawat ibunya yang lemah sehingga tidak sempat bertemu Rasulullah, dan menyembunyikan amal kebaikannya.",
+    question: "Kesimpulan nilai keteladanan yang dapat diterapkan dalam kehidupan sehari-hari adalah...",
+    options: [
+      { key: "A", text: "Hidup bermewah-mewahan agar dihormati dan berbakti kepada orang tua jika sempat" },
+      { key: "B", text: "Hidup sederhana, sabar, berbakti kepada orang tua, dan beramal dengan ikhlas" },
+      { key: "C", text: "Menjauhi keluarga agar fokus beribadah" },
+      { key: "D", text: "Memamerkan amal agar dicontoh orang lain" }
+    ],
+    answer: "B",
+    explanation: "Fatimah mengajarkan kesederhanaan dan kesabaran. Uways mengajarkan birrul walidain dan keikhlasan. Keduanya bisa diteladani dalam keseharian."
+  },
+
+  // ===== MULTIPLE RESPONSE (21-30) =====
+  {
+    id: 21, category: "Ilmu Kalam", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Mengidentifikasi faktor sejarah dan perkembangan aliran Ilmu Kalam",
+    stimulus: "Perkembangan aliran Ilmu Kalam tidak lepas dari peristiwa sejarah pada masa awal Islam.",
+    question: "Pilihlah semua pernyataan yang BENAR tentang faktor sejarah munculnya aliran Ilmu Kalam! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Terbunuhnya Utsman bin Affan memicu konflik politik di tengah umat" },
+      { key: "B", text: "Perang Jamal dan Perang Shiffin memperdalam perpecahan politik" },
+      { key: "C", text: "Peristiwa tahkim melahirkan kelompok yang kemudian berkembang menjadi aliran teologi" },
+      { key: "D", text: "Aliran Ilmu Kalam sudah dibentuk Rasulullah sebelum beliau wafat" },
+      { key: "E", text: "Perbedaan kalam muncul tanpa kaitan dengan peristiwa politik" }
+    ],
+    answer: ["A", "B", "C"],
+    explanation: "A, B, C benar. Ilmu Kalam berawal dari konflik politik (wafatnya Utsman, Jamal, Shiffin, tahkim) yang lalu berkembang menjadi perbedaan teologi. D dan E salah."
+  },
+  {
+    id: 22, category: "Ilmu Kalam", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis karakteristik dan pokok ajaran berbagai aliran Ilmu Kalam",
+    stimulus: "Berbagai aliran Ilmu Kalam memiliki pokok ajaran yang berbeda.",
+    question: "Pilihlah semua pernyataan yang BENAR tentang pokok ajaran aliran Ilmu Kalam! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Khawarij menganggap pelaku dosa besar sebagai kafir" },
+      { key: "B", text: "Murji'ah menyerahkan putusan pelaku dosa besar kepada Allah di akhirat" },
+      { key: "C", text: "Jabariyah menyatakan manusia memiliki kebebasan mutlak dalam berbuat" },
+      { key: "D", text: "Qadariyah menyatakan manusia berkehendak bebas atas perbuatannya" },
+      { key: "E", text: "Mu'tazilah menempatkan pelaku dosa besar pada posisi di antara mukmin dan kafir" }
+    ],
+    answer: ["A", "B", "D", "E"],
+    explanation: "C salah: Jabariyah justru menyatakan manusia terpaksa dan tidak berkehendak. Kebebasan manusia adalah ajaran Qadariyah."
+  },
+  {
+    id: 23, category: "Ahlussunnah & Syiah", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Mengidentifikasi tokoh dan karakteristik pemikiran Asy'ariyah dan Maturidiyah",
+    stimulus: "Asy'ariyah dan Maturidiyah adalah dua aliran utama dalam Ahlussunnah wal Jama'ah.",
+    question: "Pilihlah semua pernyataan yang BENAR tentang Asy'ariyah dan Maturidiyah! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Asy'ariyah didirikan oleh Abu al-Hasan al-Asy'ari" },
+      { key: "B", text: "Abu Manshur al-Maturidi berasal dari Samarkand" },
+      { key: "C", text: "Keduanya termasuk Ahlussunnah wal Jama'ah" },
+      { key: "D", text: "Keduanya menolak sepenuhnya penggunaan akal" },
+      { key: "E", text: "Washil bin Atha' adalah pendiri Maturidiyah" }
+    ],
+    answer: ["A", "B", "C"],
+    explanation: "D salah: keduanya tetap memakai akal dengan wahyu sebagai pedoman utama. E salah: Washil bin Atha' pendiri Mu'tazilah."
+  },
+  {
+    id: 24, category: "Tasawuf", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis karakteristik empat tingkatan spiritual dalam Islam",
+    stimulus: "Tasawuf mengenal empat tingkatan: syariat, tarikat, hakikat, dan ma'rifat.",
+    question: "Pilihlah semua pernyataan yang BENAR tentang keempat tingkatan tersebut! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Syariat adalah aturan lahir dalam ibadah dan hukum Islam" },
+      { key: "B", text: "Tarikat adalah jalan atau metode pembinaan spiritual untuk mendekatkan diri kepada Allah" },
+      { key: "C", text: "Hakikat adalah menyadari makna terdalam di balik amalan lahir" },
+      { key: "D", text: "Ma'rifat membolehkan seseorang meninggalkan salat" },
+      { key: "E", text: "Ma'rifat adalah mengenal Allah secara mendalam dengan hati dan tetap menjalankan syariat" }
+    ],
+    answer: ["A", "B", "C", "E"],
+    explanation: "D salah. Ma'rifat tidak menggugurkan kewajiban syariat; semakin dekat kepada Allah, seseorang semakin taat."
+  },
+  {
+    id: 25, category: "Akhlak Tercela", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menentukan upaya pencegahan perilaku khamr, judi, dan pencurian",
+    stimulus: "Sekolah mengadakan program pencegahan perilaku khamr, judi, dan pencurian di kalangan remaja.",
+    question: "Pilihlah semua upaya pencegahan yang TEPAT! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Memperkuat iman dan ketakwaan melalui pembiasaan ibadah" },
+      { key: "B", text: "Memilih lingkungan pergaulan yang baik" },
+      { key: "C", text: "Mengisi waktu dengan kegiatan positif seperti olahraga, organisasi, dan belajar" },
+      { key: "D", text: "Mencoba sedikit agar tahu bahayanya" },
+      { key: "E", text: "Membiasakan hidup jujur dan mencari rezeki yang halal" }
+    ],
+    answer: ["A", "B", "C", "E"],
+    explanation: "D salah: mencoba hal yang haram adalah pintu kecanduan dan dosa. Pencegahan dilakukan dengan iman, lingkungan baik, kegiatan positif, dan kejujuran."
+  },
+  {
+    id: 26, category: "Akhlak Tercela", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Mengidentifikasi perilaku yang mencerminkan penghormatan terhadap jiwa dan martabat manusia",
+    stimulus: "Islam memuliakan jiwa dan kehormatan manusia serta melarang segala bentuk kekerasan.",
+    question: "Pilihlah semua perilaku yang mencerminkan penghormatan terhadap jiwa dan martabat manusia! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Menyelesaikan perselisihan dengan musyawarah, bukan kekerasan" },
+      { key: "B", text: "Tidak merundung atau menghina teman" },
+      { key: "C", text: "Membalas dendam atas ejekan dengan memukul" },
+      { key: "D", text: "Menolong korban kecelakaan dan menjaga keselamatan orang lain" },
+      { key: "E", text: "Menyebarkan aib orang lain di media sosial" }
+    ],
+    answer: ["A", "B", "D"],
+    explanation: "C dan E salah: keduanya melukai jiwa dan kehormatan orang lain. A, B, D menjaga keselamatan dan martabat manusia."
+  },
+  {
+    id: 27, category: "Akhlak Tercela", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menentukan cara mengajak dan membiasakan salat dalam kehidupan sehari-hari",
+    stimulus: "Salat adalah tiang agama, sehingga meninggalkannya termasuk perbuatan tercela.",
+    question: "Pilihlah semua cara yang TEPAT untuk mengajak dan membiasakan salat! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Memberi teladan dengan salat tepat waktu" },
+      { key: "B", text: "Mengajak dengan lemah lembut, misalnya salat berjamaah" },
+      { key: "C", text: "Membiasakan sejak dini dan secara bertahap" },
+      { key: "D", text: "Mengejek orang yang tertinggal salat" },
+      { key: "E", text: "Membiarkan sampai ia dewasa tanpa diingatkan" }
+    ],
+    answer: ["A", "B", "C"],
+    explanation: "D dan E salah. Mengajak salat dilakukan dengan teladan, lemah lembut, dan pembiasaan sejak dini (anak diperintahkan salat sejak usia 7 tahun, HR. Abu Dawud)."
+  },
+  {
+    id: 28, category: "Akhlak Tercela", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis penerapan nilai amanah dan antikorupsi dalam pengelolaan dana sosial",
+    stimulus: "Panitia zakat dan santunan anak yatim di sebuah masjid mengelola dana dari warga.",
+    question: "Pilihlah semua tindakan yang mencerminkan amanah dan antikorupsi! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Mencatat dan melaporkan penerimaan serta penggunaan dana secara transparan" },
+      { key: "B", text: "Menyalurkan dana sesuai peruntukan dan penerima yang berhak" },
+      { key: "C", text: "Meminjam sementara dana tanpa izin lalu dikembalikan" },
+      { key: "D", text: "Menolak suap atau imbalan yang menyimpangkan penyaluran dana" },
+      { key: "E", text: "Menyisihkan sebagian dana untuk keperluan pribadi karena sudah bekerja keras" }
+    ],
+    answer: ["A", "B", "D"],
+    explanation: "C dan E salah karena memakai dana amanah tanpa hak (ghulul). Amanah dijaga dengan transparansi, ketepatan penyaluran, dan menolak suap."
+  },
+  {
+    id: 29, category: "Keteladanan Tokoh", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Mengidentifikasi perilaku yang mencerminkan keteladanan Fatimah az-Zahra r.a.",
+    stimulus: "Fatimah az-Zahra r.a. dikenal dengan kesederhanaan dan kesabarannya.",
+    question: "Pilihlah semua perilaku yang mencerminkan keteladanan Fatimah az-Zahra r.a.! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Mengerjakan pekerjaan rumah sendiri tanpa mengeluh" },
+      { key: "B", text: "Bersyukur dengan makanan dan kehidupan yang sederhana" },
+      { key: "C", text: "Menuntut harta dan fasilitas berlebihan dari orang tua" },
+      { key: "D", text: "Bersabar menghadapi kesulitan hidup" },
+      { key: "E", text: "Berfoya-foya karena merasa anak orang terpandang" }
+    ],
+    answer: ["A", "B", "D"],
+    explanation: "C dan E bertentangan dengan keteladanan Fatimah, yang dikenal sederhana, bersyukur, dan sabar."
+  },
+  {
+    id: 30, category: "Keteladanan Tokoh", type: "Multiple Respond", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menentukan implementasi keteladanan Uways al-Qarni dalam kehidupan keluarga",
+    stimulus: "Uways al-Qarni dikenal berbakti kepada ibunya dan ikhlas dalam beramal.",
+    question: "Pilihlah semua implementasi keteladanan Uways al-Qarni dalam kehidupan keluarga! (Pilihan jawaban lebih dari satu)",
+    options: [
+      { key: "A", text: "Mengutamakan merawat dan membahagiakan orang tua" },
+      { key: "B", text: "Berbakti dengan tulus tanpa mengharap pujian" },
+      { key: "C", text: "Mengabaikan orang tua demi ibadah sunnah" },
+      { key: "D", text: "Menjaga tutur kata, mendoakan, dan menaati orang tua dalam kebaikan" },
+      { key: "E", text: "Menyombongkan kebaikan kepada anggota keluarga lain" }
+    ],
+    answer: ["A", "B", "D"],
+    explanation: "C dan E bertentangan dengan keteladanan Uways yang mengutamakan bakti kepada ibu dan menjaga keikhlasan."
+  },
+
+  // ===== BENAR-SALAH (31-40) =====
+  {
+    id: 31, category: "Ilmu Kalam", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis hubungan peristiwa tahkim dengan munculnya aliran Khawarij",
+    stimulus: "Pernyataan: Khawarij muncul karena sebagian pengikut Ali bin Abi Thalib tidak setuju dengan tahkim antara Ali dan Muawiyah.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Benar",
+    explanation: "BENAR. Penolakan terhadap tahkim membuat sebagian pengikut Ali keluar dari barisannya. Mereka disebut Khawarij."
+  },
+  {
+    id: 32, category: "Ilmu Kalam", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menilai kesesuaian pernyataan tentang pandangan Murji'ah terhadap pelaku dosa besar",
+    stimulus: "Pernyataan: Murji'ah berpendapat bahwa pelaku dosa besar pasti kafir dan kekal di neraka.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Salah",
+    explanation: "SALAH. Itu pandangan Khawarij. Murji'ah menganggap pelaku dosa besar tetap mukmin dan urusannya ditunda kepada Allah."
+  },
+  {
+    id: 33, category: "Ilmu Kalam", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Membandingkan konsep kehendak manusia menurut Jabariyah dan Qadariyah",
+    stimulus: "Pernyataan: Menurut Jabariyah manusia tidak memiliki kehendak dan terpaksa dalam perbuatannya, sedangkan menurut Qadariyah manusia berkuasa atas perbuatannya sendiri.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Benar",
+    explanation: "BENAR. Jabariyah = manusia terpaksa (jabr). Qadariyah = manusia memiliki kekuasaan atas perbuatannya (qudrah)."
+  },
+  {
+    id: 34, category: "Ilmu Kalam", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis prinsip utama Mu'tazilah dan konsep Al-Manzilah bain al-Manzilatain",
+    stimulus: "Pernyataan: Al-Manzilah bain al-Manzilatain adalah salah satu dari lima prinsip utama (Al-Ushul al-Khamsah) Mu'tazilah, yang menempatkan pelaku dosa besar tidak sebagai mukmin dan tidak pula kafir.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Benar",
+    explanation: "BENAR. Lima prinsip Mu'tazilah: At-Tauhid, Al-'Adl, Al-Wa'd wal Wa'id, Al-Manzilah bain al-Manzilatain, dan Amar ma'ruf nahi munkar."
+  },
+  {
+    id: 35, category: "Ahlussunnah & Syiah", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menilai hubungan penggunaan akal dan dalil naqli dalam pemikiran Ahlussunnah wal Jama'ah",
+    stimulus: "Pernyataan: Asy'ariyah dan Maturidiyah menolak penggunaan akal sama sekali dan hanya menerima dalil naqli.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Salah",
+    explanation: "SALAH. Keduanya memakai akal sebagai alat memahami dan membela dalil, dengan wahyu (naqli) sebagai pedoman utama. Sikapnya moderat."
+  },
+  {
+    id: 36, category: "Tasawuf", type: "B-S", level: "C5 (Mengevaluasi)", kategori_kisi: "HOTS",
+    indikator: "Mengevaluasi pemahaman tentang hubungan ma'rifat dan kewajiban syariat",
+    stimulus: "Pernyataan: Seseorang yang sudah mencapai ma'rifat boleh meninggalkan salat dan kewajiban syariat lainnya.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Salah",
+    explanation: "SALAH. Ma'rifat tidak menggugurkan syariat. Semakin dekat dengan Allah, seseorang justru semakin taat menjalankan kewajibannya."
+  },
+  {
+    id: 37, category: "Akhlak Tercela", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menganalisis dampak khamr dan perjudian terhadap kehidupan individu dan sosial",
+    stimulus: "Pernyataan: Khamr dan judi dapat menimbulkan permusuhan dan kebencian di antara manusia serta melalaikan dari mengingat Allah dan salat (QS. Al-Ma'idah: 91).",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Benar",
+    explanation: "BENAR. Allah menyebutkan bahwa setan hendak menimbulkan permusuhan dan kebencian lewat khamr dan judi, serta menghalangi dari zikir dan salat."
+  },
+  {
+    id: 38, category: "Akhlak Tercela", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menilai penerapan adab dan birrul walidain dalam kehidupan keluarga",
+    stimulus: "Pernyataan: Mengucapkan kata \"ah\" kepada orang tua diperbolehkan asalkan dengan nada rendah, sehingga tidak termasuk durhaka.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Salah",
+    explanation: "SALAH. QS. Al-Isra': 23 melarang mengucapkan kata \"ah\" kepada orang tua dan membentak mereka. Anak diperintahkan berkata dengan perkataan yang mulia."
+  },
+  {
+    id: 39, category: "Akhlak Tercela", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "HOTS",
+    indikator: "Menganalisis penyalahgunaan amanah dalam pengelolaan harta anak yatim",
+    stimulus: "Pernyataan: Pengelola dana anak yatim boleh mengambil sebagian kecil dana untuk keperluan pribadi tanpa izin, asalkan jumlahnya sedikit dan akan dikembalikan.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Salah",
+    explanation: "SALAH. Harta anak yatim adalah amanah. Memakainya tanpa hak, sekecil apa pun, termasuk penyalahgunaan amanah dan diancam dalam QS. An-Nisa': 10."
+  },
+  {
+    id: 40, category: "Keteladanan Tokoh", type: "B-S", level: "C4 (Menganalisis)", kategori_kisi: "Sedang",
+    indikator: "Menilai penerapan nilai kesederhanaan, kesabaran, dan bakti kepada orang tua",
+    stimulus: "Pernyataan: Nilai kesederhanaan dan kesabaran Fatimah az-Zahra serta bakti Uways al-Qarni kepada ibunya dapat diterapkan dengan hidup sederhana, sabar menghadapi ujian, dan menghormati orang tua.",
+    question: "Apakah pernyataan tersebut benar atau salah?",
+    options: [ { key: "Benar", text: "Benar" }, { key: "Salah", text: "Salah" } ],
+    answer: "Benar",
+    explanation: "BENAR. Keteladanan keduanya relevan diterapkan: sederhana, sabar, dan berbakti kepada orang tua."
+  }
+];
+
+// DATA KISI-KISI & SOAL BAHASA ARAB KELAS XI (SAS GANJIL 2026/2027)
+const ARAB_SUMMARY = {
+  "title": "Ringkasan Kilat Bahasa Arab Kelas XI (SAS Ganjil 2026-2027)",
+  "sections": [
+    {
+      "category": "1. Ciri-Ciri Fi'il Mudhari' (الفعل المضارع) & Fi'il Madhi (الفعل الماضي)",
+      "points": [
+        "**Fi'il Mudhari' (الفعل المضارع)**: Kata kerja yang menunjukkan kejadian sedang berlangsung atau akan datang.",
+        "  • **Ciri Utama**: Diawali salah satu huruf *Mudhara'ah* (**أ - ن - ي - ت** / *Anaytu*), seperti: يَذْهَبُ (dia lk pergi), تَذْهَبُ (dia pr/kamu lk pergi), أَذْهَبُ (saya pergi), نَذْهَبُ (kami pergi).",
+        "  • **Penanda Waktu**: Dapat dimasuki huruf **سَـ** (akan dekat, misal: سَيَفْحَصُ), **سَوْفَ** (akan jauh), atau **لَمْ** / **لَنْ**.",
+        "  • **Kosakata Tema Kesehatan (الصِّحَّة)**: يَفْحَصُ الطَّبِيبُ الْمَرِيضَ (dokter memeriksa pasien), يَتَنَاوَلُ الدَّوَاءَ (minum obat), يَشْعُرُ بِأَلَمٍ (merasa sakit), تَزُورُ الْمُسْتَشْفَى (mengunjungi rumah sakit).",
+        "**Fi'il Madhi (الفعل الماضي)**: Kata kerja yang menunjukkan kejadian telah lampau (masa lalu).",
+        "  • **Ciri Utama**: Tidak diawali huruf mudhara'ah sebagai tambahan waktu, dan diakhiri perubahan dhamir muttashil (تَ، تِ، تُ، نَا، وَا، نَ، تْ).",
+        "  • **Penanda Waktu Lampau**: أَمْسِ (kemarin), فِي الأُسْبُوعِ الْمَاضِي (pekan lalu), فِي الْعُطْلَةِ الْمَاضِيَةِ (pada liburan lalu).",
+        "  • **Kosakata Tema Pariwisata (السِّيَاحَة)**: سَافَرَ إِلَى الْجَبَلِ (bepergian ke gunung), زَارَ الشَّاطِئَ (mengunjungi pantai), شَاهَدَ الْمَنَاظِرَ الْجَمِيلَةَ (menyaksikan pemandangan indah), رَكِبَ الطَّائِرَةَ (naik pesawat).",
+        "**Pembeda dengan Ism Fa'il & Kalimat Nafi**:",
+        "  • **Ism Fa'il (اسم الفاعل)**: Kata benda pelaku berpola فَاعِلٌ atau مُفْعِلٌ/مُتَفَعِّلٌ (bisa bertanwin atau beralif-lam, contoh: مُسَافِرٌ, زَائِرٌ, فَاحِصٌ).",
+        "  • **Kalimat Nafi (الجملة المنفية)**: Kalimat penyangkalan yang diawali **لَا / لَمْ / لَنْ / مَا / لَيْسَ** (misal: لَمْ يَذْهَبْ, مَا سَافَرَ)."
+      ]
+    },
+    {
+      "category": "2. Tashrif Fi'il Mudhari' Sesuai Fa'il / Dhamir (Tema Kesehatan - الصِّحَّة)",
+      "points": [
+        "**هِيَ (Dia Pr) / Mu'annats Mufrad (seperti الطَّبِيبَةُ / فَاطِمَةُ)**: Diawali huruf **تَـ** → تَفْحَصُ (dia pr memeriksa), تَتَنَاوَلُ (dia pr mengonsumsi), تَشْرَبُ (dia pr minum).",
+        "**أَنَا (Saya)**: Diawali huruf **أَ** → أَفْحَصُ (saya memeriksa), أَتَنَاوَلُ الدَّوَاءَ (saya minum obat), أَزُورُ الطَّبِيبَ (saya mengunjungi dokter).",
+        "**نَحْنُ (Kami/Kita)**: Diawali huruf **نَـ** → نَفْحَصُ (kami memeriksa), نُحَافِظُ عَلَى الصِّحَّةِ (kami menjaga kesehatan), نَمَارِسُ الرِّيَاضَةَ (kami berolahraga).",
+        "**هُمْ (Mereka Lk)**: Diawali **يَـ** dan diakhiri **ـونَ** → يَفْحَصُونَ, يَتَنَاوَلُونَ, يَذْهَبُونَ إِلَى الْمُسْتَشْفَى.",
+        "**هُمَا (Mereka Berdua Pr / Mutsanna Mu'annats)**: Diawali **تَـ** dan diakhiri **ـانِ** → الطَّالِبَتَانِ تَزُورَانِ الْمَرِيضَ (dua siswi itu menjenguk orang sakit), تَتَنَاوَلَانِ الدَّوَاءَ.",
+        "**أَنْتِ (Kamu Pr)**: Diawali **تَـ** dan diakhiri **ـينَ** → تَشْرَبِينَ الدَّوَاءَ (kamu pr minum obat), تَشْعُرِينَ بِالصُّدَاعِ (kamu pr merasa pusing).",
+        "**أَنْتُمَا (Kalian Berdua)**: Diawali **تَـ** dan diakhiri **ـانِ** → تَزُورَانِ, تَذْهَبَانِ, تَفْحَصَانِ.",
+        "**أَنْتُمْ (Kalian Lk)**: Diawali **تَـ** dan diakhiri **ـونَ** → تَتَنَاوَلُونَ, تَذْهَبُونَ, تَحْفَظُونَ."
+      ]
+    },
+    {
+      "category": "3. Tashrif Fi'il Madhi Sesuai Fa'il / Dhamir (Tema Pariwisata - السِّيَاحَة)",
+      "points": [
+        "**هُوَ (Dia Lk)**: Bentuk dasar tanpa akhiran dhamir → سَافَرَ (dia lk telah bepergian), زَارَ (dia lk telah mengunjungi).",
+        "**هِيَ (Dia Pr)**: Ditambah **تْ** (Ta' Ta'nits Sakinah) → سَافَرَتْ, زَارَتْ.",
+        "**هُمَا (Mereka Berdua Lk / Mutsanna Mudzakkar)**: Ditambah **ا** (Alif Itsnain) → الطَّالِبَانِ سَافَرَا إِلَى بَالِي (dua siswa lk itu telah bepergian ke Bali), زَارَا.",
+        "**هُمَا (Mereka Berdua Pr / Mutsanna Mu'annats)**: Ditambah **تَا** → الطَّالِبَتَانِ سَافَرَتَا إِلَى الْجَبَلِ (dua siswi pr itu telah bepergian ke gunung), زَارَتَا.",
+        "**هُمْ (Mereka Lk)**: Ditambah **وْا** (Wawu Jama'ah) → السَّائِحُونَ زَارُوا الْمَتْحَفَ (para wisatawan itu telah mengunjungi museum), سَافَرُوا.",
+        "**هُنَّ (Mereka Pr)**: Ditambah **نَ** (Nun Niswah) → الطَّالِبَاتُ سَافَرْنَ إِلَى الشَّاطِئِ (para siswi itu telah bepergian ke pantai), زُرْنَ.",
+        "**أَنْتَ (Kamu Lk)**: Ditambah **تَ** → سَافَرْتَ, زُرْتَ, شَاهَدْتَ.",
+        "**أَنْتِ (Kamu Pr)**: Ditambah **تِ** → سَافَرْتِ, زُرْتِ, شَاهَدْتِ.",
+        "**أَنْتُنَّ (Kalian Pr)**: Ditambah **تُنَّ** → سَافَرْتُنَّ, زُرْتُنَّ, رَكِبْتُنَّ.",
+        "**أَنَا (Saya)**: Ditambah **تُ** → سَافَرْتُ, زُرْتُ, قَضَيْتُ الْعُطْلَةَ (saya telah menghabiskan liburan).",
+        "**نَحْنُ (Kami/Kita)**: Ditambah **نَا** → سَافَرْنَا, زُرْنَا, شَاهَدْنَا الْمَنَاظِرَ الْجَمِيلَةَ."
+      ]
+    }
+  ]
+};
+
+const ARAB_QUESTIONS = [
+  {
+    "id": 1,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan kalimat berfi'il mudhari' di antara madhi, ism fa'il, dan kalimat nafi.",
+    "stimulus": "Perhatikan empat kalimat bertema kesehatan (الصِّحَّة) berikut ini untuk mengidentifikasi struktur kata kerjanya:",
+    "question": "Manakah di antara kalimat berikut yang menggunakan Fi'il Mudhari' (الفعل المضارع) secara tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "فَحَصَ الطَّبِيبُ الْمَرِيضَ فِي الْمُسْتَشْفَى أَمْسِ"
+      },
+      {
+        "key": "B",
+        "text": "يَفْحَصُ الطَّبِيبُ الْمَرِيضَ فِي غُرْفَةِ الْفَحْصِ الآنَ"
+      },
+      {
+        "key": "C",
+        "text": "الطَّبِيبُ فَاحِصٌ لِلْمَرِيضِ فِي الْعِيَادَةِ"
+      },
+      {
+        "key": "D",
+        "text": "مَا فَحَصَ الطَّبِيبُ الْمَرِيضَ بِسَبَبِ الزِّحَامِ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pilihan B menggunakan Fi'il Mudhari' 'يَفْحَصُ' (sedang memeriksa) yang diawali huruf mudhara'ah 'يَـ' dan disertai keterangan waktu sekarang (الآنَ). Pilihan A adalah Fi'il Madhi (فَحَصَ), C adalah Ism Fa'il (فَاحِصٌ), dan D adalah kalimat Nafi lampau (مَا فَحَصَ)."
+  },
+  {
+    "id": 2,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan kalimat berfi'il madhi di antara mudhari', ism fa'il, dan kalimat nafi.",
+    "stimulus": "Perhatikan empat kalimat bertema pariwisata (السِّيَاحَة) berikut ini:",
+    "question": "Kalimat manakah yang menggunakan struktur Fi'il Madhi (الفعل الماضي)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "يُسَافِرُ السَّائِحُ إِلَى جَزِيرَةِ بَالِي غَدًا"
+      },
+      {
+        "key": "B",
+        "text": "السَّائِحُ مُسَافِرٌ إِلَى الْمَدِينَةِ الْقَدِيمَةِ"
+      },
+      {
+        "key": "C",
+        "text": "سَافَرَ السَّائِحُ إِلَى جَزِيرَةِ بَالِي فِي الأُسْبُوعِ الْمَاضِي"
+      },
+      {
+        "key": "D",
+        "text": "لَنْ يُسَافِرَ السَّائِحُ إِلَى الْجَبَلِ فِي فَصْلِ الْمَطَرِ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pilihan C mengandung Fi'il Madhi 'سَافَرَ' (telah bepergian) yang selaras dengan keterangan waktu lampau 'فِي الأُسْبُوعِ الْمَاضِي' (pekan lalu). Pilihan A adalah Fi'il Mudhari', B adalah Ism Fa'il (مُسَافِرٌ), dan D adalah kalimat Nafi masa depan (لَنْ يُسَافِرَ)."
+  },
+  {
+    "id": 3,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan kalimat berfi'il madhi di antara mudhari', ism fa'il, dan kalimat nafi.",
+    "stimulus": "Cermati perbedaan bentuk kata kerja dan kata benda pelaku pada kalimat bertema wisata alam berikut:",
+    "question": "Manakah kalimat yang di dalamnya terdapat Fi'il Madhi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "زَارَ أَحْمَدُ شَاطِئَ الْبَحْرِ مَعَ أُسْرَتِهِ"
+      },
+      {
+        "key": "B",
+        "text": "يَزُورُ أَحْمَدُ حَدِيقَةَ الْحَيَوَانَاتِ كُلَّ عُطْلَةٍ"
+      },
+      {
+        "key": "C",
+        "text": "أَحْمَدُ زَائِرٌ لِلْمَتْحَفِ الْوَطَنِيِّ"
+      },
+      {
+        "key": "D",
+        "text": "لَمْ يَزُرْ أَحْمَدُ الْمَعَالِمَ السِّيَاحِيَّةَ"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata 'زَارَ' (telah mengunjungi) pada pilihan A merupakan Fi'il Madhi. Pilihan B menggunakan Fi'il Mudhari' (يَزُورُ), pilihan C menggunakan Ism Fa'il (زَائِرٌ), dan pilihan D diawali huruf Nafi 'لَمْ'."
+  },
+  {
+    "id": 4,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan kalimat berfi'il mudhari' di antara madhi, ism fa'il, dan kalimat nafi.",
+    "stimulus": "Perhatikan empat kalimat seputar kebiasaan hidup sehat berikut:",
+    "question": "Kalimat yang menggunakan Fi'il Mudhari' ditunjukkan oleh pilihan...",
+    "options": [
+      {
+        "key": "A",
+        "text": "تَنَاوَلَ الْمَرِيضُ الدَّوَاءَ بَعْدَ الْفُطُورِ"
+      },
+      {
+        "key": "B",
+        "text": "يَتَنَاوَلُ الْمَرِيضُ الدَّوَاءَ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ"
+      },
+      {
+        "key": "C",
+        "text": "الْمَرِيضُ مُتَنَاوِلٌ لِلدَّوَاءِ بِانْتِظَامٍ"
+      },
+      {
+        "key": "D",
+        "text": "لَا يَتَنَاوَلُ الطِّفْلُ الطَّعَامَ الْمُلَوَّثَ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pilihan B memuat Fi'il Mudhari' positif 'يَتَنَاوَلُ' (sedang/rutin mengonsumsi) yang diawali huruf mudhara'ah 'يَـ'. Pilihan A adalah Fi'il Madhi (تَنَاوَلَ), C adalah Ism Fa'il (مُتَنَاوِلٌ), dan D adalah kalimat Nafi (diawali لَا)."
+  },
+  {
+    "id": 5,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan kalimat berfi'il mudhari' di antara madhi, ism fa'il, dan kalimat nafi.",
+    "stimulus": "Amati empat kalimat yang berkaitan dengan aktivitas olahraga untuk kesehatan:",
+    "question": "Manakah kalimat berikut yang termasuk kalimat Fi'il Mudhari'?",
+    "options": [
+      {
+        "key": "A",
+        "text": "مَارَسَ الطُّلَّابُ الرِّيَاضَةَ فِي الْمَلْعَبِ"
+      },
+      {
+        "key": "B",
+        "text": "الطُّلَّابُ مُمَارِسُونَ لِلرِّيَاضَةِ الصَّبَاحِيَّةِ"
+      },
+      {
+        "key": "C",
+        "text": "يُمَارِسُ الطُّلَّابُ الرِّيَاضَةَ لِتَقْوِيَةِ الْجِسْمِ"
+      },
+      {
+        "key": "D",
+        "text": "مَا مَارَسَ الْكَسْلَانُ التَّمَارِينَ الرِّيَاضِيَّةَ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "'يُمَارِسُ' pada pilihan C adalah Fi'il Mudhari' yang diawali huruf mudhara'ah 'يُـ'. Pilihan A adalah Fi'il Madhi (مَارَسَ), B adalah Ism Fa'il jamak (مُمَارِسُونَ), dan D adalah kalimat Nafi (مَا مَارَسَ)."
+  },
+  {
+    "id": 6,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan kalimat berfi'il madhi di antara mudhari', ism fa'il, dan kalimat nafi.",
+    "stimulus": "Perhatikan kalimat-kalimat bertema pengalaman berlibur berikut:",
+    "question": "Kalimat manakah yang mengandung Fi'il Madhi?",
+    "options": [
+      {
+        "key": "A",
+        "text": "شَاهَدَ الزَّائِرُونَ الْمَنَاظِرَ الطَّبِيعِيَّةَ الْخَلَّابَةَ"
+      },
+      {
+        "key": "B",
+        "text": "يُشَاهِدُ الزَّائِرُونَ غُرُوبَ الشَّمْسِ عَلَى الشَّاطِئِ"
+      },
+      {
+        "key": "C",
+        "text": "الزَّائِرُونَ مُشَاهِدُونَ لِلآثَارِ التَّارِيخِيَّةِ"
+      },
+      {
+        "key": "D",
+        "text": "لَمْ يُشَاهِدْ عَلِيٌّ شَلَّالَ الْمِيَاهِ"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata 'شَاهَدَ' (telah menyaksikan) pada pilihan A adalah Fi'il Madhi. Pilihan B adalah Fi'il Mudhari' (يُشَاهِدُ), C adalah Ism Fa'il (مُشَاهِدُونَ), dan D adalah kalimat Nafi dengan 'لَمْ'."
+  },
+  {
+    "id": 7,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan kalimat berfi'il mudhari' di antara madhi, ism fa'il, dan kalimat nafi.",
+    "stimulus": "Perhatikan empat kalimat bertema kebersihan dan pencegahan penyakit berikut:",
+    "question": "Manakah kalimat di bawah ini yang mengandung Fi'il Mudhari'?",
+    "options": [
+      {
+        "key": "A",
+        "text": "غَسَلَ الـمُسْلِمُ يَدَيْهِ قَبْلَ الأَكْلِ"
+      },
+      {
+        "key": "B",
+        "text": "تَغْسِلُ الأُمُّ الْخَضْرَوَاتِ بِالْمَاءِ النَّظِيفِ"
+      },
+      {
+        "key": "C",
+        "text": "الْخَادِمَةُ غَاسِلَةٌ لِلأَطْبَاقِ فِي الْمَطْبَخِ"
+      },
+      {
+        "key": "D",
+        "text": "لَنْ يَغْسِلَ الْمُهْمِلُ ثِيَابَهُ الْوَسِخَةَ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pilihan B menggunakan Fi'il Mudhari' 'تَغْسِلُ' (dia perempuan sedang mencuci) yang diawali huruf mudhara'ah 'تَـ'. Pilihan A adalah Fi'il Madhi (غَسَلَ), C Ism Fa'il (غَاسِلَةٌ), dan D adalah kalimat Nafi (diawali لَنْ)."
+  },
+  {
+    "id": 8,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan kalimat berfi'il madhi di antara mudhari', ism fa'il, dan kalimat nafi.",
+    "stimulus": "Cermati kalimat-kalimat seputar perjalanan wisata berikut:",
+    "question": "Kalimat manakah yang menggunakan Fi'il Madhi secara tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "يَرْكَبُ الْمُسَافِرُونَ الْقِطَارَ السَّرِيعَ إِلَى الْمَدِينَةِ"
+      },
+      {
+        "key": "B",
+        "text": "الْمُسَافِرُونَ رَاكِبُونَ فِي الْحَافِلَةِ السِّيَاحِيَّةِ"
+      },
+      {
+        "key": "C",
+        "text": "رَكِبَ الْمُسَافِرُونَ الطَّائِرَةَ إِلَى مَكَّةَ الْمُكَرَّمَةِ"
+      },
+      {
+        "key": "D",
+        "text": "مَا رَكِبَ يُوسُفُ السَّفِينَةَ فِي رِحْلَتِهِ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pilihan C memuat Fi'il Madhi 'رَكِبَ' (telah menaiki/mengendarai). Pilihan A adalah Fi'il Mudhari' (يَرْكَبُ), B adalah Ism Fa'il (رَاكِبُونَ), dan D adalah kalimat Nafi (مَا رَكِبَ)."
+  },
+  {
+    "id": 9,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema kesehatan, Murid melengkapi kalimat dengan fi'il mudhari' yang sesuai fa'il mu'annats (hiya).",
+    "stimulus": "فَاطِمَةُ مَرِيضَةٌ بِالزُّكَامِ، فَهِيَ ....... إِلَى الْمُسْتَشْفَى لِمُقَابَلَةِ الطَّبِيبَةِ.",
+    "question": "Fi'il mudhari' yang tepat untuk melengkapi kalimat rumpang di atas sesuai dhamir هِيَ (fa'il mu'annats) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "يَذْهَبُ"
+      },
+      {
+        "key": "B",
+        "text": "تَذْهَبُ"
+      },
+      {
+        "key": "C",
+        "text": "أَذْهَبُ"
+      },
+      {
+        "key": "D",
+        "text": "نَذْهَبُ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Untuk dhamir هِيَ (dia perempuan / Fatimah), Fi'il Mudhari' diawali dengan huruf mudhara'ah 'تَـ', yaitu 'تَذْهَبُ'. ('يَذْهَبُ' untuk هُوَ, 'أَذْهَبُ' untuk أَنَا, 'نَذْهَبُ' untuk نَحْنُ)."
+  },
+  {
+    "id": 10,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema pariwisata, Murid melengkapi kalimat dengan fi'il madhi yang sesuai dhamir ana.",
+    "stimulus": "فِي الْعُطْلَةِ الْمَاضِيَةِ، أَنَا ....... جَبَلَ بْرُومُو مَعَ أَصْدِقَائِي.",
+    "question": "Bentuk tashrif Fi'il Madhi yang sesuai dengan dhamir أَنَا untuk melengkapi kalimat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "زَارَ"
+      },
+      {
+        "key": "B",
+        "text": "زُرْتَ"
+      },
+      {
+        "key": "C",
+        "text": "زُرْتُ"
+      },
+      {
+        "key": "D",
+        "text": "زُرْنَا"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Tashrif Fi'il Madhi dari زَارَ untuk dhamir أَنَا (saya) berakhiran تْ berharakat dhammah (ـتُ), sehingga menjadi 'زُرْتُ' (saya telah mengunjungi)."
+  },
+  {
+    "id": 11,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema kesehatan, Murid melengkapi kalimat dengan fi'il mudhari' yang sesuai dhamir ana.",
+    "stimulus": "أَنَا ....... الْخَضْرَوَاتِ وَالْفَوَاكِهَ الطَّازِجَةَ كُلَّ يَوْمٍ لِأَكُونَ صَحِيحًا.",
+    "question": "Fi'il mudhari' yang sesuai dengan dhamir أَنَا untuk melengkapi kalimat rumpang di atas adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "يَأْكُلُ"
+      },
+      {
+        "key": "B",
+        "text": "تَأْكُلُ"
+      },
+      {
+        "key": "C",
+        "text": "نَأْكُلُ"
+      },
+      {
+        "key": "D",
+        "text": "آكُلُ"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Fi'il Mudhari' untuk dhamir أَنَا diawali hamzah 'أَ'. Karena fi'il dasarnya أَكَلَ (diawali hamzah), pertemuan dua hamzah ditulis dengan alif maddah menjadi 'آكُلُ' (saya makan)."
+  },
+  {
+    "id": 12,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema pariwisata, Murid melengkapi kalimat dengan fi'il madhi yang sesuai dhamir hum.",
+    "stimulus": "السَّائِحُونَ الأَجَانِبُ ....... إِلَى إِنْدُونِيسِيَا لِمُشَاهَدَةِ الثَّقَافَاتِ الْمُتَنَوِّعَةِ.",
+    "question": "Fi'il madhi yang sesuai dengan fa'il السَّائِحُونَ (dhamir هُمْ) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "قَدِمَ"
+      },
+      {
+        "key": "B",
+        "text": "قَدِمَتْ"
+      },
+      {
+        "key": "C",
+        "text": "قَدِمُوا"
+      },
+      {
+        "key": "D",
+        "text": "قَدِمْنَ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Fa'il 'السَّائِحُونَ' adalah jamak mudzakkar salim (setara dhamir هُمْ). Fi'il Madhi untuk dhamir هُمْ diakhiri wawu jama'ah dan alif fariqah (ـُوا), yaitu 'قَدِمُوا' (mereka telah datang)."
+  },
+  {
+    "id": 13,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema pariwisata, Murid melengkapi kalimat dengan fi'il madhi yang sesuai fa'il mutsanna mu'annats (humā).",
+    "stimulus": "عَائِشَةُ وَخَدِيجَةُ ....... التَّذَاكِرَ السِّيَاحِيَّةَ قَبْلَ دُخُولِ الْحَدِيقَةِ.",
+    "question": "Fi'il madhi yang tepat sesuai fa'il mutsanna mu'annats (هُمَا untuk dua perempuan) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "اِشْتَرَيَا"
+      },
+      {
+        "key": "B",
+        "text": "اِشْتَرَتَا"
+      },
+      {
+        "key": "C",
+        "text": "اِشْتَرَيْنَ"
+      },
+      {
+        "key": "D",
+        "text": "اِشْتَرَتْ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "'عَائِشَةُ وَخَدِيجَةُ' adalah dua orang perempuan (mutsanna mu'annats / هُمَا). Tashrif Fi'il Madhi untuk هُمَا mu'annats adalah 'اِشْتَرَتَا' (mereka berdua perempuan telah membeli). ('اِشْتَرَيَا' untuk dua laki-laki)."
+  },
+  {
+    "id": 14,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema kesehatan, Murid melengkapi kalimat dengan fi'il mudhari' yang sesuai dhamir hum.",
+    "stimulus": "الأَطِبَّاءُ وَالْمُمَرِّضُونَ ....... الْمَرْضَى فِي الْمُسْتَشْفَى بِإِخْلَاصٍ.",
+    "question": "Fi'il mudhari' yang sesuai dengan fa'il jamak mudzakkar (dhamir هُمْ) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "يُعَالِجُ"
+      },
+      {
+        "key": "B",
+        "text": "تُعَالِجُونَ"
+      },
+      {
+        "key": "C",
+        "text": "يُعَالِجُونَ"
+      },
+      {
+        "key": "D",
+        "text": "يُعَالِجْنَ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Fa'il 'الأَطِبَّاءُ وَالْمُمَرِّضُونَ' berstatus jamak mudzakkar (dhamir هُمْ). Fi'il Mudhari' untuk هُمْ diawali 'يُـ' dan diakhiri 'ـونَ', menjadi 'يُعَالِجُونَ' (mereka mengobati)."
+  },
+  {
+    "id": 15,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema pariwisata, Murid melengkapi kalimat dengan fi'il madhi yang sesuai fa'il mutsanna mudzakkar (humā).",
+    "stimulus": "حَسَنٌ وَحُسَيْنٌ ....... الصُّوَرَ التَّذْكَارِيَّةَ أَمَامَ الْبُرْجِ التَّارِيخِيِّ.",
+    "question": "Fi'il madhi yang tepat sesuai fa'il mutsanna mudzakkar (هُمَا untuk dua laki-laki) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "اِلْتَقَطَا"
+      },
+      {
+        "key": "B",
+        "text": "اِلْتَقَطَتَا"
+      },
+      {
+        "key": "C",
+        "text": "اِلْتَقَطُوا"
+      },
+      {
+        "key": "D",
+        "text": "اِلْتَقَطَ"
+      }
+    ],
+    "answer": "A",
+    "explanation": "'حَسَنٌ وَحُسَيْنٌ' adalah dua laki-laki (mutsanna mudzakkar / هُمَا). Tashrif Fi'il Madhi untuk هُمَا mudzakkar diakhiri alif itsnain (ـا), yaitu 'اِلْتَقَطَا' (keduanya telah mengambil foto)."
+  },
+  {
+    "id": 16,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat rumpang bertema kesehatan, Murid melengkapi kalimat dengan fi'il mudhari' yang sesuai dhamir antumā.",
+    "stimulus": "يَا أَحْمَدُ وَيَا زَيْدُ، هَلْ أَنْتُمَا ....... بِالصِّحَّةِ وَالْعَافِيَةِ الْيَوْمَ؟",
+    "question": "Fi'il mudhari' yang tepat untuk melengkapi pertanyaan dengan dhamir أَنْتُمَا adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "يَشْعُرَانِ"
+      },
+      {
+        "key": "B",
+        "text": "تَشْعُرَانِ"
+      },
+      {
+        "key": "C",
+        "text": "تَشْعُرُونَ"
+      },
+      {
+        "key": "D",
+        "text": "تَشْعُرِينَ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fi'il Mudhari' untuk dhamir أَنْتُمَا (kalian berdua) diawali huruf mudhara'ah 'تَـ' dan diakhiri 'ـانِ', sehingga menjadi 'تَشْعُرَانِ' (kalian berdua merasakan)."
+  },
+  {
+    "id": 17,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema kesehatan, Murid mengganti fi'il dengan fi'il mudhari' yang sesuai fa'il mutsanna mu'annats (humā).",
+    "stimulus": "Contoh kalimat: الطَّالِبُ يَشْرَبُ الْحَلِيبَ الدَّافِئَ فِي الصَّبَاحِ.\nUbahlah kalimat tersebut apabila subjeknya diganti menjadi dua siswi (mutsanna mu'annats / هُمَا):\nالطَّالِبَتَانِ ....... الْحَلِيبَ الدَّافِئَ فِي الصَّبَاحِ.",
+    "question": "Perubahan bentuk Fi'il Mudhari' yang tepat sesuai fa'il الطَّالِبَتَانِ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "يَشْرَبَانِ"
+      },
+      {
+        "key": "B",
+        "text": "تَشْرَبَانِ"
+      },
+      {
+        "key": "C",
+        "text": "تَشْرَبُ"
+      },
+      {
+        "key": "D",
+        "text": "يَشْرَبْنَ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Subjek 'الطَّالِبَتَانِ' adalah mutsanna mu'annats (dhamir هُمَا perempuan). Bentuk Fi'il Mudhari' untuk هُمَا mu'annats adalah 'تَشْرَبَانِ' (diawali تَـ dan diakhiri ـانِ)."
+  },
+  {
+    "id": 18,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema pariwisata, Murid mengganti fi'il dengan fi'il madhi yang sesuai dhamir anta.",
+    "stimulus": "Contoh kalimat: هُوَ رَجَعَ مِنَ الرِّحْلَةِ السِّيَاحِيَّةِ مَسَاءً.\nJika dhamir diubah menjadi أَنْتَ: أَنْتَ ....... مِنَ الرِّحْلَةِ السِّيَاحِيَّةِ مَسَاءً.",
+    "question": "Perubahan Fi'il Madhi yang tepat untuk dhamir أَنْتَ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "رَجَعْتُ"
+      },
+      {
+        "key": "B",
+        "text": "رَجَعْتِ"
+      },
+      {
+        "key": "C",
+        "text": "رَجَعْتَ"
+      },
+      {
+        "key": "D",
+        "text": "رَجَعْتُمْ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Fi'il Madhi untuk dhamir أَنْتَ (kamu laki-laki) berakhiran huruf تَ berharakat fathah: 'رَجَعْتَ'."
+  },
+  {
+    "id": 19,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema kesehatan, Murid mengganti fi'il dengan fi'il mudhari' yang sesuai dhamir anti.",
+    "stimulus": "Contoh kalimat: هُوَ يَنَامُ مُبَكِّرًا لِيَسْتَيْقِظَ نَشِيطًا.\nJika subjek diganti menjadi أَنْتِ: أَنْتِ ....... مُبَكِّرًا لِتَسْتَيْقِظِي نَشِيطَةً.",
+    "question": "Bentuk Fi'il Mudhari' yang sesuai untuk dhamir أَنْتِ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "تَنَامُ"
+      },
+      {
+        "key": "B",
+        "text": "تَنَامِينَ"
+      },
+      {
+        "key": "C",
+        "text": "يَنَامُونَ"
+      },
+      {
+        "key": "D",
+        "text": "تَنَمْنَ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Untuk dhamir أَنْتِ (kamu perempuan), Fi'il Mudhari' diawali 'تَـ' dan diakhiri 'ـينَ', menjadi 'تَنَامِينَ'."
+  },
+  {
+    "id": 20,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema pariwisata, Murid mengganti fi'il dengan fi'il madhi yang sesuai dhamir antunna.",
+    "stimulus": "Contoh kalimat: هُنَّ تَجَوَّلْنَ فِي الْمَدِينَةِ الْقَدِيمَةِ.\nJika dhamir diubah menjadi أَنْتُنَّ: أَنْتُنَّ ....... فِي الْمَدِينَةِ الْقَدِيمَةِ.",
+    "question": "Bentuk Fi'il Madhi yang tepat untuk dhamir أَنْتُنَّ (kalian perempuan) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "تَجَوَّلْتُمْ"
+      },
+      {
+        "key": "B",
+        "text": "تَجَوَّلْتُنَّ"
+      },
+      {
+        "key": "C",
+        "text": "تَجَوَّلْنَا"
+      },
+      {
+        "key": "D",
+        "text": "تَجَوَّلَتْ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fi'il Madhi untuk dhamir أَنْتُنَّ (kalian perempuan) diakhiri dhamir muttashil 'تُنَّ', menjadi 'تَجَوَّلْتُنَّ'."
+  },
+  {
+    "id": 21,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema pariwisata, Murid mengganti fi'il dengan fi'il madhi yang sesuai dhamir anti.",
+    "stimulus": "Contoh kalimat: أَنَا وَصَلْتُ إِلَى الْفُنْدُقِ فِي السَّاعَةِ الثَّامِنَةِ.\nJika subjek diganti menjadi أَنْتِ: أَنْتِ ....... إِلَى الْفُنْدُقِ فِي السَّاعَةِ الثَّامِنَةِ.",
+    "question": "Perubahan Fi'il Madhi yang sesuai dengan dhamir أَنْتِ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "وَصَلْتَ"
+      },
+      {
+        "key": "B",
+        "text": "وَصَلْتِ"
+      },
+      {
+        "key": "C",
+        "text": "وَصَلَتْ"
+      },
+      {
+        "key": "D",
+        "text": "وَصَلْنَا"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fi'il Madhi untuk dhamir أَنْتِ (kamu perempuan) diakhiri huruf تِ berharakat kasrah: 'وَصَلْتِ'."
+  },
+  {
+    "id": 22,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema kesehatan, Murid mengganti fi'il dengan fi'il mudhari' yang sesuai dhamir nahnu.",
+    "stimulus": "Contoh kalimat: هُوَ يُحَافِظُ عَلَى نَظَافَةِ الْبِيئَةِ الْمَدْرَسِيَّةِ.\nJika dhamir diubah menjadi نَحْنُ: نَحْنُ ....... عَلَى نَظَافَةِ الْبِيئَةِ الْمَدْرَسِيَّةِ.",
+    "question": "Bentuk Fi'il Mudhari' yang tepat sesuai dhamir نَحْنُ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "أُحَافِظُ"
+      },
+      {
+        "key": "B",
+        "text": "تُحَافِظُ"
+      },
+      {
+        "key": "C",
+        "text": "نُحَافِظُ"
+      },
+      {
+        "key": "D",
+        "text": "يُحَافِظُونَ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Untuk dhamir نَحْنُ (kami/kita), Fi'il Mudhari' diawali huruf mudhara'ah 'نُـ' (atau نَـ), menjadi 'نُحَافِظُ'."
+  },
+  {
+    "id": 23,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema pariwisata, Murid mengganti fi'il dengan fi'il madhi yang sesuai dhamir nahnu.",
+    "stimulus": "Contoh kalimat: هُوَ قَضَى الْعُطْلَةَ الصَّيْفِيَّةَ فِي الْقَرْيَةِ.\nJika subjek diganti menjadi نَحْنُ: نَحْنُ ....... الْعُطْلَةَ الصَّيْفِيَّةَ فِي الْقَرْيَةِ.",
+    "question": "Bentuk Fi'il Madhi yang sesuai dengan dhamir نَحْنُ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "قَضَيْتُ"
+      },
+      {
+        "key": "B",
+        "text": "قَضَيْنَا"
+      },
+      {
+        "key": "C",
+        "text": "قَضَوْا"
+      },
+      {
+        "key": "D",
+        "text": "قَضَتْ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fi'il naqish قَضَى apabila bersambung dengan dhamir نَحْنُ (نَا الفاعلين), huruf alif maqshurah kembali menjadi ya' sukun ditambah نَا, sehingga menjadi 'قَضَيْنَا' (kami telah menghabiskan waktu)."
+  },
+  {
+    "id": 24,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan contoh kalimat dan kalimat rumpang bertema kesehatan, Murid mengganti fi'il dengan fi'il mudhari' yang sesuai dhamir antum.",
+    "stimulus": "Contoh kalimat: هُوَ يَسْتَرِيحُ فِي الْبَيْتِ بَعْدَ الْعَمَلِ الشَّاقِّ.\nJika subjek diubah menjadi أَنْتُمْ: أَنْتُمْ ....... فِي الْبَيْتِ بَعْدَ الْعَمَلِ الشَّاقِّ.",
+    "question": "Bentuk Fi'il Mudhari' yang sesuai untuk dhamir أَنْتُمْ (kalian laki-laki) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "يَسْتَرِيحُونَ"
+      },
+      {
+        "key": "B",
+        "text": "تَسْتَرِيحُونَ"
+      },
+      {
+        "key": "C",
+        "text": "تَسْتَرِحْنَ"
+      },
+      {
+        "key": "D",
+        "text": "نَسْتَرِيحُ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fi'il Mudhari' untuk dhamir أَنْتُمْ (kalian laki-laki) diawali huruf 'تَـ' dan diakhiri 'ـونَ', menjadi 'تَسْتَرِيحُونَ'."
+  },
+  {
+    "id": 25,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan satu kalimat dengan fi'il madhi yang sesuai fa'ilnya.",
+    "stimulus": "Perhatikan kesesuaian jenis kelamin (mudzakkar/mu'annats) dan jumlah (mufrad/mutsanna/jamak) antara fi'il dan fa'il pada empat kalimat berikut:",
+    "question": "Manakah kalimat yang memiliki kesesuaian gramatikal (tashrif) antara Fi'il Madhi dan Fa'ilnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "الْمُسَافِرَاتُ رَكِبُوا الْحَافِلَةَ السِّيَاحِيَّةَ صَبَاحًا"
+      },
+      {
+        "key": "B",
+        "text": "السَّائِحَانِ زَارَتَا الْمَعْبَدَ الْقَدِيمَ أَمْسِ"
+      },
+      {
+        "key": "C",
+        "text": "الطَّالِبَاتُ شَاهَدْنَ شُرُوقَ الشَّمْسِ مِنْ قِمَّةِ الْجَبَلِ"
+      },
+      {
+        "key": "D",
+        "text": "زَيْنَبُ سَافَرَ إِلَى مَدِينَةِ يُوغْيَاكَرْتَا"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pilihan C benar karena 'الطَّالِبَاتُ' (jamak mu'annats / هُنَّ) dipasangkan dengan Fi'il Madhi 'شَاهَدْنَ' (berakhiran nun niswah). Pilihan A salah (seharusnya رَكِبْنَ), B salah (seharusnya زَارَا), D salah (seharusnya سَافَرَتْ)."
+  },
+  {
+    "id": 26,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan satu kalimat dengan fi'il madhi yang sesuai fa'ilnya.",
+    "stimulus": "Analisis struktur jumlah ismiyah dan fi'liyah bertema wisata berikut ini:",
+    "question": "Kalimat manakah yang struktur tashrif Fi'il Madhi dan Fa'ilnya paling tepat?",
+    "options": [
+      {
+        "key": "A",
+        "text": "نَحْنُ اسْتَمْتَعْتُ بِالْمَنَاظِرِ الْجَمِيلَةِ"
+      },
+      {
+        "key": "B",
+        "text": "أَنْتُمَا سَافَرْتُمْ إِلَى الْجَزِيرَةِ"
+      },
+      {
+        "key": "C",
+        "text": "الأُسْرَةُ قَضَتْ عُطْلَةَ نِهَايَةِ الأُسْبُوعِ فِي الشَّاطِئِ"
+      },
+      {
+        "key": "D",
+        "text": "الزُّوَّارُ دَخَلَ الْمَتْحَفَ الْعِلْمِيَّ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pilihan C tepat: kata 'الأُسْرَةُ' (keluarga) berstatus mufrad mu'annats (dhamir هِيَ), sehingga memakai Fi'il Madhi 'قَضَتْ' (dengan ta' ta'nits). Pilihan A seharusnya اسْتَمْتَعْنَا, B seharusnya سَافَرْتُمَا, dan D seharusnya دَخَلُوا."
+  },
+  {
+    "id": 27,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan satu kalimat dengan fi'il mudhari' yang sesuai fa'ilnya.",
+    "stimulus": "Teliti kesesuaian huruf mudhara'ah dan akhiran dhamir pada empat kalimat bertema kesehatan berikut:",
+    "question": "Kalimat manakah yang memiliki kesesuaian antara Fi'il Mudhari' dan Fa'ilnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "الْمُمَرِّضَاتُ يُسَاعِدُونَ الطَّبِيبَ فِي غُرْفَةِ الْعَمَلِيَّاتِ"
+      },
+      {
+        "key": "B",
+        "text": "الطَّبِيبَتَانِ تَفْحَصَانِ صِحَّةَ التَّلَامِيذِ فِي الْمَدْرَسَةِ"
+      },
+      {
+        "key": "C",
+        "text": "أَنْتِ تَشْرَبُ الدَّوَاءَ فِي الْمَسَاءِ"
+      },
+      {
+        "key": "D",
+        "text": "الطُّلَّابُ تَمَارِسُونَ الرِّيَاضَةَ فِي السَّاحَةِ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pilihan B benar: 'الطَّبِيبَتَانِ' (mutsanna mu'annats / هُمَا) dipasangkan secara tepat dengan 'تَفْحَصَانِ'. Pilihan A salah (seharusnya يُسَاعِدْنَ), C salah (seharusnya تَشْرَبِينَ), dan D salah (seharusnya يُمَارِسُونَ)."
+  },
+  {
+    "id": 28,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan satu kalimat dengan fi'il mudhari' yang sesuai fa'ilnya.",
+    "stimulus": "Perhatikan empat kalimat bertema pola makan dan kesehatan tubuh berikut:",
+    "question": "Manakah kalimat yang tashrif Fi'il Mudhari' dan subjeknya sesuai kaidah nahwu-sharaf?",
+    "options": [
+      {
+        "key": "A",
+        "text": "الأُمَّهَاتُ يُعِدُّونَ الطَّعَامَ الصِّحِّيَّ لِلأَوْلَادِ"
+      },
+      {
+        "key": "B",
+        "text": "يَا أَخِي، هَلْ تَشْعُرِينَ بِأَلَمٍ فِي رَأْسِكَ؟"
+      },
+      {
+        "key": "C",
+        "text": "الْمَرْضَى يَنْتَظِرُونَ دَوْرَهُمْ أَمَامَ عِيَادَةِ الطَّبِيبِ"
+      },
+      {
+        "key": "D",
+        "text": "فَاطِمَةُ يَتَنَاوَلُ الْفَاكِهَةَ بَعْدَ الْغَدَاءِ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pilihan C benar karena 'الْمَرْضَى' (jamak mudzakkar / هُمْ) dipasangkan dengan 'يَنْتَظِرُونَ'. Pilihan A salah (seharusnya يُعْدِدْنَ), B salah (خِطَاب untuk laki-laki seharusnya تَشْعُرُ), dan D salah (فَاطِمَةُ mu'annats seharusnya تَتَنَاوَلُ)."
+  },
+  {
+    "id": 29,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat berbahasa Indonesia bertema pariwisata, Murid menerjemahkan kalimat Indonesia berpenanda lampau ke Arab dengan fi'il madhi untuk nahnu.",
+    "stimulus": "Kalimat Bahasa Indonesia:\n\"Kami telah mengunjungi museum bersejarah dan menyaksikan pemandangan indah pada liburan yang lalu.\"",
+    "question": "Terjemahan Bahasa Arab yang paling tepat menggunakan Fi'il Madhi untuk dhamir نَحْنُ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "زُرْتُ الْمَتْحَفَ التَّارِيخِيَّ وَشَاهَدْتُ الْمَنَاظِرَ الْجَمِيلَةَ فِي الْعُطْلَةِ الْمَاضِيَةِ"
+      },
+      {
+        "key": "B",
+        "text": "نَزُورُ الْمَتْحَفَ التَّارِيخِيَّ وَنُشَاهِدُ الْمَنَاظِرَ الْجَمِيلَةَ فِي الْعُطْلَةِ"
+      },
+      {
+        "key": "C",
+        "text": "زُرْنَا الْمَتْحَفَ التَّارِيخِيَّ وَشَاهَدْنَا الْمَنَاظِرَ الْجَمِيلَةَ فِي الْعُطْلَةِ الْمَاضِيَةِ"
+      },
+      {
+        "key": "D",
+        "text": "زَارُوا الْمَتْحَفَ التَّارِيخِيَّ وَشَاهَدُوا الْمَنَاظِرَ الْجَمِيلَةَ فِي الْعُطْلَةِ الْمَاضِيَةِ"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Subjek 'Kami' (نَحْنُ) dengan penanda waktu lampau ('telah... pada liburan yang lalu') diterjemahkan dengan Fi'il Madhi berakhiran نَا: 'زُرْنَا' (kami telah mengunjungi) dan 'شَاهَدْنَا' (kami telah menyaksikan)."
+  },
+  {
+    "id": 30,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PG",
+    "level": "C3 (Mengaplikasikan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Disajikan kalimat berbahasa Indonesia bertema pariwisata, Murid menerjemahkan kalimat Indonesia berpenanda lampau ke Arab dengan fi'il madhi untuk hunna.",
+    "stimulus": "Kalimat Bahasa Indonesia:\n\"Para siswi itu telah bepergian ke pantai dan beristirahat di hotel kemarin.\"",
+    "question": "Terjemahan Bahasa Arab yang tepat menggunakan Fi'il Madhi untuk dhamir هُنَّ (الطَّالِبَاتُ) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "الطَّالِبَاتُ سَافَرُوا إِلَى الشَّاطِئِ وَاسْتَرَاحُوا فِي الْفُنْدُقِ أَمْسِ"
+      },
+      {
+        "key": "B",
+        "text": "الطَّالِبَاتُ سَافَرْنَ إِلَى الشَّاطِئِ وَاسْتَرَحْنَ فِي الْفُنْدُقِ أَمْسِ"
+      },
+      {
+        "key": "C",
+        "text": "الطَّالِبَاتُ يُسَافِرْنَ إِلَى الشَّاطِئِ وَيَسْتَرِحْنَ فِي الْفُنْدُقِ"
+      },
+      {
+        "key": "D",
+        "text": "الطَّالِبَاتُ سَافَرَتْ إِلَى الشَّاطِئِ وَاسْتَرَاحَتْ فِي الْفُنْدُقِ أَمْسِ"
+      }
+    ],
+    "answer": "B",
+    "explanation": "'Para siswi itu' adalah jamak mu'annats (الطَّالِبَاتُ / هُنَّ). Dalam bentuk lampau (أَمْسِ), Fi'il Madhi harus berakhiran nun niswah (ـنَ): 'سَافَرْنَ' dan 'اسْتَرَحْنَ'."
+  },
+  {
+    "id": 31,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan dua fi'il mudhari' yang sesuai fa'ilnya.",
+    "stimulus": "Perhatikan empat kalimat bertema kesehatan (الصِّحَّة) berikut ini untuk menganalisis kesesuaian Fi'il Mudhari' dan Fa'ilnya:",
+    "question": "Pilihlah DUA kalimat yang menggunakan tashrif Fi'il Mudhari' yang SESUAI dengan fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "الطَّبِيبُ يَفْحَصُ نَبْضَ الْقَلْبِ بِالسَّمَّاعَةِ الطِّبِّيَّةِ"
+      },
+      {
+        "key": "B",
+        "text": "الْمُمَرِّضَتَانِ تَعْتَنِيَانِ بِالْمَرْضَى فِي الْجَنَاحِ"
+      },
+      {
+        "key": "C",
+        "text": "الطُّلَّابُ تَشْرَبُونَ الْمَاءَ النَّظِيفَ بَعْدَ الرِّيَاضَةِ"
+      },
+      {
+        "key": "D",
+        "text": "أَنَا نَتَنَاوَلُ الْفُطُورَ الصِّحِّيَّ قَبْلَ الذَّهَابِ إِلَى الْمَدْرَسَةِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A benar: 'الطَّبِيبُ' (هُوَ) + 'يَفْحَصُ'. Kalimat B benar: 'الْمُمَرِّضَتَانِ' (هُمَا mu'annats) + 'تَعْتَنِيَانِ'. Kalimat C salah (seharusnya يَشْرَبُونَ), dan D salah (seharusnya أَتَنَاوَلُ)."
+  },
+  {
+    "id": 32,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan dua fi'il madhi yang sesuai fa'ilnya.",
+    "stimulus": "Analisis empat kalimat bertema wisata (السِّيَاحَة) berikut ini:",
+    "question": "Pilihlah DUA kalimat yang menggunakan tashrif Fi'il Madhi yang BENAR sesuai fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "السَّائِحُونَ زَارُوا حَدِيقَةَ الْحَيَوَانَاتِ وَالْمَتْحَفَ"
+      },
+      {
+        "key": "B",
+        "text": "فَاطِمَةُ رَكِبَتِ الطَّائِرَةَ إِلَى مَكَّةَ الْمُكَرَّمَةِ"
+      },
+      {
+        "key": "C",
+        "text": "الْمُسَافِرَانِ وَصَلَا إِلَى الْمَطَارِ مُتَأَخِّرَيْنِ"
+      },
+      {
+        "key": "D",
+        "text": "نَحْنُ سَافَرْتُ إِلَى الشَّاطِئِ فِي الأُسْبُوعِ الْمَاضِي"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pilihan A ('السَّائِحُونَ زَارُوا'), B ('فَاطِمَةُ رَكِبَتْ'), dan C ('الْمُسَافِرَانِ وَصَلَا') semuanya sesuai kaidah tashrif Fi'il Madhi. Pilihan D salah karena نَحْنُ seharusnya سَافَرْنَا."
+  },
+  {
+    "id": 33,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan dua fi'il mudhari' yang sesuai fa'ilnya.",
+    "stimulus": "Cermati kesesuaian dhamir dan fi'il mudhari' pada kalimat-kalimat seputar olahraga dan kebugaran berikut:",
+    "question": "Pilihlah DUA kalimat berstruktur Fi'il Mudhari' yang TEPAT sesuai fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "نَحْنُ نُمَارِسُ الرِّيَاضَةَ الْبَدَنِيَّةَ كُلَّ صَبَاحٍ"
+      },
+      {
+        "key": "B",
+        "text": "الطَّالِبَاتُ يَحْفَظْنَ نَظَافَةَ الْفَصْلِ وَالْمَدْرَسَةِ"
+      },
+      {
+        "key": "C",
+        "text": "أَنْتِ يَغْسِلُ يَدَيْكِ بِالصَّابُونِ قَبْلَ الأَكْلِ"
+      },
+      {
+        "key": "D",
+        "text": "هُمْ تَذْهَبُ إِلَى الْمُسْتَشْفَى لِعِيَادَةِ الْمَرِيضِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A benar: 'نَحْنُ' + 'نُمَارِسُ'. Kalimat B benar: 'الطَّالِبَاتُ' (هُنَّ) + 'يَحْفَظْنَ'. Kalimat C salah (أَنْتِ seharusnya تَغْسِلِينَ), dan D salah (هُمْ seharusnya يَذْهَبُونَ)."
+  },
+  {
+    "id": 34,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan dua fi'il madhi yang sesuai fa'ilnya.",
+    "stimulus": "Perhatikan empat kalimat bertema kegiatan wisata berikut ini:",
+    "question": "Pilihlah DUA kalimat yang Fi'il Madhi-nya sesuai dengan fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "أَنْتُمَا شَاهَدْتُمَا شَلَّالَ الْمِيَاهِ فِي الْغَابَةِ"
+      },
+      {
+        "key": "B",
+        "text": "الطَّالِبَتَانِ تَجَوَّلَتَا فِي سُوقِ الْهَدَايَا التَّذْكَارِيَّةِ"
+      },
+      {
+        "key": "C",
+        "text": "أَحْمَدُ وَعَلِيٌّ نَزَلُوا فِي فُنْدُقٍ كَبِيرٍ"
+      },
+      {
+        "key": "D",
+        "text": "أَنْتِ قَضَيْتَ الْعُطْلَةَ فِي الْقَرْيَةِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A benar ('أَنْتُمَا شَاهَدْتُمَا') dan Kalimat B benar ('الطَّالِبَتَانِ تَجَوَّلَتَا'). Kalimat C salah karena subjek berdua (أَحْمَدُ وَعَلِيٌّ) seharusnya memakai نَزَلَا (mutsanna), sedangkan D salah karena أَنْتِ seharusnya قَضَيْتِ."
+  },
+  {
+    "id": 35,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan dua fi'il mudhari' yang sesuai fa'ilnya.",
+    "stimulus": "Evaluasi struktur Fi'il Mudhari' pada kalimat-kalimat berikut:",
+    "question": "Pilihlah DUA kalimat dengan tashrif Fi'il Mudhari' yang BENAR! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "أَنْتُمْ تَتَنَاوَلُونَ الأَطْعِمَةَ الْمُغَذِّيَةَ وَالْمُفِيدَةَ"
+      },
+      {
+        "key": "B",
+        "text": "الأُمُّ تَنْصَحُ أَبْنَاءَهَا بِتَرْكِ السَّهَرِ الطَّوِيلِ"
+      },
+      {
+        "key": "C",
+        "text": "الْمَرِيضَانِ يَشْرَبُونَ الدَّوَاءَ بَعْدَ الطَّعَامِ"
+      },
+      {
+        "key": "D",
+        "text": "أَنْتُنَّ تَفْحَصُونَ الصِّحَّةَ فِي الْمُسْتَوْصَفِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A ('أَنْتُمْ تَتَنَاوَلُونَ') dan Kalimat B ('الأُمُّ تَنْصَحُ') tepat secara gramatikal. Kalimat C salah karena subjek berdua (الْمَرِيضَانِ) seharusnya يَشْرَبَانِ, dan D salah karena أَنْتُنَّ seharusnya تَفْحَصْنَ."
+  },
+  {
+    "id": 36,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan dua fi'il madhi yang sesuai fa'ilnya.",
+    "stimulus": "Perhatikan kalimat-kalimat bertema pariwisata di bawah ini:",
+    "question": "Pilihlah DUA kalimat yang Fi'il Madhi-nya tepat sesuai dhamir/fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "أَنْتُنَّ اسْتَمْتَعْتُنَّ بِالْهَوَاءِ النَّقِيِّ فِي الْجَبَلِ"
+      },
+      {
+        "key": "B",
+        "text": "الزَّائِرُ اشْتَرَى الْهَدَايَا التَّذْكَارِيَّةَ لِأُسْرَتِهِ"
+      },
+      {
+        "key": "C",
+        "text": "السَّائِحَاتُ رَجَعُوا إِلَى بِلَادِهِمْ مَسْرُورِينَ"
+      },
+      {
+        "key": "D",
+        "text": "هُمَا زُرْتَا الْمَدِينَةَ السِّيَاحِيَّةَ أَمْسِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A ('أَنْتُنَّ اسْتَمْتَعْتُنَّ') dan Kalimat B ('الزَّائِرُ اشْتَرَى') benar. Kalimat C salah (السَّائِحَاتُ jamak mu'annats seharusnya رَجَعْنَ), dan D salah (هُمَا seharusnya زَارَتَا)."
+  },
+  {
+    "id": 37,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan dua fi'il mudhari' yang tidak sesuai fa'ilnya.",
+    "stimulus": "Perhatikan dengan teliti! Pada soal evaluasi ini, carilah kalimat yang SALAH / TIDAK SESUAI antara Fi'il Mudhari' dan Fa'ilnya:",
+    "question": "Pilihlah DUA kalimat yang struktur Fi'il Mudhari'-nya TIDAK SESUAI dengan fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "الطَّبِيبَاتُ يَفْحَصُونَ الْمَرْضَى فِي الْعِيَادَةِ"
+      },
+      {
+        "key": "B",
+        "text": "أَنْتِ تَمَارِسُ الرِّيَاضَةَ الصَّبَاحِيَّةَ بِانْتِظَامٍ"
+      },
+      {
+        "key": "C",
+        "text": "الْمَرِيضُ يَتَنَاوَلُ الدَّوَاءَ فِي وَقْتِهِ الْمُحَدَّدِ"
+      },
+      {
+        "key": "D",
+        "text": "نَحْنُ نَشْرَبُ الْمَاءَ الْكَثِيرَ لِصِحَّةِ الْكِلَى"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A TIDAK SESUAI karena 'الطَّبِيبَاتُ' (jamak mu'annats / هُنَّ) dipasangkan dengan 'يَفْحَصُونَ' (seharusnya يَفْحَصْنَ). Kalimat B TIDAK SESUAI karena 'أَنْتِ' dipasangkan dengan 'تَمَارِسُ' (seharusnya تُمَارِسِينَ). Kalimat C dan D sudah benar."
+  },
+  {
+    "id": 38,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan dua fi'il madhi yang tidak sesuai fa'ilnya.",
+    "stimulus": "Evaluasi kesalahan gramatikal pada kalimat-kalimat bertema pariwisata berikut:",
+    "question": "Pilihlah DUA kalimat yang Fi'il Madhi-nya TIDAK SESUAI dengan fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "الطَّالِبَانِ سَافَرُوا إِلَى جَزِيرَةِ لُومْبُوك"
+      },
+      {
+        "key": "B",
+        "text": "مَرْيَمُ زَارَ شَاطِئَ الْبَحْرِ مَعَ صَدِيقَاتِهَا"
+      },
+      {
+        "key": "C",
+        "text": "السُّيَّاحُ شَاهَدُوا الآثَارَ التَّارِيخِيَّةَ الْقَدِيمَةَ"
+      },
+      {
+        "key": "D",
+        "text": "أَنَا رَكِبْتُ الْحَافِلَةَ السِّيَاحِيَّةَ صَبَاحًا"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A TIDAK SESUAI karena 'الطَّالِبَانِ' (dua orang / mutsanna) memakai 'سَافَرُوا' (jamak; seharusnya سَافَرَا). Kalimat B TIDAK SESUAI karena 'مَرْيَمُ' (mu'annats) memakai 'زَارَ' (mudzakkar; seharusnya زَارَتْ). Kalimat C dan D sudah benar."
+  },
+  {
+    "id": 39,
+    "category": "الصحة (الفعل المضارع)",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema kesehatan, Murid menentukan dua fi'il mudhari' yang tidak sesuai fa'ilnya.",
+    "stimulus": "Temukan ketidaksesuaian tashrif dhamir dan Fi'il Mudhari' pada pilihan kalimat berikut:",
+    "question": "Pilihlah DUA kalimat yang Fi'il Mudhari'-nya TIDAK SESUAI dengan fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "أَنْتُمَا تَذْهَبُونَ إِلَى الْمُسْتَشْفَى لِزِيَارَةِ الصَّدِيقِ"
+      },
+      {
+        "key": "B",
+        "text": "الْمُمَرِّضَةُ يَعْتَنِي بِالْمَرْضَى لَيْلًا وَنَهَارًا"
+      },
+      {
+        "key": "C",
+        "text": "الطُّلَّابُ يُحَافِظُونَ عَلَى نَظَافَةِ الْبِيئَةِ"
+      },
+      {
+        "key": "D",
+        "text": "أَنْتَ تَغْسِلُ يَدَيْكَ قَبْلَ تَنَاوُلِ الطَّعَامِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A TIDAK SESUAI karena 'أَنْتُمَا' (kalian berdua) memakai 'تَذْهَبُونَ' (jamak; seharusnya تَذْهَبَانِ). Kalimat B TIDAK SESUAI karena 'الْمُمَرِّضَةُ' (mu'annats) memakai 'يَعْتَنِي' (mudzakkar; seharusnya تَعْتَنِي). Kalimat C dan D sudah benar."
+  },
+  {
+    "id": 40,
+    "category": "السياحة (الفعل الماضي)",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan beberapa pilihan kalimat bertema pariwisata, Murid menentukan dua fi'il madhi yang tidak sesuai fa'ilnya.",
+    "stimulus": "Evaluasi struktur kalimat lampau (Fi'il Madhi) bertema wisata berikut ini:",
+    "question": "Pilihlah DUA kalimat yang struktur Fi'il Madhi-nya TIDAK SESUAI dengan fa'ilnya! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "الطَّالِبَتَانِ وَصَلَا إِلَى الْمَدِينَةِ السِّيَاحِيَّةِ ظُهْرًا"
+      },
+      {
+        "key": "B",
+        "text": "أَنْتُمْ قَضَيْنَا الْعُطْلَةَ فِي الْجَبَلِ الْأَخْضَرِ"
+      },
+      {
+        "key": "C",
+        "text": "الزَّائِرَاتُ التَقَطْنَ الصُّوَرَ أَمَامَ الْقَصْرِ"
+      },
+      {
+        "key": "D",
+        "text": "هُوَ سَافَرَ إِلَى بِلَادٍ بَعِيدَةٍ لِلسِّيَاحَةِ"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Kalimat A TIDAK SESUAI karena 'الطَّالِبَتَانِ' (mutsanna mu'annats) memakai 'وَصَلَا' (mutsanna mudzakkar; seharusnya وَصَلَتَا). Kalimat B TIDAK SESUAI karena 'أَنْتُمْ' memakai 'قَضَيْنَا' (dhamir نَحْنُ; seharusnya قَضَيْتُمْ). Kalimat C dan D sudah benar."
+  }
+];
+
+// DATA KISI-KISI & SOAL SEJARAH KELAS XI (PAS GANJIL)
+const SEJARAH_SUMMARY = {
+  "title": "Ringkasan Kilat Sejarah Kelas XI (Kisi-Kisi PAS Ganjil)",
+  "sections": [
+    {
+      "category": "1. Kolonialisme, Imperialisme, & Kedatangan Bangsa Eropa",
+      "points": [
+        "**Latar Belakang Kedatangan Bangsa Eropa**: Jatuhnya Konstantinopel ke tangan Turki Usmani (1453) yang memutus jalur perdagangan rempah Asia–Eropa, semangat **3G** (*Gold* = mencari kekayaan/logam mulia, *Glory* = kejayaan/wilayah jajahan, *Gospel* = menyebarkan agama Nasrani), serta kemajuan teknologi pelayaran (kompas, kapal karavel) dan teori heliosentris Copernicus.",
+        "**Kolonialisme vs Imperialisme**:",
+        "  • **Kolonialisme**: Penguasaan wilayah oleh suatu negara untuk menguras sumber daya alam dan menjadikannya daerah permukiman/eksploitasi.",
+        "  • **Imperialisme**: Sistem politik menanamkan pengaruh dan kekuasaan atas bangsa lain (Imperialisme Kuno oleh Portugis/Spanyol berorientasi 3G; Imperialisme Modern pasca Revolusi Industri berorientasi bahan baku industri & pasar).",
+        "**Jalur Pelayaran Eropa**: Portugis (Bartholomeus Diaz, Vasco da Gama, Alfonso de Albuquerque menaklukkan Malaka 1511), Spanyol (Magelhaens & Sebastian del Cano tiba di Maluku 1521, diselesaikan via Perjanjian Saragosa 1529), Belanda (Cornelis de Houtman tiba di Banten 1596)."
+      ]
+    },
+    {
+      "category": "2. Monopoli VOC & Kebijakan Pemerintah Hindia Belanda",
+      "points": [
+        "**Monopoli Perdagangan VOC (1602–1799)**: Dibentuk atas prakarsa Johan van Oldenbarnevelt dengan **Hak Oktroi** (hak istimewa mencetak uang, memiliki tentara, membuat perjanjian, monopoli dagang). Praktik monopoli: **Ekstirpasi** (menebang kelebihan pohon rempah agar harga stabil), **Pelayaran Hongi** (patroli perahu kora-kora mengawasi penyelundupan rempah di Maluku), **Verplichte Leverantie** (penyerahan wajib hasil bumi), dan **Contingenten** (pajak hasil bumi). VOC bangkrut akibat korupsi pejabat, biaya perang besar, dan persaingan dagang.",
+        "**Kebijakan Gubernur Jenderal Hindia Belanda**:",
+        "  • **Herman Willem Daendels (1808–1811)**: Membangun **Jalan Raya Pos (*De Grote Postweg*)** Anyer–Panarukan dengan kerja rodi untuk pertahanan melawan Inggris, mendirikan pabrik senjata di Gresik/Semarang.",
+        "  • **Thomas Stamford Raffles (1811–1816, masa Inggris)**: Menerapkan sistem **Sewa Tanah (*Landrente*)**, menghapus kerja rodi dan perbudakan, membagi Pulau Jawa menjadi 16 karesidenan, serta menulis buku *History of Java*.",
+        "  • **Johannes van den Bosch (1830)**: Menerapkan **Sistem Tanam Paksa (*Cultuurstelsel*)** untuk menutup kas Belanda yang kosong akibat Perang Diponegoro dan Perang Kemerdekaan Belgia. Mewajibkan 1/5 tanah ditanami tanaman ekspor (kopi, tebu, nila), namun praktiknya menyimpang (tanah subur diambil hampir seluruhnya, gagal panen ditanggung petani, kerja melebihi 66 hari).",
+        "**Politik Etis (1901) & Dampak Penjajahan**:",
+        "  • Dipelopori **Conrad Theodor van Deventer** melalui tulisan *Een Eereschuld* (Utang Kehormatan) dengan **Trias Van Deventer**: **Irigasi** (pengairan), **Edukasi** (pendidikan), dan **Emigrasi** (transmigrasi).",
+        "  • **Dampak Penjajahan**: Politik (hilangnya kedaulatan raja lokal & sistem *indirect rule*), Ekonomi (monopoli, kemiskinan rakyat akibat tanam paksa & UU Agraria 1870), Sosial (stratifikasi rasial: Eropa, Timur Asing, Pribumi), Budaya (westernisasi, gaya hidup & arsitektur)."
+      ]
+    },
+    {
+      "category": "3. Perlawanan Daerah Melawan Penjajahan",
+      "points": [
+        "**Perang Makassar (1666–1669)**: Dipimpin **Sultan Hasanuddin** (*Ayam Jantan dari Timur*) melawan monopoli VOC (Cornelis Speelman yang bersekutu dengan Aru Palakka dari Bone). Diakhiri **Perjanjian Bongaya (1667)**.",
+        "**Perang Banten (1680-an)**: Dipimpin **Sultan Ageng Tirtayasa** menolak monopoli VOC; dilemahkan oleh politik adu domba (*devide et impera*) VOC melalui putranya sendiri, **Sultan Haji**.",
+        "**Perang Maluku / Pattimura (1817)**: Dipimpin **Thomas Matulessy (Kapitan Pattimura)** dan **Christina Martha Tiahahu** di Saparua karena kembalinya Belanda menghidupkan monopoli rempah dan kerja rodi.",
+        "**Perang Padri (1821–1837)**: Bermula dari konflik internal kaum Padri (**Tuanku Imam Bonjol**) melawan kaum Adat di Minangkabau, kemudian bersatu melawan Belanda setelah kaum Adat sadar akan kelicikan Belanda. Belanda menerapkan taktik **Benteng Stelsel**.",
+        "**Perang Diponegoro / Perang Jawa (1825–1830)**: Dipimpin **Pangeran Diponegoro** akibat campur tangan Belanda di Keraton Yogyakarta, pajak mencekik, dan pemasangan patok jalan melintasi makam leluhur di Tegalrejo. Dipatahkan dengan taktik **Benteng Stelsel** Jenderal De Kock.",
+        "**Perang Banjar (1859–1905)**: Dipimpin **Pangeran Antasari** melawan intervensi Belanda dalam suksesi Kesultanan Banjar (pengangkatan Tamjidillah) dan monopoli tambang batu bara.",
+        "**Perang Aceh (1873–1904)**: Dipimpin **Teuku Umar, Cut Nyak Dien, Panglima Polim, Teungku Chik di Tiro**. Belanda mengirim **Dr. Snouck Hurgronje** meneliti sosial-budaya Aceh (buku *De Atjehers*) dengan strategi mengadu domba kaum Uleebalang (bangsawan) dan kaum Ulama."
+      ]
+    },
+    {
+      "category": "4. Kebangkitan Nasional, Nasionalisme Asia, & Pergerakan Nasional",
+      "points": [
+        "**Nasionalisme di Asia**: Menginspirasi kebangkitan bangsa Indonesia: **India** (Mahatma Gandhi dengan ajaran *Ahimsa, Hartal, Satyagraha, Swadesi*), **Tiongkok** (Dr. Sun Yat Sen dengan ajaran *San Min Chu I*: Nasionalisme, Demokrasi, Sosialisme), **Filipina** (Jose Rizal dengan gerakan *Liga Filipina* dan novel *Noli Me Tangere*), serta kemenangan Jepang atas Rusia (1905).",
+        "**Kebangkitan Nasional & Pendidikan Pergerakan**: Lahirnya golongan terpelajar akibat Politik Etis melahirkan organisasi modern. Pendidikan nasional dipelopori **Ki Hajar Dewantara** mendirikan **Taman Siswa (1922)** dengan semboyan *Ing Ngarso Sung Tulodo, Ing Madyo Mangun Karso, Tut Wuri Handayani* (menentang *Ordonansi Sekolah Liar*), serta **Mohammad Syafei** mendirikan **INS Kayutanam**.",
+        "**Organisasi Pergerakan Nasional & Tokohnya**:",
+        "  • **Budi Utomo (20 Mei 1908)**: Digagas dr. Wahidin Sudirohusodo, didirikan **dr. Sutomo** & mahasiswa STOVIA (awal mula Kebangkitan Nasional).",
+        "  • **Sarekat Islam (1911/1912)**: Berawal dari Sarekat Dagang Islam (H. Samanhudi) untuk melindungi pedagang pribumi, berkembang pesat menjadi gerakan massa nasional di bawah **H.O.S. Tjokroaminoto**.",
+        "  • **Indische Partij (1912)**: Didirikan **Tiga Serangkai** (Douwes Dekker, Tjipto Mangunkusumo, Suwardi Suryaningrat) sebagai partai politik pertama yang tegas menuntut kemerdekaan Hindia (*Indie los van Holland*).",
+        "  • **Muhammadiyah (1912)**: Didirikan **K.H. Ahmad Dahlan** di Yogyakarta bergerak di bidang pembaruan pendidikan, sosial, dan kesehatan modern.",
+        "  • **PNI (Partai Nasional Indonesia, 1927)**: Didirikan **Ir. Soekarno** berhaluan nasionalisme sekuler non-kooperatif dengan asas *Marhaenisme* dan *Self-help*.",
+        "**Strategi Pergerakan, Pers, Kongres Pemuda, & Kongres Perempuan**:",
+        "  • **Strategi Pergerakan**: **Kooperatif** (bersedia duduk di dewan rakyat/Volksraad, misal Parindra, Gapi) vs **Non-Kooperatif** (menolak kerja sama dengan penjajah, misal PNI, PI, PKI).",
+        "  • **Peran Pers**: Media penyebar kesadaran nasional & kritik kolonial, seperti *Medan Prijaji* (**Tirto Adhi Soerjo** — Bapak Pers Nasional), *Oetoesan Hindia*, *De Expres*, *Indonesia Merdeka*.",
+        "  • **Kongres Pemuda I (1926)** dipimpin M. Tabrani; **Kongres Pemuda II (27–28 Oktober 1928)** dipimpin **Soegondo Djojopoespito** menghasilkan **Sumpah Pemuda** (Satu Nusa, Satu Bangsa, Satu Bahasa) dan dikumandangkannya lagu *Indonesia Raya* karya **W.R. Supratman**.",
+        "  • **Kongres Perempuan Indonesia I (22 Desember 1928)** di Yogyakarta menyatukan organisasi perempuan (Poetri Mardika, Aisyiyah, Wanita Taman Siswa) memperjuangkan hak pendidikan perempuan, perbaikan undang-undang perkawinan, dan cikal bakal **Hari Ibu**.",
+        "  • **Nilai Perjuangan Tokoh Nasional**: Cinta tanah air, persatuan melampaui sekat suku/agama, pantang menyerah, rela berkorban, dan mendahulukan kepentingan bangsa."
+      ]
+    }
+  ]
+};
+
+const SEJARAH_QUESTIONS = [
+  {
+    "id": 1,
+    "category": "Kolonialisme & Bangsa Eropa",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi faktor pendorong kedatangan bangsa Eropa ke Nusantara",
+    "stimulus": "Pada tahun 1453, Kota Konstantinopel jatuh ke tangan Kesultanan Turki Usmani di bawah pimpinan Sultan Mehmed II. Peristiwa tersebut menutup akses jalur perdagangan darat rempah-rempah dari Asia menuju Laut Tengah bagi para pedagang Eropa.",
+    "question": "Dampak langsung peristiwa jatuhnya Konstantinopel tersebut terhadap sejarah pelayaran bangsa Eropa adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bangsa Eropa menghentikan seluruh kegiatan perdagangan rempah-rempah dari Asia"
+      },
+      {
+        "key": "B",
+        "text": "Mendorong bangsa-bangsa Eropa melakukan penjelajahan samudra untuk menemukan jalur laut langsung menuju daerah penghasil rempah-rempah di Timur"
+      },
+      {
+        "key": "C",
+        "text": "Terjadinya kerja sama militer antara Portugis dan Turki Usmani untuk menguasai Malaka"
+      },
+      {
+        "key": "D",
+        "text": "Bangsa Eropa mengalihkan seluruh perekonomiannya dari perdagangan ke sektor pertanian lokal"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Ditutupnya akses Konstantinopel menyebabkan harga rempah-rempah di Eropa melambung tinggi, sehingga memicu penjelajahan samudra oleh Portugis, Spanyol, Inggris, dan Belanda dengan semangat 3G (Gold, Glory, Gospel)."
+  },
+  {
+    "id": 2,
+    "category": "Kolonialisme & Bangsa Eropa",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Membedakan konsep kolonialisme dan imperialisme kuno dengan imperialisme modern",
+    "stimulus": "Sejarah mencatat perbedaan orientasi penguasaan wilayah oleh bangsa Barat sebelum dan sesudah terjadinya Revolusi Industri di Inggris pada abad ke-18.",
+    "question": "Perbedaan mendasar antara imperialisme kuno (Portugis & Spanyol) dan imperialisme modern (Inggris & Belanda abad ke-19) terletak pada tujuannya, yaitu...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Imperialisme kuno berorientasi pada pencarian bahan baku industri dan pasar, sedangkan imperialisme modern berorientasi pada semboyan 3G"
+      },
+      {
+        "key": "B",
+        "text": "Imperialisme kuno dilandasi semangat Gold, Glory, dan Gospel (3G), sedangkan imperialisme modern berfokus pada penguasaan sumber bahan mentah, pasar hasil industri, dan penanaman modal"
+      },
+      {
+        "key": "C",
+        "text": "Imperialisme kuno tidak pernah mendirikan benteng pertahanan di wilayah jajahan"
+      },
+      {
+        "key": "D",
+        "text": "Imperialisme modern dilakukan semata-mata untuk menyebarkan misi keagamaan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Imperialisme kuno berlangsung sebelum Revolusi Industri dengan semboyan 3G (kekayaan, kejayaan, penyebaran agama). Imperialisme modern lahir setelah Revolusi Industri untuk mencari bahan baku pabrik, daerah pemasaran produk, dan investasi modal."
+  },
+  {
+    "id": 3,
+    "category": "Monopoli VOC",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi bentuk praktik monopoli perdagangan VOC di Maluku",
+    "stimulus": "Untuk mempertahankan harga jual cengkih dan pala tetap tinggi di pasar Eropa, VOC sering menghadapi masalah kelebihan produksi rempah-rempah di Kepulauan Maluku.",
+    "question": "Kebijakan VOC berupa penebangan dan pemusnahan tanaman rempah-rempah milik rakyat Maluku apabila jumlahnya dinilai melebihi kebutuhan pasar disebut...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Verplichte Leverantie"
+      },
+      {
+        "key": "B",
+        "text": "Contingenten"
+      },
+      {
+        "key": "C",
+        "text": "Hak Ekstirpasi"
+      },
+      {
+        "key": "D",
+        "text": "Preanger Stelsel"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Hak Ekstirpasi adalah hak VOC untuk memusnahkan/menebang kelebihan pohon rempah-rempah agar produksi tidak melimpah dan harga di pasaran Eropa tetap tinggi. Pelayaran Hongi adalah patroli laut yang mengawasi pelaksanaan monopoli tersebut."
+  },
+  {
+    "id": 4,
+    "category": "Monopoli VOC",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis faktor internal dan eksternal penyebab kebangkrutan VOC",
+    "stimulus": "Pada tanggal 31 Desember 1799, kongsi dagang raksasa Belanda (VOC) resmi dibubarkan oleh pemerintah Republik Bataaf setelah berkuasa hampir dua abad di Nusantara.",
+    "question": "Faktor internal utama yang menyebabkan VOC mengalami kebangkrutan finansial yang parah pada akhir abad ke-18 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Persaingan dagang dengan kongsi dagang Inggris (EIC) dan Perancis"
+      },
+      {
+        "key": "B",
+        "text": "Maraknya praktik korupsi di kalangan pejabat VOC, pembukuan yang curang, serta tingginya beban biaya perang memadamkan perlawanan rakyat"
+      },
+      {
+        "key": "C",
+        "text": "Berubahnya selera konsumen Eropa yang tidak lagi menyukai rempah-rempah"
+      },
+      {
+        "key": "D",
+        "text": "Seluruh armada kapal dagang VOC tenggelam akibat badai di Samudra Hindia"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Secara internal, VOC bangkrut akibat korupsi sistemik oleh pegawainya (hingga diplesetkan menjadi Vergaan Onder Corruptie), tingginya biaya operasional dan militer untuk menghadapi berbagai perlawanan kerajaan lokal, serta beban pembagian dividen."
+  },
+  {
+    "id": 5,
+    "category": "Kebijakan Gubernur Jenderal",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi kebijakan Gubernur Jenderal Herman Willem Daendels",
+    "stimulus": "Herman Willem Daendels diangkat menjadi Gubernur Jenderal Hindia Belanda (1808–1811) oleh Raja Louis Napoleon dengan tugas utama mempertahankan Pulau Jawa dari ancaman serangan Inggris.",
+    "question": "Salah satu kebijakan monumental Daendels di bidang pertahanan dan infrastruktur yang dikerjakan dengan sistem kerja rodi sehingga menelan ribuan korban jiwa rakyat pribumi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menerapkan sistem sewa tanah (landrente) di seluruh Pulau Jawa"
+      },
+      {
+        "key": "B",
+        "text": "Membangun Jalan Raya Pos (De Grote Postweg) sepanjang ±1.000 km dari Anyer hingga Panarukan"
+      },
+      {
+        "key": "C",
+        "text": "Membuka kebun raya penelitian botani di Bogor"
+      },
+      {
+        "key": "D",
+        "text": "Menghapuskan seluruh bentuk pajak hasil bumi di wilayah pedesaan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Daendels memerintahkan pembangunan Jalan Raya Pos dari Anyer (Banten) hingga Panarukan (Jawa Timur) guna mempercepat mobilisasi pasukan dan logistik perang menghadapi invasi Inggris."
+  },
+  {
+    "id": 6,
+    "category": "Kebijakan Gubernur Jenderal",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis kebijakan sistem sewa tanah (Landrente) masa Thomas Stamford Raffles",
+    "stimulus": "Selama masa pemerintahan Inggris di Hindia (1811–1816), Letnan Gubernur Thomas Stamford Raffles berupaya mengganti sistem feodal Belanda dengan sistem ekonomi liberal yang terinspirasi dari Inggris di India.",
+    "question": "Prinsip utama kebijakan Sistem Sewa Tanah (Landrente) yang diterapkan oleh Thomas Stamford Raffles adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Petani wajib menyerahkan seperlima tanahnya untuk ditanami komoditas ekspor milik pemerintah"
+      },
+      {
+        "key": "B",
+        "text": "Seluruh tanah merupakan milik pemerintah kolonial, sehingga petani dianggap sebagai penyewa yang wajib membayar pajak sewa tanah secara tunai sesuai tingkat kesuburan tanah"
+      },
+      {
+        "key": "C",
+        "text": "Bupati diberi hak penuh untuk memungut pajak secara sewenang-wenang dari petani"
+      },
+      {
+        "key": "D",
+        "text": "Perdagangan rempah-rempah dimonopoli sepenuhnya oleh perusahaan swasta Inggris"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dalam sistem Landrente Raffles, pemerintah dianggap pemilik seluruh tanah, sehingga rakyat yang menggarap wajib membayar sewa tanah dalam bentuk uang tunai. Namun sistem ini gagal karena masyarakat Jawa belum terbiasa dengan ekonomi uang dan keterbatasan aparat pengukur tanah."
+  },
+  {
+    "id": 7,
+    "category": "Sistem Tanam Paksa",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis latar belakang dan penyimpangan pelaksanaan Sistem Tanam Paksa (Cultuurstelsel)",
+    "stimulus": "Pada tahun 1830, Gubernur Jenderal Johannes van den Bosch memperkenalkan Cultuurstelsel (Sistem Tanam Paksa) yang secara teoretis menetapkan petani menyerahkan 1/5 (20%) tanahnya untuk ditanami tanaman ekspor dan dibebaskan dari pajak tanah.",
+    "question": "Penyimpangan nyata yang terjadi di lapangan sehingga membuat rakyat pribumi mengalami kelaparan hebat (seperti di Demak dan Grobogan) akibat Cultuurstelsel adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tanah yang digunakan untuk tanaman ekspor mencapai hampir 1/2 hingga seluruh tanah subur petani, serta petani tetap dikenai pajak tanah"
+      },
+      {
+        "key": "B",
+        "text": "Pemerintah Belanda menanggung seluruh kerugian finansial apabila terjadi gagal panen akibat hama atau bencana"
+      },
+      {
+        "key": "C",
+        "text": "Petani dibebaskan memilih jenis tanaman pangan lokal sesuai kebutuhan keluarga"
+      },
+      {
+        "key": "D",
+        "text": "Waktu kerja di perkebunan pemerintah dibatasi maksimal 30 hari dalam satu tahun"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penyimpangan Cultuurstelsel meliputi pengambilan lahan subur hingga lebih dari setengah luas lahan petani, petani tetap dibebani pajak tanah, kerugian gagal panen ditanggung petani, serta adanya sistem Cultuurprocenten (bonus bagi pejabat/bupati yang menyetorkan hasil melebihi target)."
+  },
+  {
+    "id": 8,
+    "category": "Politik Etis",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dampak edukasi dalam Trias Van Deventer terhadap lahirnya kesadaran nasional",
+    "stimulus": "Kritik tajam dari kaum humanis Belanda seperti Conrad Theodor van Deventer (melalui artikel 'Een Eereschuld') mendorong Ratu Wilhelmina mencanangkan Politik Etis pada tahun 1901 dengan program Irigasi, Emigrasi, dan Edukasi.",
+    "question": "Dampak terpenting bagi bangsa Indonesia dari pelaksanaan program Edukasi dalam Politik Etis meskipun awalnya bertujuan mencetak pegawai administrasi kolonial bergaji murah adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh rakyat pribumi di pelosok desa langsung bebas dari buta huruf"
+      },
+      {
+        "key": "B",
+        "text": "Lahirnya golongan terpelajar (elite intelektual baru) yang kelak menjadi pelopor dan penggerak organisasi pergerakan nasional modern"
+      },
+      {
+        "key": "C",
+        "text": "Terhapusnya diskriminasi rasial antara anak-anak Eropa dan pribumi di sekolah Belanda"
+      },
+      {
+        "key": "D",
+        "text": "Para lulusan sekolah Belanda bersedia mempertahankan kekuasaan kolonial selamanya"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Program Edukasi menjadi 'senjata makan tuan' bagi Belanda karena melahirkan kaum terpelajar seperti dr. Sutomo, Tjipto Mangunkusumo, Suwardi Suryaningrat, dan Soekarno yang memimpin pergerakan nasional melawan penjajahan."
+  },
+  {
+    "id": 9,
+    "category": "Dampak Penjajahan Belanda",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi dampak penjajahan Belanda di bidang sosial dan politik",
+    "stimulus": "Pemerintah kolonial Hindia Belanda menerapkan aturan hukum dan struktur sosial yang membagi penduduk menjadi tiga golongan status hukum yang berbeda.",
+    "question": "Urutan stratifikasi sosial masyarakat pada masa penjajahan Belanda dari lapisan tertinggi hingga terendah yang berdampak pada diskriminasi hak hukum dan pendidikan adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Golongan Pribumi – Golongan Timur Asing – Golongan Eropa"
+      },
+      {
+        "key": "B",
+        "text": "Golongan Eropa – Golongan Timur Asing (Tionghoa, Arab, India) – Golongan Pribumi (Inlander)"
+      },
+      {
+        "key": "C",
+        "text": "Golongan Bangsawan – Golongan Pedagang – Golongan Eropa"
+      },
+      {
+        "key": "D",
+        "text": "Golongan Timur Asing – Golongan Eropa – Golongan Pribumi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Berdasarkan Indische Staatsregeling, strata tertinggi adalah Golongan Eropa, disusul Golongan Timur Asing, dan lapisan terbawah adalah Golongan Pribumi (Inlander) yang mengalami diskriminasi hukum, pajak, dan akses pendidikan."
+  },
+  {
+    "id": 10,
+    "category": "Perlawanan Daerah",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi perlawanan Sultan Hasanuddin di Makassar dan Perjanjian Bongaya",
+    "stimulus": "Kesultanan Gowa-Tallo di Sulawesi Selatan memiliki pelabuhan Somba Opu yang ramai dan menerapkan prinsip perdagangan bebas ('Mare Liberum'), sehingga menentang keras monopoli VOC.",
+    "question": "Perjanjian yang terpaksa ditandatangani oleh Sultan Hasanuddin pada tahun 1667 setelah VOC bersekutu dengan Aru Palakka dari Kerajaan Bone adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perjanjian Giyanti"
+      },
+      {
+        "key": "B",
+        "text": "Perjanjian Bongaya"
+      },
+      {
+        "key": "C",
+        "text": "Perjanjian Salatiga"
+      },
+      {
+        "key": "D",
+        "text": "Plakat Pendek"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Perjanjian Bongaya (18 November 1667) memaksa Kesultanan Gowa mengakui monopoli dagang VOC, menyerahkan benteng-benteng pertahanan (termasuk Benteng Ujung Pandang yang diubah menjadi Fort Rotterdam), dan mengakui kedaulatan Kerajaan Bone."
+  },
+  {
+    "id": 11,
+    "category": "Perlawanan Daerah",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menganalisis sebab khusus Perang Diponegoro dan strategi Benteng Stelsel Belanda",
+    "stimulus": "Perang Diponegoro (1825–1830) merupakan salah satu perang terbesar yang nyaris menguras kas keuangan pemerintah kolonial Hindia Belanda.",
+    "question": "Sebab khusus yang memicu pecahnya Perang Diponegoro pada Juli 1825 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembuatan jalan kereta api yang melewati alun-alun Keraton Surakarta"
+      },
+      {
+        "key": "B",
+        "text": "Pemasangan patok-patok pembangunan jalan oleh Belanda yang melintasi tanah dan makam leluhur Pangeran Diponegoro di Tegalrejo tanpa izin"
+      },
+      {
+        "key": "C",
+        "text": "Penghapusan jabatan patih di Kesultanan Yogyakarta"
+      },
+      {
+        "key": "D",
+        "text": "Penangkapan Tuanku Imam Bonjol di Sumatera Barat"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sebab khusus Perang Diponegoro adalah tindakan Residen Smissaert dan Patih Danurejo IV memasang patok jalan melewati makam leluhur Pangeran Diponegoro di Tegalrejo tanpa persetujuannya, lalu mengganti patok itu dengan tombak sebagai tanda perang."
+  },
+  {
+    "id": 12,
+    "category": "Perlawanan Daerah",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dinamika Perang Padri di Minangkabau dan perubahan aliansi perlawanan",
+    "stimulus": "Perang Padri di Sumatera Barat (1821–1837) terbagi ke dalam beberapa fase penting yang memperlihatkan perubahan peta konflik antara kaum Padri, kaum Adat, dan pemerintah kolonial Belanda.",
+    "question": "Mengapa pada fase kedua (sekitar tahun 1831–1837) kaum Adat berbalik bersekutu dengan kaum Padri di bawah Tuanku Imam Bonjol untuk melawan Belanda?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Karena Belanda melarang seluruh aktivitas perdagangan lada di pantai barat Sumatera"
+      },
+      {
+        "key": "B",
+        "text": "Karena kaum Adat menyadari kelicikan Belanda yang justru merampas kedaulatan wilayah Minangkabau, merendahkan penghulu adat, dan memaksakan kerja rodi melalui Plakat Panjang"
+      },
+      {
+        "key": "C",
+        "text": "Karena kaum Padri menyerahkan kekuasaan penuh kepada Gubernur Jenderal Van den Bosch"
+      },
+      {
+        "key": "D",
+        "text": "Karena bantuan militer dari Kesultanan Aceh tiba di Bukit Tinggi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kaum Adat menyadari bahwa Belanda hanya memanfaatkan konflik internal untuk menguasai Minangkabau dan menindas rakyat melalui kerja paksa dan pajak, sehingga kaum Adat dan kaum Padri bersatu dalam Sumpah Sati Bukit Marapalam melawan Belanda."
+  },
+  {
+    "id": 13,
+    "category": "Perlawanan Daerah",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi strategi Belanda menaklukkan Aceh melalui penelitian Dr. Snouck Hurgronje",
+    "stimulus": "Kesultanan Aceh memberikan perlawanan gigih selama puluhan tahun (1873–1904) di bawah pimpinan Teuku Umar, Cut Nyak Dien, dan Panglima Polim sehingga pasukan Belanda mengalami kebuntuan.",
+    "question": "Saran strategi yang direkomendasikan oleh Dr. Snouck Hurgronje setelah meneliti masyarakat Aceh untuk melemahkan perlawanan rakyat Aceh adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajak seluruh ulama Aceh berunding damai di Batavia"
+      },
+      {
+        "key": "B",
+        "text": "Memecah belah persatuan masyarakat Aceh antara kaum bangsawan (Uleebalang) yang diajak bekerja sama dengan kaum Ulama yang harus ditumpas secara militer"
+      },
+      {
+        "key": "C",
+        "text": "Menarik seluruh pasukan marsose Belanda dari wilayah Aceh Besar"
+      },
+      {
+        "key": "D",
+        "text": "Memberikan otonomi penuh dan kebebasan berdagang di Selat Malaka"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Snouck Hurgronje menyarankan politik devide et impera dengan mendekati golongan Uleebalang (bangsawan sekuler) agar tunduk pada Belanda, sementara kaum Ulama yang mengobarkan semangat jihad dihadapi dengan kekerasan militer pasukan Marsose."
+  },
+  {
+    "id": 14,
+    "category": "Perlawanan Daerah",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi tokoh dan penyebab Perang Banten, Perang Banjar, dan Perang Maluku",
+    "stimulus": "Perlawanan rakyat di berbagai kepulauan Nusantara dipimpin oleh tokoh-tokoh heroik daerah melawan keserakahan monopoli dan intervensi keraton oleh Belanda.",
+    "question": "Pasangan tokoh pemimpin perlawanan dan wilayah perangnya yang BENAR di bawah ini adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pangeran Antasari memimpin Perang Maluku di Saparua"
+      },
+      {
+        "key": "B",
+        "text": "Kapitan Pattimura dan Christina Martha Tiahahu memimpin perlawanan di Maluku (Saparua) tahun 1817"
+      },
+      {
+        "key": "C",
+        "text": "Sultan Ageng Tirtayasa memimpin Perang Banjar di Kalimantan Selatan"
+      },
+      {
+        "key": "D",
+        "text": "Sultan Hasanuddin memimpin perlawanan di Kesultanan Banten"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kapitan Pattimura (Thomas Matulessy) dan Christina Martha Tiahahu memimpin perlawanan rakyat Maluku di Saparua (1817). Sultan Ageng Tirtayasa memimpin Perang Banten, dan Pangeran Antasari memimpin Perang Banjar."
+  },
+  {
+    "id": 15,
+    "category": "Nasionalisme Asia",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi ajaran gerakan nasionalisme di India, Tiongkok, dan Filipina",
+    "stimulus": "Munculnya nasionalisme di kawasan Asia pada awal abad ke-20 menjadi inspirasi moral bahwa bangsa-bangsa Asia mampu bangkit membebaskan diri dari dominasi imperialisme Barat.",
+    "question": "Ajaran perjuangan Mahatma Gandhi di India yang menyerukan gerakan memakai produk buatan dalam negeri sendiri dan memboikot barang-barang buatan Inggris dikenal dengan istilah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ahimsa"
+      },
+      {
+        "key": "B",
+        "text": "Swadesi"
+      },
+      {
+        "key": "C",
+        "text": "San Min Chu I"
+      },
+      {
+        "key": "D",
+        "text": "Liga Filipina"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Swadesi adalah gerakan mencintai dan memakai produk buatan bangsa sendiri untuk mematahkan ekonomi kolonial Inggris. Ahimsa adalah anti-kekerasan, San Min Chu I adalah ajaran Dr. Sun Yat Sen di Tiongkok, dan Liga Filipina didirikan Jose Rizal."
+  },
+  {
+    "id": 16,
+    "category": "Kebangkitan Nasional",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi berdirinya Budi Utomo sebagai tonggak Kebangkitan Nasional",
+    "stimulus": "Pada tanggal 20 Mei 1908, para mahasiswa sekolah kedokteran STOVIA di Batavia mendirikan organisasi modern pertama di Indonesia setelah mendapat dorongan gagasan dari dr. Wahidin Sudirohusodo.",
+    "question": "Tokoh ketua pertama organisasi Budi Utomo yang diperingati sebagai tonggak Hari Kebangkitan Nasional Indonesia adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "H.O.S. Tjokroaminoto"
+      },
+      {
+        "key": "B",
+        "text": "dr. Sutomo"
+      },
+      {
+        "key": "C",
+        "text": "Douwes Dekker"
+      },
+      {
+        "key": "D",
+        "text": "Ir. Soekarno"
+      }
+    ],
+    "answer": "B",
+    "explanation": "dr. Sutomo bersama rekan-rekan mahasiswa STOVIA (seperti Goenawan Mangoenkoesoemo dan Soeradji) mendirikan Budi Utomo pada 20 Mei 1908 atas inspirasi dana pendidikan dari dr. Wahidin Sudirohusodo."
+  },
+  {
+    "id": 17,
+    "category": "Organisasi Pergerakan",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Membandingkan tujuan dan ciri khas organisasi Sarekat Islam, Indische Partij, dan PNI",
+    "stimulus": "Organisasi pergerakan nasional memiliki corak ideologi dan latar belakang pendirian yang beragam sesuai visi para tokohnya.",
+    "question": "Organisasi pergerakan nasional yang didirikan oleh Tiga Serangkai pada tahun 1912 dan dikenal sebagai partai politik pertama yang secara tegas dan terbuka menuntut kemerdekaan Hindia dari Belanda adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Budi Utomo"
+      },
+      {
+        "key": "B",
+        "text": "Indische Partij"
+      },
+      {
+        "key": "C",
+        "text": "Muhammadiyah"
+      },
+      {
+        "key": "D",
+        "text": "Perhimpunan Indonesia"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Indische Partij (didirikan 25 Desember 1912 oleh E.F.E. Douwes Dekker, dr. Tjipto Mangunkusumo, dan Suwardi Suryaningrat) adalah organisasi pertama yang secara terang-terangan bergerak di bidang politik dengan semboyan 'Indie los van Holland' (Hindia bebas dari Belanda)."
+  },
+  {
+    "id": 18,
+    "category": "Organisasi Pergerakan",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi peran Sarekat Islam dan Muhammadiyah dalam pergerakan nasional",
+    "stimulus": "Pada tahun 1911 di Solo, H. Samanhudi mendirikan Sarekat Dagang Islam (SDI) yang kemudian diubah namanya menjadi Sarekat Islam (SI) di bawah kepemimpinan H.O.S. Tjokroaminoto.",
+    "question": "Tujuan utama awal pendirian Sarekat Dagang Islam oleh H. Samanhudi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membentuk pasukan bersenjata untuk merebut Batavia dari Belanda"
+      },
+      {
+        "key": "B",
+        "text": "Menghimpun dan melindungi para pedagang batik pribumi agar mampu bersaing menghadapi monopoli pedagang Tionghoa dan kebijakan kolonial"
+      },
+      {
+        "key": "C",
+        "text": "Mengirimkan mahasiswa pribumi belajar ilmu kedokteran ke negeri Belanda"
+      },
+      {
+        "key": "D",
+        "text": "Mendirikan sekolah-sekolah berbahasa Belanda di pedesaan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "SDI dibentuk untuk memperkuat solidaritas dan daya saing ekonomi pedagang batik pribumi muslim. Di bawah H.O.S. Tjokroaminoto, SI berkembang menjadi organisasi massa terbesar yang terbuka bagi seluruh rakyat."
+  },
+  {
+    "id": 19,
+    "category": "Pendidikan Pergerakan",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi peran Taman Siswa dan Ki Hajar Dewantara dalam pendidikan nasional",
+    "stimulus": "Pada tanggal 3 Juli 1922 di Yogyakarta, Suwardi Suryaningrat (Ki Hajar Dewantara) mendirikan Perguruan Nasional Taman Siswa sebagai respons terhadap sistem pendidikan kolonial yang diskriminatif.",
+    "question": "Semboyan kepemimpinan dan pendidikan yang dicetuskan Ki Hajar Dewantara di Taman Siswa yang bermakna 'di belakang memberikan dorongan/semangat' adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ing Ngarso Sung Tulodo"
+      },
+      {
+        "key": "B",
+        "text": "Ing Madyo Mangun Karso"
+      },
+      {
+        "key": "C",
+        "text": "Tut Wuri Handayani"
+      },
+      {
+        "key": "D",
+        "text": "Rawe-Rawe Rantas Malang-Malang Putung"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Trilogi pendidikan Ki Hajar Dewantara: Ing Ngarso Sung Tulodo (di depan memberi teladan), Ing Madyo Mangun Karso (di tengah membangun kemauan/prakarsa), dan Tut Wuri Handayani (di belakang memberi dorongan)."
+  },
+  {
+    "id": 20,
+    "category": "Strategi Pergerakan Nasional",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis perbedaan strategi kooperatif dan non-kooperatif dalam pergerakan nasional",
+    "stimulus": "Menghadapi sikap represif pemerintah kolonial Hindia Belanda pada dekade 1920-an hingga 1930-an, organisasi pergerakan nasional menerapkan dua strategi perjuangan yang berbeda yaitu kooperatif dan non-kooperatif.",
+    "question": "Ciri utama strategi perjuangan NON-KOOPERATIF yang dianut oleh Partai Nasional Indonesia (PNI) dan Perhimpunan Indonesia (PI) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bersedia duduk sebagai anggota dewan perwakilan bentukan Belanda (Volksraad) untuk memperjuangkan otonomi"
+      },
+      {
+        "key": "B",
+        "text": "Menolak segala bentuk kerja sama dengan pemerintah kolonial Belanda dan mengandalkan kekuatan sendiri (self-help) untuk mencapai Indonesia Merdeka"
+      },
+      {
+        "key": "C",
+        "text": "Mengajukan petisi permohonan agar Indonesia menjadi provinsi kerajaan Belanda"
+      },
+      {
+        "key": "D",
+        "text": "Menyerahkan urusan pemerintahan sepenuhnya kepada Gubernur Jenderal"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Strategi non-kooperatif menegaskan sikap tidak mau bekerja sama dengan lembaga kolonial (seperti menolak duduk di Volksraad) serta berdiri di atas kaki sendiri (self-help). Sedangkan strategi kooperatif memanfaatkan Volksraad (seperti Parindra dan GAPI dengan Petisi Soetardjo)."
+  },
+  {
+    "id": 21,
+    "category": "Peran Pers Nasional",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi peran pers dan tokoh pers dalam perkembangan pergerakan nasional",
+    "stimulus": "Surat kabar berbahasa Melayu menjadi corong utama kaum pergerakan untuk menyebarkan gagasan nasionalisme, membela hak-hak rakyat kecil, serta mengkritik kesewenang-wenangan pejabat kolonial.",
+    "question": "Tokoh perintis pers pribumi yang dijuluki Bapak Pers Nasional Indonesia berkat penerbitan surat kabar 'Medan Prijaji' pada tahun 1907 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Raden Mas Tirto Adhi Soerjo"
+      },
+      {
+        "key": "B",
+        "text": "Soegondo Djojopoespito"
+      },
+      {
+        "key": "C",
+        "text": "W.R. Supratman"
+      },
+      {
+        "key": "D",
+        "text": "Mohammad Yamin"
+      }
+    ],
+    "answer": "A",
+    "explanation": "R.M. Tirto Adhi Soerjo adalah pelopor jurnalisme nasional yang mendirikan Medan Prijaji sebagai surat kabar pertama yang seluruh pengelola, redaksi, dan modalnya berasal dari kaum pribumi."
+  },
+  {
+    "id": 22,
+    "category": "Kongres Pemuda I & II",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Mengidentifikasi hasil dan makna Kongres Pemuda I dan II (Sumpah Pemuda)",
+    "stimulus": "Setelah Kongres Pemuda I tahun 1926 yang diketuai Muhammad Tabrani berhasil menanamkan cita-cita persatuan, para pemuda dari berbagai organisasi kedaerahan kembali menyelenggarakan Kongres Pemuda II pada 27–28 Oktober 1928 di Batavia.",
+    "question": "Keputusan bersejarah yang dihasilkan dalam Kongres Pemuda II yang dipimpin oleh Soegondo Djojopoespito adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembentukan tentara sukarela pembela tanah air"
+      },
+      {
+        "key": "B",
+        "text": "Ikrar Sumpah Pemuda (satu tumpah darah, satu bangsa, dan menjunjung bahasa persatuan Bahasa Indonesia) serta diperdengarkannya lagu Indonesia Raya"
+      },
+      {
+        "key": "C",
+        "text": "Pembubaran seluruh organisasi pergerakan politik di Pulau Jawa"
+      },
+      {
+        "key": "D",
+        "text": "Pengajuan Petisi Soetardjo kepada Ratu Wilhelmina"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kongres Pemuda II (28 Oktober 1928) menghasilkan ikrar Sumpah Pemuda yang dirumuskan Mohammad Yamin, diperdengarkannya lagu kebangsaan Indonesia Raya ciptaan W.R. Supratman, dan pengibaran bendera Merah Putih."
+  },
+  {
+    "id": 23,
+    "category": "Kongres Perempuan Indonesia",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi tujuan dan dampak Kongres Perempuan Indonesia I (22 Desember 1928)",
+    "stimulus": "Terinspirasi oleh semangat persatuan Kongres Pemuda II, sekitar 30 organisasi perempuan dari berbagai daerah berkumpul di Yogyakarta pada tanggal 22–25 Desember 1928 menyelenggarakan Kongres Perempuan Indonesia I.",
+    "question": "Agenda utama yang diperjuangkan dalam Kongres Perempuan Indonesia I yang kemudian tanggal pembukaannya ditetapkan sebagai Hari Ibu adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menuntut hak perempuan untuk menjadi gubernur jenderal Hindia Belanda"
+      },
+      {
+        "key": "B",
+        "text": "Mempersatukan perkumpulan perempuan Indonesia, memperjuangkan akses pendidikan bagi anak perempuan, serta perbaikan aturan perkawinan dan perlindungan anak"
+      },
+      {
+        "key": "C",
+        "text": "Melarang perempuan ikut serta dalam organisasi sosial dan keagamaan"
+      },
+      {
+        "key": "D",
+        "text": "Membentuk pasukan khusus perempuan untuk berperang melawan Jepang"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kongres Perempuan Indonesia I menyatukan organisasi perempuan dalam Perikatan Perkoempoelan Perempoean Indonesia (PPPI) untuk memperjuangkan pendidikan perempuan, reformasi hukum perkawinan (mencegah pernikahan dini & poligami sewenang-wenang), dan kebangsaan."
+  },
+  {
+    "id": 24,
+    "category": "Nilai Perjuangan Tokoh",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis keteladanan dan nilai perjuangan tokoh pergerakan nasional",
+    "stimulus": "Pada tahun 1913, Suwardi Suryaningrat menulis risalah satire berjudul 'Als ik eens Nederlander was' (Seandainya Aku Seorang Belanda) yang mengkritik rencana Belanda merayakan 100 tahun kemerdekaannya dari Perancis dengan memungut uang dari rakyat Hindia yang masih terjajah. Akibat tulisannya, Tiga Serangkai dijatuhi hukuman pengasingan ke negeri Belanda.",
+    "question": "Nilai perjuangan luhur yang tercermin dari sikap Suwardi Suryaningrat dan rekan-rekannya dalam peristiwa tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sikap kompromistis demi mendapatkan jabatan tinggi di pemerintahan kolonial"
+      },
+      {
+        "key": "B",
+        "text": "Keberanian menyuarakan kebenaran, integritas moral, serta kesediaan berkorban demi martabat dan keadilan bangsa"
+      },
+      {
+        "key": "C",
+        "text": "Keinginan meniru gaya hidup bangsawan Eropa secara berlebihan"
+      },
+      {
+        "key": "D",
+        "text": "Sikap apatis terhadap penderitaan rakyat kecil di daerah jajahan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Risalah 'Als ik eens Nederlander was' menunjukkan ketajaman intelektual, keberanian moral tanpa takut risiko penjara/pengasingan, serta pembelaan tulus terhadap harga diri bangsa Indonesia."
+  },
+  {
+    "id": 25,
+    "category": "Dampak Penjajahan Belanda",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dampak penjajahan Belanda di bidang ekonomi dan politik",
+    "stimulus": "Penerapan Undang-Undang Agraria (Agrarische Wet) 1870 membuka pintu masuknya modal swasta asing (Belanda, Inggris, Amerika) untuk menyewa tanah rakyat dalam jangka panjang guna mendirikan perkebunan besar.",
+    "question": "Dampak utama pemberlakuan politik pintu terbuka (ekonomi liberal) pasca UU Agraria 1870 terhadap kondisi rakyat pribumi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Petani pribumi menjadi pemilik saham utama perusahaan perkebunan asing"
+      },
+      {
+        "key": "B",
+        "text": "Berkembangnya perkebunan swasta besar, namun rakyat pribumi tetap miskin karena hanya menjadi buruh upahan murah dan kehilangan lahan garapan subur"
+      },
+      {
+        "key": "C",
+        "text": "Seluruh hasil ekspor perkebunan digunakan untuk membangun kesejahteraan desa pribumi"
+      },
+      {
+        "key": "D",
+        "text": "Menghapuskan seluruh pengaruh budaya dan sistem birokrasi Barat di Indonesia"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Meskipun secara hukum UU Agraria melarang penjualan tanah milik pribumi kepada orang asing, hak sewa jangka panjang (erfpacht hingga 75 tahun) membuat petani hanya menjadi kuli perkebunan berupah rendah sementara keuntungan mengalir ke pemilik modal asing."
+  },
+  {
+    "id": 26,
+    "category": "Kolonialisme & Bangsa Eropa",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengidentifikasi faktor-faktor pendorong dan penjelajah samudra bangsa Eropa ke Nusantara",
+    "stimulus": "Penjelajahan samudra bangsa-bangsa Eropa pada akhir abad ke-15 hingga ke-16 merupakan titik awal interaksi kolonialisme di Nusantara.",
+    "question": "Pilihlah pernyataan-pernyataan yang BENAR mengenai kedatangan bangsa Eropa ke Indonesia! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alfonso de Albuquerque memimpin armada Portugis berhasil menaklukkan Malaka pada tahun 1511 sebelum menuju Maluku"
+      },
+      {
+        "key": "B",
+        "text": "Armada Belanda pertama yang mendarat di Pelabuhan Banten pada tahun 1596 dipimpin oleh Cornelis de Houtman"
+      },
+      {
+        "key": "C",
+        "text": "Persaingan antara Portugis dan Spanyol di Kepulauan Maluku diselesaikan melalui Perjanjian Saragosa tahun 1529"
+      },
+      {
+        "key": "D",
+        "text": "Bangsa Inggris pertama kali mendirikan VOC di Batavia pada tahun 1602"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C benar. Pernyataan D salah karena VOC adalah kongsi dagang milik Belanda (bukan Inggris; kongsi dagang Inggris adalah EIC)."
+  },
+  {
+    "id": 27,
+    "category": "Monopoli VOC",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengidentifikasi hak oktroi dan kebijakan monopoli VOC",
+    "stimulus": "Untuk menjalankan monopoli perdagangan secara efektif di Asia, pemerintah Belanda memberikan hak-hak istimewa (Hak Oktroi) kepada VOC sehingga VOC bertindak layaknya sebuah negara.",
+    "question": "Manakah di antara hal berikut yang termasuk dalam Hak Oktroi dan kebijakan monopoli VOC di Nusantara? (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hak memiliki angkatan perang sendiri, mendirikan benteng, dan mengumumkan perang atau perdamaian"
+      },
+      {
+        "key": "B",
+        "text": "Hak mencetak dan mengedarkan mata uang sendiri di wilayah kekuasaannya"
+      },
+      {
+        "key": "C",
+        "text": "Pelaksanaan Pelayaran Hongi untuk mengawasi dan mencegah perdagangan gelap rempah di Maluku"
+      },
+      {
+        "key": "D",
+        "text": "Kebijakan membebaskan seluruh petani Maluku menjual rempah-rempah kepada pedagang Eropa mana pun dengan harga bebas"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C merupakan bagian dari Hak Oktroi dan instrumen monopoli VOC. Pilihan D bertentangan dengan prinsip monopoli mutlak VOC."
+  },
+  {
+    "id": 28,
+    "category": "Kebijakan Gubernur Jenderal",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Membandingkan kebijakan Gubernur Jenderal Daendels dan Raffles",
+    "stimulus": "Masa peralihan kekuasaan di Nusantara awal abad ke-19 ditandai oleh pemerintahan Herman Willem Daendels (1808–1811) dan Thomas Stamford Raffles (1811–1816).",
+    "question": "Pilihlah pernyataan yang TEPAT mengenai kebijakan Daendels dan Raffles di Indonesia! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Daendels membagi Pulau Jawa menjadi beberapa prefektur (keresidenan) dan menjadikan para bupati sebagai pegawai pemerintah kolonial"
+      },
+      {
+        "key": "B",
+        "text": "Raffles menulis buku monumental berjudul 'The History of Java' dan merintis Kebun Raya Bogor"
+      },
+      {
+        "key": "C",
+        "text": "Raffles berupaya menghapus sistem tanam paksa dan kerja rodi dengan menggantinya menjadi sistem sewa tanah (Landrente)"
+      },
+      {
+        "key": "D",
+        "text": "Daendels merupakan Gubernur Jenderal utusan resmi dari Kerajaan Inggris"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C benar. Pernyataan D salah karena Daendels diutus oleh Raja Louis Napoleon (Belanda di bawah kekuasaan Perancis), sedangkan Raffles adalah utusan Inggris."
+  },
+  {
+    "id": 29,
+    "category": "Sistem Tanam Paksa & Politik Etis",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dampak Sistem Tanam Paksa dan pelaksanaan Politik Etis",
+    "stimulus": "Sistem Tanam Paksa (Cultuurstelsel) dan Politik Etis merupakan dua kebijakan kolonial yang meninggalkan jejak mendalam bagi masyarakat Indonesia.",
+    "question": "Pilihlah pernyataan yang BENAR mengenai Sistem Tanam Paksa dan Politik Etis! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bagi Belanda, Sistem Tanam Paksa memberikan keuntungan besar (Batig Slot) yang melunasi utang negara Belanda dan membangun kota Amsterdam"
+      },
+      {
+        "key": "B",
+        "text": "Bagi rakyat Indonesia, Tanam Paksa memperkenalkan jenis tanaman komoditas ekspor baru seperti kopi, teh, tebu, dan tembakau"
+      },
+      {
+        "key": "C",
+        "text": "Program Irigasi dan Emigrasi dalam Politik Etis dalam praktiknya diselewengkan untuk mengairi perkebunan swasta Belanda dan mengirim kuli kontrak ke luar Jawa"
+      },
+      {
+        "key": "D",
+        "text": "Buku 'Max Havelaar' karya Eduard Douwes Dekker (Multatuli) memuji keberhasilan Tanam Paksa dalam memakmurkan petani Banten"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C akurat secara historis. Pernyataan D salah karena novel 'Max Havelaar' justru membongkar kekejaman dan penderitaan rakyat Lebak (Banten) akibat sistem Tanam Paksa dan pemerasan pejabat."
+  },
+  {
+    "id": 30,
+    "category": "Dampak Penjajahan Belanda",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dampak penjajahan di bidang politik, ekonomi, sosial, dan budaya",
+    "stimulus": "Kolonialisme Belanda selama berabad-abad merombak tatanan kehidupan masyarakat Indonesia dalam berbagai dimensi.",
+    "question": "Manakah pernyataan yang BENAR mengenai dampak penjajahan Belanda di Indonesia? (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bidang Politik: Kedudukan raja dan bupati kehilangan kedaulatan penuh dan berubah menjadi bagian dari birokrasi kolonial"
+      },
+      {
+        "key": "B",
+        "text": "Bidang Ekonomi: Dikenalnya sistem ekonomi uang, infrastruktur transportasi kereta api, dan perkebunan komersial, namun rakyat pribumi termarginalkan"
+      },
+      {
+        "key": "C",
+        "text": "Bidang Budaya: Masuknya unsur budaya Barat seperti gaya berpakaian, arsitektur Indis, serta kosakata serapan bahasa Belanda dalam bahasa Indonesia"
+      },
+      {
+        "key": "D",
+        "text": "Bidang Sosial: Hilangnya seluruh bentuk feodalisme dan terciptanya kesetaraan hak penuh antara rakyat pribumi dan warga Eropa"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C merupakan dampak nyata penjajahan Belanda. Pernyataan D salah karena kolonialisme justru melestarikan feodalisme untuk mengontrol rakyat sekaligus menciptakan diskriminasi rasial."
+  },
+  {
+    "id": 31,
+    "category": "Perlawanan Daerah",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis persamaan karakteristik dan penyebab kegagalan perlawanan daerah sebelum 1908",
+    "stimulus": "Berbagai perlawanan bersenjata seperti Perang Diponegoro, Perang Padri, Perang Banjar, dan Perang Aceh menunjukkan heroiknya perjuangan rakyat Nusantara sebelum abad ke-20.",
+    "question": "Faktor-faktor apa sajakah yang menyebabkan perlawanan daerah sebelum tahun 1908 pada akhirnya dapat dipatahkan oleh pemerintah kolonial Belanda? (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perlawanan masih bersifat kedaerahan (lokal) dan belum terkoordinasi secara nasional antarwilayah"
+      },
+      {
+        "key": "B",
+        "text": "Perlawanan masih sangat bergantung pada karisma satu pemimpin sentral, sehingga melemah ketika pemimpin tersebut tertangkap atau gugur"
+      },
+      {
+        "key": "C",
+        "text": "Belanda memanfaatkan politik adu domba (devide et impera) serta memiliki keunggulan teknologi persenjataan modern"
+      },
+      {
+        "key": "D",
+        "text": "Rakyat di daerah tidak memiliki semangat keberanian dan selalu menyerah tanpa perlawanan"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Kegagalan perlawanan fisik pra-1908 disebabkan sifatnya yang masih kedaerahan (A), ketergantungan pada figur pemimpin tunggal (B), serta politik devide et impera dan keunggulan senjata Belanda (C). Pilihan D salah."
+  },
+  {
+    "id": 32,
+    "category": "Perlawanan Daerah",
+    "type": "PGK",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi rincian peristiwa Perang Banten, Perang Makassar, Perang Banjar, dan Perang Aceh",
+    "stimulus": "Perhatikan catatan peristiwa perang besar melawan kolonialisme di Nusantara berikut:",
+    "question": "Pilihlah pasangan informasi perang daerah yang BENAR! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perang Banten: Sultan Ageng Tirtayasa berjuang mempertahankan kedaulatan Banten, namun dilemahkan oleh pengkhianatan putranya (Sultan Haji) yang bersekutu dengan VOC"
+      },
+      {
+        "key": "B",
+        "text": "Perang Banjar: Pangeran Antasari mengobarkan semangat perjuangan dengan semboyan 'Haram Manyarah Waja Sampai Kaputing'"
+      },
+      {
+        "key": "C",
+        "text": "Perang Makassar: Berakhir setelah Sultan Hasanuddin menandatangani Perjanjian Bongaya pada tahun 1667"
+      },
+      {
+        "key": "D",
+        "text": "Perang Diponegoro: Dimenangkan secara mutlak oleh pasukan Pangeran Diponegoro dengan mengusir Belanda dari Pulau Jawa pada tahun 1830"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C tepat. Pernyataan D salah karena pada tahun 1830 Pangeran Diponegoro ditangkap secara licik oleh Jenderal De Kock saat perundingan di Magelang dan diasingkan ke Manado lalu Makassar."
+  },
+  {
+    "id": 33,
+    "category": "Nasionalisme Asia & Kebangkitan Nasional",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis faktor eksternal dan internal pendorong Kebangkitan Nasional Indonesia",
+    "stimulus": "Memasuki awal abad ke-20, perjuangan bangsa Indonesia memasuki babak baru yang disebut masa Pergerakan Nasional dengan menggunakan organisasi modern.",
+    "question": "Faktor-faktor eksternal dari luar negeri yang turut membangkitkan kesadaran nasionalisme bangsa Indonesia adalah... (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kemenangan Jepang atas Rusia dalam perang tahun 1904–1905 yang meruntuhkan mitos superioritas bangsa kulit putih"
+      },
+      {
+        "key": "B",
+        "text": "Kebangkitan gerakan nasionalisme di negara-negara Asia seperti gerakan Swadesi di India, Revolusi Tiongkok 1911, dan gerakan Jose Rizal di Filipina"
+      },
+      {
+        "key": "C",
+        "text": "Masuknya paham-paham baru dari Eropa seperti nasionalisme, demokrasi, dan liberalisme melalui bacaan kaum terpelajar"
+      },
+      {
+        "key": "D",
+        "text": "Pemberian kemerdekaan penuh oleh pemerintah Belanda kepada seluruh negara jajahannya pada tahun 1905"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Kemenangan Jepang atas Rusia (A), kebangkitan nasionalisme India-Tiongkok-Filipina (B), serta masuknya paham nasionalisme & demokrasi (C) adalah faktor eksternal utama kebangkitan nasional Indonesia. Pilihan D tidak pernah terjadi."
+  },
+  {
+    "id": 34,
+    "category": "Organisasi Pergerakan",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengidentifikasi tokoh pendiri dan karakteristik organisasi pergerakan nasional",
+    "stimulus": "Organisasi-organisasi pergerakan nasional berperan sebagai wadah pendidikan politik dan mobilisasi kesadaran kebangsaan.",
+    "question": "Pilihlah pasangan organisasi pergerakan nasional beserta tokoh dan perannya yang BENAR! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Muhammadiyah didirikan oleh K.H. Ahmad Dahlan pada tahun 1912 dengan fokus pembaruan pendidikan Islam modern, layanan kesehatan, dan sosial"
+      },
+      {
+        "key": "B",
+        "text": "Partai Nasional Indonesia (PNI) didirikan oleh Ir. Soekarno pada tahun 1927 dengan ideologi Marhaenisme dan strategi non-kooperatif"
+      },
+      {
+        "key": "C",
+        "text": "Perhimpunan Indonesia (PI) di negeri Belanda dipelopori oleh Mohammad Hatta dkk. melalui Manifesto Politik 1925 yang menuntut kemerdekaan penuh Indonesia"
+      },
+      {
+        "key": "D",
+        "text": "Budi Utomo didirikan oleh Douwes Dekker pada tahun 1928 sebagai partai politik radikal"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C tepat. Pernyataan D salah karena Budi Utomo didirikan oleh dr. Sutomo dkk. pada 20 Mei 1908 dan awalnya bergerak di bidang sosial-budaya serta pendidikan."
+  },
+  {
+    "id": 35,
+    "category": "Pendidikan Pergerakan",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis peran lembaga pendidikan masa pergerakan nasional dan perlawanan terhadap Ordonansi Sekolah Liar",
+    "stimulus": "Pada tahun 1932, pemerintah kolonial Hindia Belanda mengeluarkan 'Wilde Scholen Ordonnantie' (Ordonansi Sekolah Liar) yang bertujuan membatasi dan menutup sekolah-sekolah partikelir/swasta yang didirikan kaum pergerakan.",
+    "question": "Pernyataan manakah yang BENAR mengenai perjuangan pendidikan pada masa pergerakan nasional? (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ki Hajar Dewantara melakukan perlawanan terbuka terhadap Ordonansi Sekolah Liar sehingga pemerintah kolonial akhirnya mencabut aturan tersebut pada tahun 1933"
+      },
+      {
+        "key": "B",
+        "text": "Mohammad Syafei mendirikan Indonesisch Nederlandsche School (INS) Kayutanam di Sumatera Barat yang menekankan pendidikan keterampilan kerja dan kemandirian"
+      },
+      {
+        "key": "C",
+        "text": "Dewi Sartika mendirikan Sakola Istri di Bandung untuk memajukan pendidikan kaum perempuan pribumi"
+      },
+      {
+        "key": "D",
+        "text": "Sekolah-sekolah Taman Siswa dibiayai sepenuhnya oleh subsidi anggaran Kementerian Koloni Belanda"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C akurat. Taman Siswa berdiri secara mandiri tanpa subsidi pemerintah kolonial agar bebas menanamkan jiwa kebangsaan (pilihan D salah)."
+  },
+  {
+    "id": 36,
+    "category": "Strategi Pergerakan Nasional",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis strategi kooperatif melalui Volksraad dan Petisi Soetardjo serta GAPI",
+    "stimulus": "Pada akhir dekade 1930-an, ketika partai-partai non-kooperatif ditekan ketat dan tokohnya diasingkan (seperti Soekarno dan Hatta), organisasi berhaluan kooperatif mengambil peran strategis di Volksraad.",
+    "question": "Pilihlah pernyataan yang BENAR mengenai perjuangan organisasi pergerakan nasional berstrategi kooperatif! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pada tahun 1936, Soetardjo Kartohadikoesoemo mengajukan Petisi Soetardjo di Volksraad yang mengusulkan konferensi pembentukan pemerintahan otonom bagi Indonesia dalam 10 tahun"
+      },
+      {
+        "key": "B",
+        "text": "Gabungan Politik Indonesia (GAPI) dibentuk pada tahun 1939 di bawah pimpinan Mohammad Husni Thamrin dengan semboyan terkenal 'Indonesia Berparlemen'"
+      },
+      {
+        "key": "C",
+        "text": "Strategi kooperatif dilakukan dengan memanfaatkan lembaga perwakilan resmi kolonial untuk menyuarakan aspirasi kemerdekaan secara konstitusional"
+      },
+      {
+        "key": "D",
+        "text": "Petisi Soetardjo langsung disetujui dan dikabulkan oleh Ratu Wilhelmina pada tahun 1936"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C benar. Pernyataan D salah karena Petisi Soetardjo ditolak oleh pemerintah Kerajaan Belanda pada tahun 1938 dengan alasan bangsa Indonesia dianggap belum matang."
+  },
+  {
+    "id": 37,
+    "category": "Kongres Pemuda I & II",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis proses integrasi organisasi pemuda dari kedaerahan menuju Sumpah Pemuda",
+    "stimulus": "Sebelum tahun 1928, organisasi pemuda di Indonesia masih terpecah berdasarkan identitas daerah dan agama seperti Jong Java, Jong Sumatranen Bond, Jong Celebes, Jong Ambon, dan Jong Islamieten Bond.",
+    "question": "Manakah pernyataan yang BENAR mengenai perjalanan menuju Kongres Pemuda II tahun 1928? (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kongres Pemuda I (1926) dipimpin oleh Muhammad Tabrani bertujuan menanamkan semangat kerja sama antarperkumpulan pemuda daerah"
+      },
+      {
+        "key": "B",
+        "text": "Perhimpunan Pelajar-Pelajar Indonesia (PPPI) memprakarsai penyelenggaraan Kongres Pemuda II yang berlangsung dalam tiga rapat di tiga gedung berbeda di Batavia"
+      },
+      {
+        "key": "C",
+        "text": "Rumusan ikrar Sumpah Pemuda ditulis oleh Mohammad Yamin dan dibacakan oleh ketua kongres Soegondo Djojopoespito pada penutupan tanggal 28 Oktober 1928"
+      },
+      {
+        "key": "D",
+        "text": "Pasca Sumpah Pemuda, organisasi pemuda kedaerahan menolak meleburkan diri dan tetap mempertahankan sifat kesukuan masing-masing"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C benar. Pasca Sumpah Pemuda, organisasi-organisasi pemuda kedaerahan justru meleburkan diri menjadi satu wadah nasional bernama Indonesia Muda pada tahun 1930 (pilihan D salah)."
+  },
+  {
+    "id": 38,
+    "category": "Kongres Perempuan Indonesia",
+    "type": "PGK",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Mengidentifikasi peran dan keputusan Kongres Perempuan Indonesia",
+    "stimulus": "Gerakan perempuan Indonesia memainkan peranan penting tidak hanya dalam emansipasi sosial, tetapi juga dalam perjuangan kebangsaan melawan kolonialisme.",
+    "question": "Pilihlah pernyataan yang BENAR mengenai Kongres Perempuan Indonesia! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kongres Perempuan Indonesia I dilaksanakan pada tanggal 22–25 Desember 1928 di Yogyakarta dan melahirkan federasi Perikatan Perkoempoelan Perempoean Indonesia (PPPI)"
+      },
+      {
+        "key": "B",
+        "text": "Kongres Perempuan Indonesia III di Bandung (1938) menetapkan tanggal 22 Desember sebagai Hari Ibu untuk mengenang lahirnya kesatuan pergerakan perempuan Indonesia"
+      },
+      {
+        "key": "C",
+        "text": "Kongres Perempuan Indonesia turut menggalakkan pemberantasan buta huruf di kalangan perempuan dan menuntut kesetaraan hak pendidikan"
+      },
+      {
+        "key": "D",
+        "text": "Kongres Perempuan Indonesia diselenggarakan atas perintah langsung Gubernur Jenderal Hindia Belanda"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C benar. Kongres Perempuan Indonesia merupakan inisiatif murni para tokoh perempuan pergerakan (seperti R.A. Soekonto, Nyi Hadjar Dewantara, dan Sujatin Kartowijono), bukan perintah Belanda (pilihan D salah)."
+  },
+  {
+    "id": 39,
+    "category": "Peran Pers Nasional",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis fungsi strategis pers perjuangan pada masa pergerakan nasional",
+    "stimulus": "Meskipun dibayangi aturan sensor ketat ('Persbreidel Ordonnantie'), pers nasional tetap tumbuh menjadi senjata pena kaum pergerakan.",
+    "question": "Peran strategis pers nasional pada masa pergerakan kemerdekaan Indonesia meliputi... (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjadi media penyebarluasan gagasan nasionalisme, persatuan, dan kesadaran berbangsa ke seluruh pelosok Nusantara"
+      },
+      {
+        "key": "B",
+        "text": "Memopulerkan penggunaan bahasa Melayu sebagai bahasa persatuan yang mudah dipahami lintas suku"
+      },
+      {
+        "key": "C",
+        "text": "Menjadi ruang kritik dan pembelaan hukum terhadap ketidakadilan kebijakan kolonial yang menimpa rakyat pribumi"
+      },
+      {
+        "key": "D",
+        "text": "Berfungsi sebagai media propaganda resmi untuk memuji kebaikan sistem kerja paksa kolonial"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C adalah fungsi utama pers perjuangan (seperti Medan Prijaji, Oetoesan Hindia, De Expres, Sin Po, dan Pikiran Rakyat). Pilihan D salah."
+  },
+  {
+    "id": 40,
+    "category": "Nilai Perjuangan Tokoh",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis relevansi nilai-nilai perjuangan tokoh pergerakan nasional bagi generasi muda masa kini",
+    "stimulus": "Para tokoh pergerakan nasional seperti H.O.S. Tjokroaminoto, Ki Hajar Dewantara, K.H. Ahmad Dahlan, Ir. Soekarno, Mohammad Hatta, dan Cut Nyak Dien berasal dari latar belakang suku, agama, dan pemikiran yang beragam, namun bersatu dalam cita-cita kemerdekaan Indonesia.",
+    "question": "Nilai-nilai karakter dan perjuangan tokoh nasional yang relevan untuk diaktualisasikan oleh pelajar masa kini adalah... (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengutamakan persatuan nasional dan toleransi di atas kepentingan pribadi, golongan, maupun kedaerahan"
+      },
+      {
+        "key": "B",
+        "text": "Menjadikan ilmu pengetahuan, literasi, dan pendidikan sebagai instrumen utama memajukan martabat bangsa"
+      },
+      {
+        "key": "C",
+        "text": "Memiliki keteguhan prinsip, kejujuran, serta pantang menyerah dalam menghadapi rintangan"
+      },
+      {
+        "key": "D",
+        "text": "Mempertahankan sikap primordialisme sempit yang menganggap sukunya paling unggul dibanding suku lain"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C merupakan nilai-nilai luhur perjuangan tokoh nasional yang wajib diteladani generasi muda. Pilihan D bertentangan dengan semangat persatuan Indonesia."
+  }
+];
+
 // DATA KISI-KISI & SOAL BAHASA INDONESIA KELAS XI
 const INDO_SUMMARY = {
   title: "Ringkasan Kilat Bahasa Indonesia Kelas XI (Bahan Ujian Cepat)",
@@ -5118,7 +8900,8 @@ class ExamApp {
         // Render simple markdown **bold** and *italic*
         const formatted = pt
           .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-          .replace(/\*(.*?)\*/g, "<em>$1</em>");
+          .replace(/\*(.*?)\*/g, "<em>$1</em>")
+          .replace(/([\u0600-\u06FF][\u0600-\u06FF\s،؛؟«»()\d]*)/g, '<span class="arabic-text">$1</span>');
         html += `<li>${formatted}</li>`;
       });
 
@@ -5216,12 +8999,13 @@ class ExamApp {
 
   escapeHtml(str) {
     if (!str) return "";
-    return str
+    const escaped = str
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#039;");
+    return escaped.replace(/([\u0600-\u06FF][\u0600-\u06FF\s،؛؟«»()\d]*)/g, '<span class="arabic-text">$1</span>');
   }
 }
 
@@ -5250,6 +9034,45 @@ const SUBJECTS_CONFIG = {
     summaryData: INGGRIS_SUMMARY,
     questionsData: INGGRIS_QUESTIONS,
     categories: ["Digital Literacies", "Environment", "Healthy Life"]
+  },
+  ARAB: {
+    accent: "#15803d",
+    code: "ARB",
+    name: "Bahasa Arab XI",
+    icon: "🇸🇦",
+    badgeBg: "linear-gradient(135deg, #15803d, #22c55e)",
+    desc: "40 Soal • الصِّحَّة (الفعل المضارع) & السِّيَاحَة (الفعل الماضي)",
+    summaryData: ARAB_SUMMARY,
+    questionsData: ARAB_QUESTIONS,
+    categories: ["الفعل المضارع", "الفعل الماضي"]
+  },
+  SEJARAH: {
+    accent: "#b45309",
+    code: "SEJ",
+    name: "Sejarah Kelas XI",
+    icon: "🏛️",
+    badgeBg: "linear-gradient(135deg, #92400e, #d97706)",
+    desc: "40 Soal • Kolonialisme, Perlawanan Daerah, & Pergerakan Nasional",
+    summaryData: SEJARAH_SUMMARY,
+    questionsData: SEJARAH_QUESTIONS,
+    categories: [
+      "Kolonialisme & Bangsa Eropa",
+      "Monopoli VOC",
+      "Kebijakan Gubernur Jenderal",
+      "Sistem Tanam Paksa",
+      "Politik Etis",
+      "Dampak Penjajahan Belanda",
+      "Perlawanan Daerah",
+      "Nasionalisme Asia",
+      "Kebangkitan Nasional",
+      "Organisasi Pergerakan",
+      "Pendidikan Pergerakan",
+      "Strategi Pergerakan Nasional",
+      "Peran Pers Nasional",
+      "Kongres Pemuda I & II",
+      "Kongres Perempuan Indonesia",
+      "Nilai Perjuangan Tokoh"
+    ]
   },
   FIKIH: {
     accent: "#d97706",
