@@ -9012,6 +9012,2482 @@ class ExamApp {
 // ==========================================
 
 // KONFIGURASI SEMUA MATA PELAJARAN TERPADU
+
+// =========================================================================
+// DATA KISI-KISI & SOAL PENDIDIKAN PANCASILA KELAS XI (PAS GANJIL 2026/2027)
+// =========================================================================
+const PANCASILA_SUMMARY = {
+  "title": "Ringkasan Kilat Pendidikan Pancasila Kelas XI (PAS Ganjil 2026/2027)",
+  "sections": [
+    {
+      "category": "1. Keterkaitan & Makna Sila-Sila Pancasila",
+      "points": [
+        "**Kesatuan Organik & Hierarkis Piramidal**: Sila-sila Pancasila saling menjiwai dan dijiwai. Sila ke-1 mendasari sila ke-2, ke-3, ke-4, dan ke-5; sila ke-5 menjadi muara tujuan keadilan sosial bagi seluruh rakyat.",
+        "**Integrasi Demokrasi Politik (Sila ke-4) & Demokrasi Ekonomi (Sila ke-5)**: Kedaulatan rakyat tidak berhenti pada pemilihan umum politik, tetapi diwujudkan melalui kebijakan ekonomi yang berpihak pada kesejahteraan bersama dan pemerataan usaha rakyat.",
+        "**Makna 'Adil' dan 'Beradab' (Sila ke-2)**: *Adil* berarti memperlakukan sesama secara objektif tanpa diskriminasi; *beradab* berarti menjunjung etika, empati, privasi, dan martabat kemanusiaan baik di ruang nyata maupun ruang digital.",
+        "**Pelestarian Alam, Budaya, & Gotong Royong (Sila ke-3)**: Persatuan Indonesia mencakup kesatuan wilayah, kelestarian lingkungan hidup, kearifan lokal Nusantara, dan kerja sama kolektif menjaga keberlanjutan ekosistem.",
+        "**Pemerataan Infrastruktur & Etos Keadilan Sosial (Sila ke-5)**: Pembangunan berkeadilan menjangkau daerah tertinggal, terdepan, dan terluar (3T) serta diimbangi etos kerja keras, hemat, dan tanggung jawab sosial."
+      ]
+    },
+    {
+      "category": "2. Pancasila sebagai Ideologi Negara, Meja Statis, & Leitstar Dinamis",
+      "points": [
+        "**Unsur Esensial Ideologi (Koento Wibisono)**: (1) **Keyakinan** (gagasan dasar yang diyakini kebenarannya), (2) **Mitos** (keyakinan bahwa gagasan tersebut pasti terwujud dan membawa kebahagiaan bersama), dan (3) **Loyalitas** (kesetiaan warga negara memperjuangkannya).",
+        "**Ideologi Terbuka & Adaptif**: Nilai dasar Pancasila tetap, sedangkan nilai instrumental (UU/kebijakan) dan nilai praksisnya luwes mengikuti perkembangan zaman (termasuk era kecerdasan buatan/digital).",
+        "**Meja Statis (Soekarno)**: Pancasila menjadi titik temu dan fondasi pemersatu yang kokoh di atas kemajemukan suku, agama, ras, dan budaya Nusantara.",
+        "**Leitstar Dinamis (Bintang Penuntun)**: Pancasila mengarahkan kemajuan bangsa secara dinamis menuju cita-cita nasional, termasuk visi **Impian Indonesia 2085** sebagai pusat pendidikan, teknologi, dan peradaban dunia yang berkeadilan."
+      ]
+    },
+    {
+      "category": "3. Periodisasi Konstitusi & Perubahan UUD NRI Tahun 1945",
+      "points": [
+        "**Indikator Demokrasi (Affan Gaffar)**: (1) Akuntabilitas pemegang kekuasaan, (2) Rotasi kekuasaan secara damai, (3) Rekrutmen politik terbuka, (4) Pemilu yang jujur dan adil, (5) Pemenuhan hak-hak dasar warga negara.",
+        "**Dinamika Periodisasi UUD**:",
+        "  • **UUD 1945 (18 Agt 1945 – 27 Des 1949)**: Presidensial; berubah menjadi parlementer lewat Maklumat 14 Nov 1945.",
+        "  • **Konstitusi RIS (27 Des 1949 – 17 Agt 1950)**: Bentuk negara serikat/federal; kembali ke NKRI lewat penggabungan negara bagian ke RI, Piagam Persetujuan RIS–RI, dan pengesahan UU Federal No. 7 Tahun 1950 tentang UUDS 1950.",
+        "  • **UUDS 1950 (17 Agt 1950 – 5 Jul 1959)**: Demokrasi parlementer; Pemilu 1955 berjalan demokratis, namun kabinet sering berganti dan Konstituante gagal menyusun UUD baru.",
+        "**Dekrit Presiden 5 Juli 1959**: Pembubaran Konstituante, berlakunya kembali UUD 1945, dan pembentukan MPRS/DPAS. Mengakhiri kebuntuan konstitusional tetapi memicu pemusatan kekuasaan presiden pada masa Demokrasi Terpimpin.",
+        "**Perubahan I–IV UUD NRI Tahun 1945 (1999–2002)**:",
+        "  • **Latar Belakang**: Mengatasi *executive heavy* dan ketiadaan *checks and balances*, serta mengubah paradigma kedaulatan dari supremasi MPR menjadi kedaulatan rakyat yang dilaksanakan **menurut UUD** (Pasal 1 ayat 2).",
+        "  • **Pasal 37 & Kesepakatan Dasar MPR**: Usul minimal 1/3 anggota MPR; sidang sah dihadiri minimal 2/3 anggota MPR; putusan disetujui minimal 50% + 1 seluruh anggota MPR. Kesepakatan dasar: tidak mengubah Pembukaan UUD 1945, mempertahankan NKRI, mempertegas sistem presidensial, memasukkan bagian Penjelasan yang normatif ke batang tubuh, dan dilakukan secara **adendum**.",
+        "  • **Penguatan Rule of Law & HAM**: Negara hukum (Pasal 1 ayat 3), pembentukan Mahkamah Konstitusi (MK) & Komisi Yudisial (KY), serta jaminan HAM (Pasal 28A–28J)."
+      ]
+    },
+    {
+      "category": "4. Perilaku Demokratis di Era Keterbukaan Informasi",
+      "points": [
+        "**Tantangan Demokrasi Digital**: Tantangan budaya politik dan kebebasan sipil (indeks demokrasi EIU), penyebaran hoaks, disinformasi, dan polarisasi media sosial.",
+        "**Kebebasan Berpendapat Bertanggung Jawab**: Dijamin Pasal 28E ayat (3) UUD NRI 1945 dengan kewajiban menghormati hak orang lain dan ketertiban umum (Pasal 28J ayat 2), termasuk dalam penyampaian aspirasi siswa maupun seni mural.",
+        "**Bernalar Kritis & Persamaan di Hadapan Hukum**: Verifikasi fakta sebelum berbagi informasi (*saring sebelum sharing*), kritik berbasis data secara santun, serta menjunjung asas *equality before the law* (Pasal 27 ayat 1)."
+      ]
+    }
+  ]
+};
+
+const PANCASILA_QUESTIONS = [
+  {
+    "id": 1,
+    "category": "Keterkaitan Antarsila Pancasila",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis integrasi demokrasi politik dan demokrasi ekonomi dalam keterkaitan sila ke-4 dan sila ke-5.",
+    "stimulus": "Sebuah pemerintah daerah menyusun rencana anggaran melalui forum musyawarah terbuka yang melibatkan perwakilan warga desa, akademisi, dan pelaku UMKM. Hasil kesepakatan menetapkan prioritas penguatan koperasi produksi dan akses modal usaha kecil agar ketimpangan pendapatan berkurang.",
+    "question": "Praktik penyelenggaraan pemerintahan tersebut menunjukkan integrasi antara demokrasi politik (sila ke-4) dan demokrasi ekonomi (sila ke-5) karena...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pengambilan keputusan publik dilakukan secara musyawarah partisipatif untuk mewujudkan pemerataan kesejahteraan sosial"
+      },
+      {
+        "key": "B",
+        "text": "Seluruh aset produksi daerah diserahkan sepenuhnya kepada mekanisme pasar bebas tanpa campur tangan pemerintah"
+      },
+      {
+        "key": "C",
+        "text": "Keputusan anggaran ditetapkan sepihak oleh kepala daerah demi mempercepat investasi korporasi besar"
+      },
+      {
+        "key": "D",
+        "text": "Partisipasi rakyat dibatasi hanya pada saat pelaksanaan pemilihan kepala daerah lima tahun sekali"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Sila ke-4 diwujudkan melalui musyawarah perwakilan yang partisipatif dalam pengambilan keputusan publik (demokrasi politik), sedangkan sila ke-5 diwujudkan melalui arah kebijakan ekonomi yang memeratakan kesejahteraan rakyat (demokrasi ekonomi)."
+  },
+  {
+    "id": 2,
+    "category": "Makna Sila-Sila Pancasila",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi penerapan makna kata 'adil' dan 'beradab' pada sila kedua dalam penyelesaian konflik sosial dan ruang digital.",
+    "stimulus": "Terjadi kesalahpahaman pembagian bantuan sosial di sebuah grup media sosial warga. Beberapa akun menyebarkan data pribadi dan melontarkan komentar yang merendahkan martabat salah satu pihak tanpa memeriksa fakta terlebih dahulu.",
+    "question": "Evaluasi yang paling tepat terhadap penyelesaian konflik tersebut berdasarkan makna 'adil' dan 'beradab' pada sila kedua Pancasila adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalas komentar kasar dengan menyebarkan identitas pihak lawan agar tercipta efek jera"
+      },
+      {
+        "key": "B",
+        "text": "Menghentikan penyebaran data pribadi, memediasi kedua pihak secara objektif tanpa memihak, serta mengedepankan dialog santun yang menghormati martabat manusia"
+      },
+      {
+        "key": "C",
+        "text": "Memblokir seluruh warga yang mempertanyakan transparansi bantuan agar konflik segera berhenti"
+      },
+      {
+        "key": "D",
+        "text": "Membiarkan perdebatan merendahkan martabat terus berlangsung sebagai wujud kebebasan berekspresi mutlak"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Makna 'adil' menuntut penilaian objektif berdasarkan fakta tanpa diskriminasi, sedangkan 'beradab' menuntut penghormatan terhadap privasi, etika komunikasi, dan harkat martabat manusia."
+  },
+  {
+    "id": 3,
+    "category": "Makna Sila-Sila Pancasila",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi penerapan makna kata 'adil' dan 'beradab' pada sila kedua dalam penyelesaian konflik sosial dan ruang digital.",
+    "stimulus": "Dalam sebuah forum diskusi daring lintas daerah, seorang peserta menganggap tradisi daerahnya paling unggul dan merendahkan budaya peserta lain sebagai kebiasaan yang terbelakang.",
+    "question": "Sikap peserta tersebut bertentangan dengan nilai kemanusiaan yang adil dan beradab karena...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengabaikan prinsip persamaan derajat manusia dan merendahkan martabat budaya sesama warga bangsa"
+      },
+      {
+        "key": "B",
+        "text": "Mengutamakan musyawarah mufakat dalam menyikapi perbedaan pandangan"
+      },
+      {
+        "key": "C",
+        "text": "Menerapkan etika komunikasi digital yang menghargai keberagaman"
+      },
+      {
+        "key": "D",
+        "text": "Mengakui kesetaraan hak setiap warga negara dalam ruang publik"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Sila kedua mengajarkan pengakuan persamaan derajat, persamaan hak, serta sikap saling menghormati martabat manusia tanpa sikap etnosentrisme."
+  },
+  {
+    "id": 4,
+    "category": "Makna Sila-Sila Pancasila",
+    "type": "PG",
+    "level": "C6 (Mencipta)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Merancang solusi pelestarian alam, budaya, dan gotong royong sebagai bagian dari pengamalan sila Persatuan Indonesia.",
+    "stimulus": "Sebuah kawasan wisata alam dan situs budaya lokal mulai mengalami pencemaran sampah plastik serta memudarnya tradisi kerja bakti warga akibat meningkatnya aktivitas komersial.",
+    "question": "Rancangan solusi yang paling tepat sesuai pengamalan sila Persatuan Indonesia untuk mengatasi masalah tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menutup kawasan wisata dari seluruh pengunjung luar daerah agar tradisi lokal terisolasi"
+      },
+      {
+        "key": "B",
+        "text": "Membentuk gerakan gotong royong lintas komunitas warga dan wisatawan untuk pengelolaan sampah serta festival pelestarian budaya lokal"
+      },
+      {
+        "key": "C",
+        "text": "Menyerahkan seluruh pengelolaan situs budaya kepada perusahaan asing tanpa keterlibatan warga setempat"
+      },
+      {
+        "key": "D",
+        "text": "Menghapus tradisi gotong royong warga dan menggantinya dengan denda komersial semata"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sila ketiga (Persatuan Indonesia) memadukan cinta tanah air, pelestarian alam dan budaya Nusantara, serta semangat gotong royong lintas elemen masyarakat."
+  },
+  {
+    "id": 5,
+    "category": "Makna Sila-Sila Pancasila",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi kebijakan pemerataan pembangunan infrastruktur dan etos keadilan sosial sebagai perwujudan sila kelima.",
+    "stimulus": "Pemerintah mengalokasikan anggaran untuk membangun jalan penghubung, jaringan internet, dan puskesmas di wilayah kepulauan terluar meskipun keuntungan finansial jangka pendeknya lebih kecil dibandingkan pembangunan di kota besar.",
+    "question": "Kebijakan tersebut mencerminkan pengamalan sila kelima Pancasila karena...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memprioritaskan keuntungan investasi jangka pendek di pusat industri utama"
+      },
+      {
+        "key": "B",
+        "text": "Mewujudkan pemerataan pembangunan dan akses layanan dasar yang adil bagi seluruh rakyat Indonesia tanpa terkecuali"
+      },
+      {
+        "key": "C",
+        "text": "Mengurangi tanggung jawab warga daerah dalam menjaga fasilitas publik"
+      },
+      {
+        "key": "D",
+        "text": "Memusatkan seluruh pertumbuhan ekonomi nasional di wilayah perkotaan"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Sila kelima mengamanatkan keadilan distributif dan pemerataan hasil pembangunan ke seluruh wilayah Nusantara."
+  },
+  {
+    "id": 6,
+    "category": "Pancasila sebagai Ideologi Negara",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis terpenuhinya unsur esensial ideologi (mitos) Koento Wibisono serta sifat adaptif dan kontekstual Pancasila.",
+    "stimulus": "Koento Wibisono menjelaskan bahwa suatu ideologi memuat tiga unsur esensial, yakni keyakinan, mitos, dan loyalitas. Di tengah perkembangan pesat kecerdasan buatan (AI), nilai-nilai Pancasila dijabarkan ke dalam regulasi etika digital dan perlindungan data pribadi.",
+    "question": "Analisis yang tepat mengenai unsur 'mitos' dan sifat adaptif Pancasila dalam ilustrasi tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Unsur mitos berarti Pancasila berisi legenda masa lalu yang tidak dapat dipertanggungjawabkan secara rasional"
+      },
+      {
+        "key": "B",
+        "text": "Unsur mitos berarti keyakinan optimis bahwa nilai Pancasila mampu mewujudkan kesejahteraan bersama, sedangkan sifat adaptif tampak pada penjabaran nilai instrumental sesuai perkembangan zaman"
+      },
+      {
+        "key": "C",
+        "text": "Sifat adaptif berarti nilai dasar Pancasila dapat diganti setiap kali terjadi pergantian kepemimpinan nasional"
+      },
+      {
+        "key": "D",
+        "text": "Unsur loyalitas mewajibkan warga negara menerima seluruh kebijakan tanpa ruang kritik"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Menurut Koento Wibisono, 'mitos' adalah keyakinan bahwa ideologi tersebut pasti membawa kebahagiaan/kesejahteraan jika diperjuangkan. Sifat adaptif Pancasila terletak pada keluwesan nilai instrumental dan praksis menjawab tantangan zaman tanpa mengubah nilai dasar."
+  },
+  {
+    "id": 7,
+    "category": "Meja Statis & Leitstar Dinamis",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis fungsi Pancasila sebagai meja statis dalam menyatukan kemajemukan etnis, agama, dan budaya Nusantara.",
+    "stimulus": "Soekarno mengibaratkan Pancasila sebagai 'meja statis' tempat seluruh elemen bangsa Indonesia yang majemuk dari Sabang sampai Merauke dapat duduk bersama secara setara.",
+    "question": "Makna analitis fungsi Pancasila sebagai meja statis bagi kehidupan berbangsa adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pancasila menjadi titik temu dan fondasi pemersatu yang kokoh di atas keberagaman suku, agama, ras, dan budaya"
+      },
+      {
+        "key": "B",
+        "text": "Pancasila bersifat kaku sehingga menolak perkembangan ilmu pengetahuan dan teknologi"
+      },
+      {
+        "key": "C",
+        "text": "Pancasila menyeragamkan seluruh bahasa dan tradisi lokal menjadi satu budaya tunggal"
+      },
+      {
+        "key": "D",
+        "text": "Pancasila hanya berlaku bagi kelompok mayoritas dalam sistem ketatanegaraan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Sebagai meja statis, Pancasila menjadi landasan bersama (common platform) yang menyatukan seluruh kemajemukan tanpa menghapus identitas masing-masing daerah."
+  },
+  {
+    "id": 8,
+    "category": "Meja Statis & Leitstar Dinamis",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi peran Pancasila sebagai leitstar dinamis dalam merespons disrupsi era digital tanpa kehilangan jati diri.",
+    "stimulus": "Arus globalisasi digital memudahkan masuknya budaya populer asing sekaligus membuka peluang kolaborasi ekonomi kreatif lintas negara bagi generasi muda Indonesia.",
+    "question": "Perwujudan peran Pancasila sebagai leitstar dinamis (bintang penuntun) dalam menyikapi kondisi tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memblokir seluruh akses platform digital global agar generasi muda terisolasi dari budaya luar"
+      },
+      {
+        "key": "B",
+        "text": "Meniru seluruh tren gaya hidup asing secara mentah agar dianggap modern"
+      },
+      {
+        "key": "C",
+        "text": "Memanfaatkan teknologi digital untuk berinovasi dan berkarya dengan tetap menyaring nilai asing berlandaskan etika dan kepribadian Pancasila"
+      },
+      {
+        "key": "D",
+        "text": "Membatasi penggunaan internet hanya untuk kepentingan birokrasi pemerintahan"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Sebagai leitstar dinamis, Pancasila menuntun arah kemajuan bangsa secara aktif dan terbuka terhadap iptek, sambil menjaga filter moral dan jati diri bangsa."
+  },
+  {
+    "id": 9,
+    "category": "Meja Statis & Leitstar Dinamis",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi peran Pancasila sebagai leitstar dinamis dalam merespons disrupsi era digital tanpa kehilangan jati diri.",
+    "stimulus": "Sejumlah mahasiswa mengembangkan aplikasi rantai pasok digital yang menghubungkan petani lokal langsung dengan konsumen melalui skema harga yang transparan dan adil.",
+    "question": "Inovasi digital tersebut mencerminkan fungsi Pancasila sebagai leitstar dinamis karena...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengarahkan pemanfaatan teknologi mutakhir untuk mewujudkan kemandirian ekonomi dan keadilan sosial"
+      },
+      {
+        "key": "B",
+        "text": "Menggantikan peran koperasi rakyat dengan monopoli korporasi digital"
+      },
+      {
+        "key": "C",
+        "text": "Menolak perkembangan teknologi informasi demi mempertahankan cara transaksi lama"
+      },
+      {
+        "key": "D",
+        "text": "Mengutamakan keuntungan pemodal besar di atas kesejahteraan petani produsen"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Leitstar dinamis berfungsi sebagai kompas yang menggerakkan inovasi teknologi agar selaras dengan cita-cita kesejahteraan bersama dalam Pancasila."
+  },
+  {
+    "id": 10,
+    "category": "Periodisasi UUD di Indonesia",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi pelaksanaan indikator demokrasi Affan Gaffar pada periode UUD 1945 (1945-1949) dan UUDS 1950.",
+    "stimulus": "Pada masa berlakunya UUDS 1950, Indonesia menyelenggarakan Pemilu 1955 yang diikuti puluhan partai politik dan berlangsung secara jujur, adil, serta demokratis. Namun di sisi lain, seringnya pergantian kabinet menyebabkan program pemerintah tidak berjalan stabil.",
+    "question": "Jika dianalisis menggunakan indikator demokrasi Affan Gaffar, kondisi pada periode UUDS 1950 tersebut menunjukkan...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Terpenuhinya indikator rekrutmen politik terbuka dan pemilu yang demokratis, namun akuntabilitas kinerja eksekutif terganggu instabilitas kabinet"
+      },
+      {
+        "key": "B",
+        "text": "Tidak adanya rotasi kekuasaan sama sekali karena seluruh partai politik dibubarkan"
+      },
+      {
+        "key": "C",
+        "text": "Pemusatan seluruh kekuasaan negara di tangan presiden tanpa pengawasan parlemen"
+      },
+      {
+        "key": "D",
+        "text": "Pemberangusan total kebebasan pers dan hak berserikat warga negara"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Menurut Affan Gaffar, Pemilu 1955 dan kebebasan mendirikan partai memenuhi indikator rekrutmen terbuka dan pemilu bebas, meskipun sistem parlementer saat itu memicu jatuh bangunnya kabinet."
+  },
+  {
+    "id": 11,
+    "category": "Periodisasi UUD di Indonesia",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dinamika ketatanegaraan pada masa Konstitusi RIS (1949) dan prosedur konstitusional kembali ke NKRI (1950).",
+    "stimulus": "Bentuk negara serikat (RIS) hasil Konferensi Meja Bundar memicu tuntutan rakyat di berbagai negara bagian untuk kembali bersatu dalam Negara Kesatuan Republik Indonesia (NKRI).",
+    "question": "Prosedur konstitusional yang ditempuh untuk mengubah bentuk negara serikat RIS kembali menjadi NKRI pada 17 Agustus 1950 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penerbitan Dekrit Presiden yang membubarkan seluruh parlemen negara bagian secara sepihak"
+      },
+      {
+        "key": "B",
+        "text": "Penggabungan negara-negara bagian ke dalam RI (Yogyakarta) diikuti Piagam Persetujuan RIS–RI dan pengesahan UU Federal No. 7 Tahun 1950 tentang UUDS 1950"
+      },
+      {
+        "key": "C",
+        "text": "Penyerahan mandat kedaulatan kembali kepada Kerajaan Belanda melalui PBB"
+      },
+      {
+        "key": "D",
+        "text": "Pelaksanaan referendum nasional di seluruh provinsi yang diawasi pasukan Sekutu"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Didukung Mosi Integral Mohammad Natsir, negara-negara bagian menggabungkan diri ke RI, dilanjutkan Piagam Persetujuan 19 Mei 1950 dan pengesahan UU Federal No. 7 Tahun 1950 tentang UUDS 1950."
+  },
+  {
+    "id": 12,
+    "category": "Periodisasi UUD di Indonesia",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dinamika ketatanegaraan pada masa Konstitusi RIS (1949) dan prosedur konstitusional kembali ke NKRI (1950).",
+    "stimulus": "Pada masa berlakunya Konstitusi RIS (27 Desember 1949 – 17 Agustus 1950), wilayah Republik Indonesia hasil Proklamasi 1945 berstatus sebagai salah satu negara bagian dalam Republik Indonesia Serikat.",
+    "question": "Implikasi ketatanegaraan dari pengaturan Konstitusi RIS tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ir. Soekarno menjabat sebagai Presiden RIS, sedangkan Mr. Assaat menjabat sebagai Pemangku Jabatan Presiden Republik Indonesia di Yogyakarta"
+      },
+      {
+        "key": "B",
+        "text": "UUD 1945 tetap berlaku penuh di seluruh wilayah negara bagian RIS"
+      },
+      {
+        "key": "C",
+        "text": "Sistem pemerintahan yang dijalankan adalah presidensial murni tanpa perdana menteri"
+      },
+      {
+        "key": "D",
+        "text": "Majelis Permusyawaratan Rakyat (MPR) menjadi lembaga tertinggi negara"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Selama masa RIS, Soekarno menjadi Presiden RIS (didampingi PM Mohammad Hatta), sementara negara bagian RI dipimpin oleh Pemangku Jabatan Presiden Mr. Assaat."
+  },
+  {
+    "id": 13,
+    "category": "Periodisasi UUD di Indonesia",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi latar belakang dikeluarkannya Dekrit Presiden 5 Juli 1959 dan dampaknya terhadap kontrol kekuasaan.",
+    "stimulus": "Badan Konstituante hasil Pemilu 1955 gagal mencapai kuorum 2/3 suara untuk menetapkan UUD baru akibat perdebatan ideologis yang berlarut-larut, sementara stabilitas politik nasional memanas.",
+    "question": "Evaluasi yang tepat mengenai latar belakang dan dampak Dekrit Presiden 5 Juli 1959 terhadap kontrol kekuasaan adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengatasi kebuntuan konstitusional dan mengembalikan UUD 1945, namun dalam praktiknya memicu pemusatan kekuasaan pada presiden (Demokrasi Terpimpin) karena lembaga negara dibentuk sementara oleh presiden"
+      },
+      {
+        "key": "B",
+        "text": "Memperkuat sistem parlementer liberal dengan memberikan hak penuh kepada DPR untuk memberhentikan presiden setiap saat"
+      },
+      {
+        "key": "C",
+        "text": "Menghapuskan kedudukan Pancasila sebagai dasar negara dan menggantinya dengan konstitusi federal"
+      },
+      {
+        "key": "D",
+        "text": "Meningkatkan mekanisme checks and balances antara eksekutif, legislatif, dan yudikatif secara seimbang"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dekrit 5 Juli 1959 menyelamatkan negara dari kebuntuan Konstituante, tetapi pelaksanaannya menyimpang ke arah sentralisasi kekuasaan pada era Demokrasi Terpimpin."
+  },
+  {
+    "id": 14,
+    "category": "Perubahan UUD NRI Tahun 1945",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis latar belakang perubahan UUD NRI Tahun 1945 terkait ketiadaan checks and balances dan perubahan paradigma kedaulatan.",
+    "stimulus": "Sebelum amandemen, UUD 1945 memberikan kekuasaan sangat besar kepada presiden (executive heavy) tanpa pembatasan masa jabatan yang tegas, serta menempatkan MPR sebagai lembaga tertinggi negara pelaksana sepenuhnya kedaulatan rakyat.",
+    "question": "Perubahan paradigma kedaulatan setelah amandemen Pasal 1 ayat (2) UUD NRI Tahun 1945 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kedaulatan berada di tangan rakyat dan dilaksanakan sepenuhnya oleh MPR"
+      },
+      {
+        "key": "B",
+        "text": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar"
+      },
+      {
+        "key": "C",
+        "text": "Kedaulatan berada di tangan presiden sebagai mandataris tunggal rakyat"
+      },
+      {
+        "key": "D",
+        "text": "Kedaulatan berada di tangan Mahkamah Konstitusi sebagai penafsir tunggal konstitusi"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pasal 1 ayat (2) hasil amandemen mengubah supremasi MPR menjadi supremasi konstitusi: kedaulatan rakyat dilaksanakan menurut Undang-Undang Dasar."
+  },
+  {
+    "id": 15,
+    "category": "Perubahan UUD NRI Tahun 1945",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis latar belakang perubahan UUD NRI Tahun 1945 terkait ketiadaan checks and balances dan perubahan paradigma kedaulatan.",
+    "stimulus": "Dalam sistem ketatanegaraan Indonesia pasca-amandemen UUD NRI Tahun 1945, Presiden tidak dapat membubarkan DPR, dan DPR tidak dapat menjatuhkan Presiden kecuali melalui proses pemakzulan (impeachment) yang melibatkan putusan Mahkamah Konstitusi.",
+    "question": "Pengaturan tersebut dirancang untuk mewujudkan prinsip...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Checks and balances (saling mengawasi dan mengimbangi) antarcabang kekuasaan negara"
+      },
+      {
+        "key": "B",
+        "text": "Supremasi parlemen di atas lembaga eksekutif dan yudikatif"
+      },
+      {
+        "key": "C",
+        "text": "Sentralisasi seluruh kewenangan perundang-undangan pada lembaga kepresidenan"
+      },
+      {
+        "key": "D",
+        "text": "Penghapusan fungsi pengawasan lembaga legislatif terhadap kebijakan anggaran"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Mekanisme checks and balances mencegah dominasi mutlak satu cabang kekuasaan atas cabang kekuasaan lainnya."
+  },
+  {
+    "id": 16,
+    "category": "Perubahan UUD NRI Tahun 1945",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi prosedur perubahan UUD (Pasal 37) dan kesepakatan dasar MPR (sistem adendum, tidak mengubah Pembukaan & NKRI).",
+    "stimulus": "Dalam melaksanakan Perubahan I–IV UUD NRI Tahun 1945 (1999–2002), MPR menyepakati lima kesepakatan dasar sebagai rambu-rambu konstitusional.",
+    "question": "Alasan mendasar MPR menyepakati untuk tidak mengubah Pembukaan UUD 1945 dan melakukannya dengan cara adendum adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pembukaan memuat dasar negara Pancasila dan tujuan Proklamasi 1945 sebagai kaidah pokok negara fundamental, sedangkan adendum menjaga keutuhan naskah asli tetap terbaca secara historis"
+      },
+      {
+        "key": "B",
+        "text": "Pasal 37 UUD 1945 melarang keras setiap perubahan terhadap batang tubuh maupun penjelasan UUD"
+      },
+      {
+        "key": "C",
+        "text": "Sistem adendum memungkinkan presiden mengubah pasal-pasal UUD melalui peraturan pemerintah pengganti undang-undang"
+      },
+      {
+        "key": "D",
+        "text": "Pembukaan UUD 1945 hanya berlaku sementara sampai terbentuknya undang-undang baru"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Mengubah Pembukaan berarti membubarkan negara proklamasi 17 Agustus 1945. Sistem adendum melampirkan naskah perubahan tanpa menghapus naskah asli UUD 1945."
+  },
+  {
+    "id": 17,
+    "category": "Perubahan UUD NRI Tahun 1945",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi prosedur perubahan UUD (Pasal 37) dan kesepakatan dasar MPR (sistem adendum, tidak mengubah Pembukaan & NKRI).",
+    "stimulus": "Menurut Pasal 37 UUD NRI Tahun 1945, usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR apabila diajukan oleh sekurang-kurangnya 1/3 dari jumlah anggota MPR beserta alasan yang jelas.",
+    "question": "Syarat sah pengambilan putusan untuk mengubah pasal-pasal UUD dalam sidang paripurna MPR berdasarkan Pasal 37 ayat (3) dan (4) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sidang dihadiri sekurang-kurangnya 2/3 jumlah anggota MPR dan disetujui sekurang-kurangnya 50% + 1 dari seluruh anggota MPR"
+      },
+      {
+        "key": "B",
+        "text": "Sidang dihadiri 50% + 1 anggota MPR dan disetujui oleh suara terbanyak anggota yang hadir"
+      },
+      {
+        "key": "C",
+        "text": "Diusulkan oleh Presiden dan langsung disahkan melalui keputusan Presiden tanpa sidang MPR"
+      },
+      {
+        "key": "D",
+        "text": "Disetujui oleh seluruh anggota DPR dan DPD tanpa melibatkan kehadiran anggota MPR lainnya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pasal 37 ayat (3) mensyaratkan kuorum kehadiran minimal 2/3 anggota MPR, dan ayat (4) mensyaratkan persetujuan minimal 50% + 1 dari seluruh jumlah anggota MPR."
+  },
+  {
+    "id": 18,
+    "category": "Perubahan UUD NRI Tahun 1945",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis substansi hasil Perubahan I-IV UUD NRI Tahun 1945 terhadap penguatan supremasi hukum (rule of law) dan hak warga.",
+    "stimulus": "Salah satu hasil penting Perubahan UUD NRI Tahun 1945 adalah pembentukan Mahkamah Konstitusi (MK) dan dimasukkannya Bab XA tentang Hak Asasi Manusia (Pasal 28A–28J).",
+    "question": "Keterkaitan substansial antara pembentukan Mahkamah Konstitusi dan penguatan supremasi hukum (rule of law) serta perlindungan hak warga negara adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "MK berwenang menguji undang-undang terhadap UUD (judicial review) sehingga warga negara dapat membatalkan norma undang-undang yang melanggar hak konstitusionalnya"
+      },
+      {
+        "key": "B",
+        "text": "MK bertugas menggantikan Mahkamah Agung dalam memutus seluruh perkara pidana umum di tingkat daerah"
+      },
+      {
+        "key": "C",
+        "text": "MK berwenang menyusun rancangan undang-undang anggaran belanja negara setiap tahun"
+      },
+      {
+        "key": "D",
+        "text": "MK memiliki kewenangan mengangkat dan memberhentikan menteri kabinet secara langsung"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Melalui kewenangan judicial review (Pasal 24C ayat 1), MK memastikan setiap produk undang-undang tunduk pada konstitusi dan melindungi hak konstitusional warga negara."
+  },
+  {
+    "id": 19,
+    "category": "Perubahan UUD NRI Tahun 1945",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis substansi hasil Perubahan I-IV UUD NRI Tahun 1945 terhadap penguatan supremasi hukum (rule of law) dan hak warga.",
+    "stimulus": "Pasal 1 ayat (3) UUD NRI Tahun 1945 menegaskan bahwa 'Negara Indonesia adalah negara hukum', memindahkan ketentuan yang sebelumnya hanya berada di bagian Penjelasan ke dalam Batang Tubuh.",
+    "question": "Makna strategis penegasan klausul tersebut dalam Batang Tubuh UUD NRI Tahun 1945 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penyelenggaraan kekuasaan negara wajib berdasar atas hukum (nomokrasi) dan menjamin persamaan kedudukan setiap warga di hadapan hukum, bukan berdasar kekuasaan belaka"
+      },
+      {
+        "key": "B",
+        "text": "Pemerintah dibebaskan dari tuntutan hukum apabila kebijakan diambil demi stabilitas politik"
+      },
+      {
+        "key": "C",
+        "text": "Hukum adat tidak lagi diakui keberadaannya dalam sistem hukum nasional"
+      },
+      {
+        "key": "D",
+        "text": "Hak asasi manusia berlaku tanpa batas meskipun melanggar ketertiban umum"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Penegasan negara hukum dalam batang tubuh mengikat seluruh penyelenggara negara agar tunduk pada hukum dan menjamin kepastian hukum yang adil."
+  },
+  {
+    "id": 20,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi tantangan demokrasi Indonesia (skor EIU, hoaks, literasi) dan etika kritik di era keterbukaan informasi.",
+    "stimulus": "Laporan Economist Intelligence Unit (EIU) kerap menyoroti tantangan kualitas demokrasi pada aspek budaya politik dan kebebasan sipil, sementara ruang digital diramaikan oleh ujaran kebencian, disinformasi, dan perundungan siber saat terjadi perbedaan pandangan politik.",
+    "question": "Langkah evaluatif yang paling tepat untuk memperkuat kualitas demokrasi Indonesia di era keterbukaan informasi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meningkatkan literasi digital masyarakat dan membudayakan kritik publik berbasis data, rasionalitas, serta saling menghormati perbedaan pandangan"
+      },
+      {
+        "key": "B",
+        "text": "Menutup akses masyarakat untuk mengkritik kebijakan publik di media massa maupun media sosial"
+      },
+      {
+        "key": "C",
+        "text": "Membatasi partisipasi politik generasi muda agar tidak terpapar perbedaan pendapat"
+      },
+      {
+        "key": "D",
+        "text": "Mengandalkan buzzer untuk membungkam kelompok yang berbeda pandangan politik"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Demokrasi yang sehat membutuhkan warga yang melek literasi digital, kritis berbasis fakta, dan menjunjung etika dialog tanpa hoaks atau ujaran kebencian."
+  },
+  {
+    "id": 21,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi tindakan berdasarkan UUD NRI 1945 tentang pembatasan pendapat siswa",
+    "stimulus": "Pengurus OSIS memublikasikan tulisan kajian sopan dan berbasis data di majalah dinding sekolah yang mengkritik keterlambatan perbaikan fasilitas laboratorium. Namun, tulisan tersebut langsung dicopot tanpa dialog dan siswa penulisnya diancam sanksi.",
+    "question": "Evaluasi terhadap tindakan pembatasan pendapat siswa tersebut berdasarkan UUD NRI Tahun 1945 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tindakan tersebut tidak sejalan dengan semangat Pasal 28E ayat (3) UUD NRI Tahun 1945 karena siswa menyampaikan aspirasi secara tertib, santun, dan bertanggung jawab"
+      },
+      {
+        "key": "B",
+        "text": "Tindakan tersebut sepenuhnya tepat karena siswa belum memiliki hak konstitusional untuk menyampaikan pendapat"
+      },
+      {
+        "key": "C",
+        "text": "Penyampaian aspirasi di lingkungan sekolah dilarang oleh Pasal 28J UUD NRI Tahun 1945"
+      },
+      {
+        "key": "D",
+        "text": "Kritik terhadap fasilitas pendidikan hanya boleh disampaikan oleh pihak luar sekolah"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pasal 28E ayat (3) menjamin kemerdekaan mengeluarkan pendapat. Selama disampaikan secara santun, objektif, dan tidak melanggar hak orang lain (Pasal 28J), aspirasi siswa patut didialogkan secara demokratis."
+  },
+  {
+    "id": 22,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis langkah bernalar kritis dari persoalan kebijakan",
+    "stimulus": "Beredar potongan video pendek di media sosial yang menyebutkan bahwa pemerintah akan menghapus seluruh bantuan pendidikan bagi pelajar tahun depan, sehingga memicu kepanikan.",
+    "question": "Urutan langkah bernalar kritis yang paling tepat dalam menyikapi informasi kebijakan tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menahan diri untuk tidak langsung membagikan, mencari dokumen resmi/pernyataan kementerian terkait, membandingkan dari berbagai media kredibel, lalu menyimpulkan secara objektif"
+      },
+      {
+        "key": "B",
+        "text": "Segera membagikan video tersebut ke seluruh grup keluarga agar semua orang bersiap melakukan protes"
+      },
+      {
+        "key": "C",
+        "text": "Memercayai sepenuhnya isi video karena memiliki jumlah tayangan dan komentar yang sangat banyak"
+      },
+      {
+        "key": "D",
+        "text": "Menulis komentar emosional yang menyerang pembuat kebijakan sebelum membaca aturan lengkapnya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Bernalar kritis menuntut verifikasi sumber primer, perbandingan informasi dari kanal kredibel, serta pengendalian emosi sebelum menyebarkan informasi."
+  },
+  {
+    "id": 23,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis prinsip yang dilanggar dari kasus pejabat tidak diproses hukum",
+    "stimulus": "Seorang pejabat publik terbukti melakukan pelanggaran lalu lintas berat yang membahayakan pengguna jalan lain, namun aparat di lapangan membiarkannya berlalu tanpa tilang karena jabatan yang disandangnya, berbeda dengan warga biasa yang langsung ditindak.",
+    "question": "Prinsip negara hukum dan demokrasi yang dilanggar dalam peristiwa tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Equality before the law (persamaan kedudukan di hadapan hukum) sesuai Pasal 27 ayat (1) UUD NRI Tahun 1945"
+      },
+      {
+        "key": "B",
+        "text": "Otonomi daerah seluas-luasnya dalam penyelenggaraan pemerintahan"
+      },
+      {
+        "key": "C",
+        "text": "Kebebasan berserikat dan berkumpul dalam organisasi kemasyarakatan"
+      },
+      {
+        "key": "D",
+        "text": "Asas desentralisasi fiskal antara pemerintah pusat dan daerah"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pasal 27 ayat (1) UUD NRI 1945 menyatakan segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan tanpa pengecualian jabatan."
+  },
+  {
+    "id": 24,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi mural yang sesuai dengan nilai demokrasi",
+    "stimulus": "Sekelompok pemuda membuat mural di dinding ruang publik yang telah mendapat izin pemerintah daerah. Mural tersebut menggambarkan ajakan menjaga kelestarian sungai, antikorupsi, dan kerukunan antarwarga.",
+    "question": "Mural tersebut dinilai sesuai dengan nilai-nilai demokrasi Pancasila karena...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjadi ekspresi seni yang konstruktif, menghormati ketertiban ruang publik, serta menyampaikan pesan moral bagi kepentingan umum"
+      },
+      {
+        "key": "B",
+        "text": "Menyerang kehormatan pribadi individu tertentu dengan bahasa provokatif"
+      },
+      {
+        "key": "C",
+        "text": "Merusak fasilitas umum tanpa memperhatikan aturan dan hak pengguna jalan"
+      },
+      {
+        "key": "D",
+        "text": "Menyebarkan sentimen perpecahan antargolongan masyarakat"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Ekspresi seni (mural) adalah bagian dari kebebasan berpendapat yang demokratis apabila ditempatkan pada ruang yang sah dan memuat pesan konstruktif tanpa merusak fasilitas atau memfitnah."
+  },
+  {
+    "id": 25,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PG",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi Perilaku demokratis dalam menghadapi perilaku penyebar hoax",
+    "stimulus": "Seorang anggota grup diskusi daring berulang kali menyebarkan berita bohong (hoaks) yang memicu ketegangan antarwarga.",
+    "question": "Sikap demokratis dan bermartabat yang paling tepat dalam menghadapi perilaku penyebar hoaks tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyajikan tautan fakta klarifikasi dari sumber resmi secara santun dan melaporkan konten hoaks melalui fitur pelaporan platform atau kanal aduan resmi"
+      },
+      {
+        "key": "B",
+        "text": "Melakukan peretasan terhadap akun pribadi penyebar hoaks sebagai bentuk hukuman sosial"
+      },
+      {
+        "key": "C",
+        "text": "Mengajak anggota grup lain untuk merundung dan menghina keluarga penyebar hoaks"
+      },
+      {
+        "key": "D",
+        "text": "Ikut menyebarkan hoaks tandingan agar suasana grup menjadi seimbang"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Menghadapi hoaks dilakukan dengan melawan disinformasi menggunakan data valid secara beretika dan menempuh jalur pelaporan resmi, bukan main hakim sendiri."
+  },
+  {
+    "id": 26,
+    "category": "Keterkaitan & Makna Pancasila",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis dimensi keterhubungan antarsila Pancasila dan penerapannya dalam studi kasus dampak lingkungan perusahaan.",
+    "stimulus": "Sebuah perusahaan manufaktur membuang limbah cair tanpa pengolahan ke sungai sehingga merusak ekosistem ikan dan sumber air bersih warga sekitar. Setelah dilakukan musyawarah bersama warga dan pemerintah daerah, perusahaan membangun instalasi pengolahan air limbah (IPAL) dan memberikan kompensasi pemulihan lingkungan.",
+    "question": "Pilihlah semua analisis keterhubungan antarsila Pancasila yang tepat dari studi kasus tersebut! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pencemaran awal melanggar sila ke-2 dan sila ke-5 karena merampas hak warga atas lingkungan sehat dan penghidupan layak"
+      },
+      {
+        "key": "B",
+        "text": "Penyelesaian melalui dialog bersama warga dan pemerintah mencerminkan pengamalan sila ke-4 (musyawarah)"
+      },
+      {
+        "key": "C",
+        "text": "Tanggung jawab menjaga kelestarian alam dan solidaritas sosial mendukung persatuan masyarakat (sila ke-3) serta amanah menjaga ciptaan Tuhan (sila ke-1)"
+      },
+      {
+        "key": "D",
+        "text": "Pembangunan industri dibenarkan mengabaikan kelestarian alam asalkan menyerap banyak tenaga kerja"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pernyataan A, B, dan C menunjukkan keterkaitan organik sila ke-1 hingga ke-5 dalam kasus tanggung jawab lingkungan perusahaan. Pilihan D bertentangan dengan keadilan sosial dan kelestarian alam."
+  },
+  {
+    "id": 27,
+    "category": "Ideologi, Meja Statis & Leitstar",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi ciri ideologi adaptif, konsep meja statis & leitstar dinamis, serta target proyeksi Impian Indonesia 2085.",
+    "stimulus": "Dalam visi proyeksi Impian Indonesia 2085, Indonesia dicita-citakan menjadi pusat pendidikan, teknologi, dan peradaban dunia yang menjunjung tinggi keadilan serta kesejahteraan berlandaskan Pancasila.",
+    "question": "Pilihlah semua pernyataan yang BENAR mengenai ideologi adaptif, meja statis, leitstar dinamis, dan Impian Indonesia 2085! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagai meja statis, Pancasila menjaga persatuan bangsa Indonesia yang majemuk sepanjang perjalanan menuju 2085"
+      },
+      {
+        "key": "B",
+        "text": "Sebagai leitstar dinamis, Pancasila menjadi bintang penuntun arah pembangunan SDM unggul, penguasaan iptek, dan keadilan sosial"
+      },
+      {
+        "key": "C",
+        "text": "Ideologi adaptif bermakna Pancasila terbuka terhadap perkembangan ilmu pengetahuan global tanpa kehilangan nilai dasarnya"
+      },
+      {
+        "key": "D",
+        "text": "Mewujudkan Impian Indonesia 2085 mengharuskan Indonesia mengganti nilai gotong royong dengan individualisme mutlak"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C benar. Pancasila memadukan kokohnya fondasi persatuan (meja statis) dengan dinamika arah kemajuan (leitstar dinamis) menuju Impian Indonesia 2085."
+  },
+  {
+    "id": 28,
+    "category": "Ideologi, Meja Statis & Leitstar",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi ciri ideologi adaptif, konsep meja statis & leitstar dinamis, serta target proyeksi Impian Indonesia 2085.",
+    "stimulus": "Pancasila sebagai ideologi terbuka memiliki tiga dimensi nilai: nilai dasar, nilai instrumental, dan nilai praksis.",
+    "question": "Pilihlah semua pernyataan yang tepat mengenai ciri Pancasila sebagai ideologi yang adaptif dan kontekstual! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nilai-nilai Pancasila digali dari kekayaan rohani, moral, dan budaya bangsa Indonesia sendiri"
+      },
+      {
+        "key": "B",
+        "text": "Nilai instrumental berupa undang-undang dan kebijakan publik dapat diperbarui mengikuti kebutuhan masyarakat modern"
+      },
+      {
+        "key": "C",
+        "text": "Pancasila menolak pemikiran kritis dan menuntut kepatuhan dogmatis tanpa dialog"
+      },
+      {
+        "key": "D",
+        "text": "Target Impian Indonesia 2085 menempatkan keunggulan sumber daya manusia dan keluhuran budi pekerti sebagai pilar utama"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Ideologi terbuka dan adaptif bersumber dari budaya bangsa sendiri (A), memiliki nilai instrumental dinamis (B), dan menuntun visi kemajuan SDM berkarakter di tahun 2085 (D). Pilihan C adalah ciri ideologi tertutup."
+  },
+  {
+    "id": 29,
+    "category": "Periodisasi & Amandemen UUD",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis perbandingan konstitusi (UUD 1945, RIS, UUDS 1950) serta mekanisme dan dampak amandemen UUD NRI 1945.",
+    "stimulus": "Sepanjang sejarah ketatanegaraan Indonesia, pernah berlaku UUD 1945, Konstitusi RIS 1949, dan UUDS 1950 sebelum kembali ke UUD 1945 dan diamandemen pada 1999–2002.",
+    "question": "Pilihlah semua pernyataan perbandingan konstitusi Indonesia yang BENAR! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Konstitusi RIS 1949 menetapkan bentuk negara serikat (federal), sedangkan UUD 1945 dan UUDS 1950 menetapkan bentuk negara kesatuan"
+      },
+      {
+        "key": "B",
+        "text": "Pada masa UUDS 1950 berlaku sistem pemerintahan parlementer dengan presiden sebagai kepala negara dan perdana menteri sebagai kepala pemerintahan"
+      },
+      {
+        "key": "C",
+        "text": "Setelah amandemen UUD NRI Tahun 1945, Presiden dan Wakil Presiden dipilih secara langsung oleh rakyat"
+      },
+      {
+        "key": "D",
+        "text": "Konstitusi RIS 1949 bertahan lebih dari sepuluh tahun hingga dikeluarkannya Dekrit Presiden 1959"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C benar. Konstitusi RIS hanya berlaku sekitar 8 bulan (27 Desember 1949 – 17 Agustus 1950), sehingga D salah."
+  },
+  {
+    "id": 30,
+    "category": "Periodisasi & Amandemen UUD",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis perbandingan konstitusi (UUD 1945, RIS, UUDS 1950) serta mekanisme dan dampak amandemen UUD NRI 1945.",
+    "stimulus": "Perubahan I–IV UUD NRI Tahun 1945 membawa reformasi mendasar dalam struktur kelembagaan negara Indonesia.",
+    "question": "Pilihlah semua pernyataan yang BENAR mengenai mekanisme dan dampak amandemen UUD NRI Tahun 1945! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Masa jabatan Presiden dan Wakil Presiden dibatasi maksimal dua periode (5 tahun per periode)"
+      },
+      {
+        "key": "B",
+        "text": "MPR tidak lagi berkedudukan sebagai lembaga tertinggi negara, melainkan sejajar dengan lembaga negara lainnya"
+      },
+      {
+        "key": "C",
+        "text": "Dibentuk lembaga negara baru di bidang kekuasaan kehakiman, yaitu Mahkamah Konstitusi dan Komisi Yudisial"
+      },
+      {
+        "key": "D",
+        "text": "Bentuk Negara Kesatuan Republik Indonesia dapat diubah apabila diusulkan oleh 1/3 anggota MPR"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C merupakan hasil langsung amandemen UUD NRI 1945. Adapun Pasal 37 ayat (5) menegaskan khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan (D salah)."
+  },
+  {
+    "id": 31,
+    "category": "Periodisasi & Amandemen UUD",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menganalisis perbandingan konstitusi (UUD 1945, RIS, UUDS 1950) serta mekanisme dan dampak amandemen UUD NRI 1945.",
+    "stimulus": "Lima kesepakatan dasar Panitia Ad Hoc I MPR menjadi pedoman baku dalam proses amandemen UUD NRI Tahun 1945.",
+    "question": "Pilihlah semua poin yang termasuk dalam kesepakatan dasar MPR saat mengamandemen UUD NRI Tahun 1945! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak mengubah Pembukaan UUD Negara Republik Indonesia Tahun 1945"
+      },
+      {
+        "key": "B",
+        "text": "Tetap mempertahankan Negara Kesatuan Republik Indonesia (NKRI)"
+      },
+      {
+        "key": "C",
+        "text": "Mempertegas sistem pemerintahan presidensial"
+      },
+      {
+        "key": "D",
+        "text": "Menghapus seluruh naskah asli UUD 1945 dan menggantinya dengan sistem parlementer"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Lima kesepakatan dasar MPR meliputi: tidak mengubah Pembukaan, mempertahankan NKRI, mempertegas sistem presidensial, memasukkan bagian Penjelasan yang normatif ke batang tubuh, dan dilakukan dengan cara adendum."
+  },
+  {
+    "id": 32,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi alur bernalar kritis menghadapi hoaks serta praktik kebebasan bertanggung jawab dan persamaan di depan hukum.",
+    "stimulus": "Di era keterbukaan informasi, warga negara memiliki ruang luas untuk mengakses informasi sekaligus menyampaikan aspirasi publik melalui kanal digital maupun luring.",
+    "question": "Pilihlah semua praktik yang mencerminkan kebebasan berpendapat yang bertanggung jawab dan bernalar kritis! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memverifikasi kebenaran informasi melalui sumber resmi sebelum menyebarkannya di media sosial"
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan kritik terhadap kebijakan publik dengan data akurat, bahasa santun, dan solusi konstruktif"
+      },
+      {
+        "key": "C",
+        "text": "Menghormati hak privasi dan nama baik orang lain saat berdiskusi di ruang digital"
+      },
+      {
+        "key": "D",
+        "text": "Menyebarkan informasi provokatif demi mendapatkan perhatian publik secara cepat"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Kebebasan berpendapat harus disertai literasi verifikasi fakta (A), penyampaian santun berbasis data (B), dan penghormatan hak orang lain sesuai Pasal 28J UUD NRI 1945 (C)."
+  },
+  {
+    "id": 33,
+    "category": "Perilaku Demokratis di Sekolah",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan penyusunan tata tertib kelas, peserta didik dapat menentukan perilaku demokratis",
+    "stimulus": "Pada awal semester, wali kelas bersama seluruh peserta didik mengadakan musyawarah untuk menyusun tata tertib kelas dan jadwal piket kebersihan agar suasana belajar kondusif.",
+    "question": "Pilihlah semua perilaku demokratis yang tepat ditunjukkan peserta didik dalam kegiatan tersebut! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajukan usulan aturan secara santun dengan mempertimbangkan kepentingan seluruh warga kelas"
+      },
+      {
+        "key": "B",
+        "text": "Mendengarkan pendapat teman yang berbeda pandangan tanpa memotong pembicaraan"
+      },
+      {
+        "key": "C",
+        "text": "Menerima dan melaksanakan hasil keputusan musyawarah kelas dengan penuh tanggung jawab meskipun usulan pribadinya tidak terpilih"
+      },
+      {
+        "key": "D",
+        "text": "Memaksakan kehendak kelompok tertentu agar terhindar dari kewajiban piket kelas"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Perilaku demokratis di sekolah ditandai dengan partisipasi aktif yang santun, menghargai pendapat orang lain, dan komitmen menjalankan keputusan bersama."
+  },
+  {
+    "id": 34,
+    "category": "Perilaku Demokratis Era Informasi",
+    "type": "PGK",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan situasi arus informasi, peserta didik dapat mengevaluasi sikap yang tepat",
+    "stimulus": "Menjelang pemilihan ketua OSIS, beredar pesan berantai di grup angkatan yang menuduh salah satu kandidat melakukan pelanggaran tanpa bukti yang jelas.",
+    "question": "Pilihlah semua sikap demokratis dan kritis yang tepat dilakukan siswa dalam menyikapi situasi tersebut! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tidak meneruskan pesan berantai yang belum terkonfirmasi kebenarannya"
+      },
+      {
+        "key": "B",
+        "text": "Mengonfirmasi informasi kepada panitia pemilihan OSIS (KPO) untuk mendapatkan kejelasan objektif"
+      },
+      {
+        "key": "C",
+        "text": "Mengajak teman-teman menilai kandidat berdasarkan visi, misi, dan rekam jejak program kerjanya"
+      },
+      {
+        "key": "D",
+        "text": "Langsung memboikot kandidat tersebut berdasarkan rumor yang beredar"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C menunjukkan sikap demokratis yang objektif, anti-fitnah, dan berbasis verifikasi fakta."
+  },
+  {
+    "id": 35,
+    "category": "Karakteristik Negara Demokratis",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Disajikan contoh penerapan, peserta didik dapat mengklasifikasikan karakteristik demokrasi",
+    "stimulus": "Suatu negara menyelenggarakan pemilihan umum secara berkala dengan asas langsung, umum, bebas, rahasia, jujur, dan adil; menjamin kebebasan pers; serta memiliki lembaga peradilan yang independen.",
+    "question": "Pilihlah semua karakteristik negara demokratis yang tercermin dari ilustrasi tersebut! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adanya rotasi kekuasaan secara damai dan konstitusional melalui pemilu yang jujur dan adil"
+      },
+      {
+        "key": "B",
+        "text": "Jaminan perlindungan hak asasi manusia dan kebebasan berekspresi warga negara"
+      },
+      {
+        "key": "C",
+        "text": "Tegaknya supremasi hukum dengan peradilan yang merdeka dan tidak memihak"
+      },
+      {
+        "key": "D",
+        "text": "Pemusatan seluruh kekuasaan negara pada satu partai tunggal tanpa oposisi"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Pemilu jurdil, kebebasan pers/HAM, dan peradilan independen merupakan pilar utama negara demokratis (A, B, C)."
+  },
+  {
+    "id": 36,
+    "category": "Menjiwai Pancasila",
+    "type": "B-S",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi kebenaran konsep keterkaitan sila, keseimbangan global-nasional, kedudukan sila ke-5, unsur negara, dan sifat ideologi.",
+    "stimulus": "Pernyataan: Sila-sila Pancasila merupakan satu kesatuan organik yang hierarkis dan piramidal, sehingga pengamalan sila kelima (Keadilan Sosial bagi Seluruh Rakyat Indonesia) tidak dapat dipisahkan dari nilai Ketuhanan, Kemanusiaan, Persatuan, dan Kerakyatan.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Kelima sila Pancasila merupakan satu kesatuan utuh yang saling menjiwai dan dijiwai; sila ke-5 dijiwai oleh sila 1, 2, 3, dan 4."
+  },
+  {
+    "id": 37,
+    "category": "Menjiwai Pancasila",
+    "type": "B-S",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi kebenaran konsep keterkaitan sila, keseimbangan global-nasional, kedudukan sila ke-5, unsur negara, dan sifat ideologi.",
+    "stimulus": "Pernyataan: Sebagai ideologi terbuka dan adaptif, Pancasila mengizinkan perubahan nilai-nilai dasarnya sesuai dengan tren ideologi asing yang sedang populer di tingkat global.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "SALAH. Dalam ideologi terbuka, nilai dasar Pancasila bersifat tetap dan tidak boleh diubah; yang bersifat dinamis dan menyesuaikan perkembangan zaman adalah nilai instrumental dan nilai praksisnya."
+  },
+  {
+    "id": 38,
+    "category": "Demokrasi & UUD NRI 1945",
+    "type": "B-S",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi kebenaran indikator demokrasi, sejarah Konstitusi RIS, Dekrit 1959, dan Amandemen UUD NRI 1945.",
+    "stimulus": "Pernyataan: Salah satu isi Dekrit Presiden 5 Juli 1959 adalah pembubaran Badan Konstituante dan penetapan berlakunya kembali UUD 1945 serta tidak berlakunya lagi UUDS 1950.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Tiga diktum Dekrit Presiden 5 Juli 1959 adalah: (1) pembubaran Konstituante, (2) berlakunya kembali UUD 1945 dan tidak berlakunya UUDS 1950, serta (3) pembentukan MPRS dan DPAS."
+  },
+  {
+    "id": 39,
+    "category": "Demokrasi & UUD NRI 1945",
+    "type": "B-S",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi kebenaran indikator demokrasi, sejarah Konstitusi RIS, Dekrit 1959, dan Amandemen UUD NRI 1945.",
+    "stimulus": "Pernyataan: Pasca-amandemen UUD NRI Tahun 1945, kedaulatan berada di tangan rakyat dan dilaksanakan sepenuhnya oleh Majelis Permusyawaratan Rakyat (MPR) sebagai lembaga tertinggi negara.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "SALAH. Rumusan tersebut adalah bunyi Pasal 1 ayat (2) sebelum amandemen. Setelah amandemen, Pasal 1 ayat (2) berbunyi: 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.'"
+  },
+  {
+    "id": 40,
+    "category": "Menjiwai Pancasila",
+    "type": "B-S",
+    "level": "C5 (Mengevaluasi)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Mengevaluasi kebenaran konsep keterkaitan sila, keseimbangan global-nasional, kedudukan sila ke-5, unsur negara, dan sifat ideologi.",
+    "stimulus": "Pernyataan: Dalam pergaulan internasional, Pancasila menuntut keseimbangan antara kepentingan nasional (nasionalisme) dan penghormatan terhadap nilai-nilai kemanusiaan universal (internasionalisme).",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Sebagaimana ditegaskan Soekarno, internasionalisme tidak dapat hidup subur tanpa berakar pada nasionalisme, dan nasionalisme tidak dapat hidup subur jika tidak hidup dalam taman sarinya internasionalisme (sila ke-2 dan ke-3)."
+  }
+];
+
+// =========================================================================
+// DATA KISI-KISI & SOAL AL-QUR'AN HADITS KELAS XI (SAS GANJIL)
+// =========================================================================
+const QURDIS_SUMMARY = {
+  "title": "Ringkasan Kilat Al-Qur'an Hadits Kelas XI (SAS Ganjil)",
+  "sections": [
+    {
+      "category": "1. Hakikat Penciptaan Manusia & Khalifah di Bumi",
+      "points": [
+        "**Fase Penciptaan Manusia (QS. Al-Mu'minun: 12–14)**: (1) *Sulalah min thin* (saripati dari tanah), (2) *Nuthfah* (air mani/zigot), (3) *'Alaqah* (segumpal darah yang melekat), (4) *Mudghah* (segumpal daging), (5) *'Idzam* (tulang belulang), (6) *Lahm* (tulang dibungkus daging), (7) *Khalqan akhar* (makhluk yang berbentuk lain/ditiupkan ruh).",
+        "**Potensi & Urutan Indera Manusia (QS. An-Nahl: 78)**: Allah mengeluarkan manusia dari perut ibu (*min buthuni ummahatikum*) dalam keadaan tidak mengetahui sesuatu pun, lalu memberi berturut-turut: **pendengaran (*as-sam'a*)**, **penglihatan (*al-abshar*)**, dan **hati nurani (*al-af'idah*)** agar bersyukur.",
+        "**Manusia sebagai Khalifah (QS. Al-Baqarah: 30–32)**: Khalifah berarti pemimpin/pengelola bumi untuk memakmurkannya sesuai syariat Allah. Malaikat sempat mengira manusia akan berbuat kerusakan (*yufsidu fiha*) dan menumpahkan darah (*yasfikud-dima'*), sementara tugas malaikat adalah bertasbih memuji dan menyucikan Allah (*nusabbihu bihamdika wa nuqaddisu lak*).",
+        "**Tujuan Penciptaan Jin & Manusia (QS. Az-Zariyat: 56)**: *Wa ma khalaqtul-jinna wal-insa illa liya'budun* — semata-mata untuk **beribadah/mengabdi kepada Allah Swt.** (mencakup ibadah *mahdhah* seperti shalat, puasa, zakat, haji dan *ghairu mahdhah*).",
+        "**Sifat Bumi yang Diciptakan Allah (QS. Az-Zukhruf: 10)**: *Alladzi ja'ala lakumul-ardha mahdan* — bumi dijadikan sebagai **hamparan/tempat menetap yang nyaman** serta jalan-jalan agar manusia mendapat petunjuk."
+      ]
+    },
+    {
+      "category": "2. Hormat & Patuh kepada Orang Tua dan Guru (Birrul Walidain)",
+      "points": [
+        "**QS. Al-Isra': 23–24**: Perintah beribadah hanya kepada Allah dan berbuat baik (*ihsan*) kepada ibu-bapak. Dilarang mengucapkan perkataan kasar seperti **'ah' (*uffin*)**, dilarang membentak (*la tanharhuma*), wajib berkata mulia (*qaulan karima*), merendahkan diri penuh kasih sayang (*wakhfidh lahuma janahadz-dzulli minar-rahmah*), dan mendoakan: *Rabbirhamhuma kama rabbayani shaghira* ('Ya Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik/merawatku waktu kecil').",
+        "**Wasiat Luqman kepada Anaknya (QS. Luqman: 13–17)**:",
+        "  • **Ayat 13**: Larangan menyekutukan Allah (*la tusyrik billah*), karena syirik adalah kezaliman yang besar (*zhulmun 'azhim*).",
+        "  • **Ayat 14**: Pengorbanan ibu mengandung dalam keadaan lemah yang bertambah-tambah (*hamalat-hu ummuhu wahnan 'ala wahnin*) dan menyapihnya dalam dua tahun.",
+        "  • **Ayat 15**: Jika orang tua memaksa menyekutukan Allah, **jangan ditaati dalam kemaksiatan**, namun **tetap pergauli keduanya di dunia dengan baik** (*wa shahibhuma fid-dunya ma'rufa*).",
+        "  • **Ayat 16**: Allah Maha Mengetahui setiap amal sekecil biji sawi meskipun tersembunyi di dalam batu karang (*fatakun fi shakhrah*), di langit, atau di bumi.",
+        "  • **Ayat 17**: Perintah mendirikan shalat, menyuruh berbuat ma'ruf, mencegah kemungkaran, dan bersabar atas musibah."
+      ]
+    },
+    {
+      "category": "3. Menghindari Pergaulan Bebas & Perbuatan Keji",
+      "points": [
+        "**Larangan Mendekati Zina (QS. Al-Isra': 32)**: *Wa la taqrabuz-zina innahu kana fahisyatan wa sa'a sabila* — Janganlah kamu mendekati zina; sesungguhnya zina itu perbuatan keji dan jalan yang buruk.",
+        "**Hukuman Pelaku Zina (QS. An-Nur: 2)**: Pelaku zina *ghairu muhshan* (belum menikah) laki-laki dan perempuan didera/dicambuk **seratus kali (*mi'ata jaldah*)** dengan disaksikan sekumpulan orang beriman.",
+        "**Hadits Hilangnya Iman Saat Berbuat Maksiat (HR. Bukhari-Muslim)**: *La yazniz-zani hina yazni wa huwa mu'min...* — Tidaklah berzina seorang pezina saat ia berzina dalam keadaan beriman sempurna (cahaya iman tercabut sementara ketika melakukan dosa besar seperti zina, minum khamar, mencuri, dan merampas harta)."
+      ]
+    },
+    {
+      "category": "4. Toleransi & Etika dalam Pergaulan",
+      "points": [
+        "**Batas Toleransi Beragama (QS. Al-Kafirun: 1–6)**: Toleransi dalam muamalah dan hidup berdampingan secara damai, namun **dilarang mencampuradukkan akidah dan ibadah** (*Lakum dinukum wa liya din*).",
+        "**Sikap Menghadapi Pendustaan Dakwah (QS. Yunus: 40–41)**: Jika mereka mendustakanmu, katakan: *Li 'amali wa lakum 'amalukum* ('Bagiku pekerjaanku dan bagimu pekerjaanmu') — Rasulullah tetap istiqamah menjalankan dakwah Islam tanpa memaksakan keyakinan.",
+        "**Persaudaraan & Larangan Prasangka Buruk/Ghibah (QS. Al-Hujurat: 10–13)**:",
+        "  • **Ayat 12**: Jauhi banyak prasangka (*ijtanibu katsiran minazh-zhann*), jangan mencari-cari kesalahan orang lain (*la tajassasu*), dan jangan menggunjing (*la yaghtab*). Orang yang berghibah diibaratkan **memakan daging saudaranya yang sudah mati** (*an ya'kula lahma akhihi maitan*).",
+        "  • **Ayat 13**: Manusia diciptakan bersuku-suku dan berbangsa-bangsa agar **saling mengenal (*lita'arafu*)**, dan yang paling mulia di sisi Allah adalah yang paling bertakwa.",
+        "**Tanda Kekuasaan Allah di Alam Semesta (QS. Al-Baqarah: 164)**: Penciptaan langit dan bumi, pergantian malam dan siang, bahtera yang berlayar di laut, hujan yang menghidupkan bumi, pengisaran angin, dan awan menjadi tanda-tanda bagi orang yang berakal."
+      ]
+    },
+    {
+      "category": "5. Kewajiban Menuntut Ilmu & Menyampaikannya",
+      "points": [
+        "**QS. At-Taubah: 122**: *Wa ma kanal-mu'minuna liyanfiru kaffah... liyatafaqqahu fid-din* — Tidak sepatutnya orang-orang mukmin pergi semuanya ke medan perang; hendaknya ada sebagian golongan yang tetap tinggal untuk **memperdalam ilmu pengetahuan agama (*liyatafaqqahu fid-din*)** dan memberi peringatan kepada kaumnya apabila mereka kembali.",
+        "**Hadits Kewajiban Menuntut Ilmu (HR. Ibnu Majah dari Anas bin Malik)**: *Thalabul-'ilmi faridhatun 'ala kulli muslim* — Menuntut ilmu itu wajib atas setiap muslim. Lanjutannya: *wa wadhi'ul-'ilmi 'inda ghairi ahlihi kamuqallidil-khanazir al-jauhara wal-lu'lu'a wadz-dzahab* (dan orang yang meletakkan ilmu bukan pada ahlinya bagaikan orang yang mengalungi **babi-babi** dengan permata, mutiara, dan emas)."
+      ]
+    }
+  ]
+};
+
+const QURDIS_QUESTIONS = [
+  {
+    "id": 1,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan fase penciptaan manusia yang sesuai dengan QS. Al-Mu’minun (23) :12-14",
+    "stimulus": "Perhatikan potongan ayat QS. Al-Mu'minun (23) ayat 14 berikut:\nثُمَّ خَلَقْنَا النُّطْفَةَ عَلَقَةً فَخَلَقْنَا الْعَلَقَةَ مُضْغَةً فَخَلَقْنَا الْمُضْغَةَ عِظَامًا فَكَسَوْنَا الْعِظَامَ لَحْمًا",
+    "question": "Urutan fase penciptaan manusia setelah Nuthfah berdasarkan ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "'Alaqah (segumpal darah) → Mudghah (segumpal daging) → 'Idzam (tulang belulang) → Lahm (dibungkus daging)"
+      },
+      {
+        "key": "B",
+        "text": "Mudghah (segumpal daging) → 'Alaqah (segumpal darah) → Lahm (daging) → 'Idzam (tulang belulang)"
+      },
+      {
+        "key": "C",
+        "text": "'Idzam (tulang belulang) → 'Alaqah (segumpal darah) → Mudghah (segumpal daging) → Sulalah (saripati tanah)"
+      },
+      {
+        "key": "D",
+        "text": "Lahm (daging) → Mudghah (segumpal daging) → 'Alaqah (segumpal darah) → Nuthfah (air mani)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dalam QS. Al-Mu'minun: 14, fase setelah nuthfah secara berurutan adalah 'alaqah, mudghah, 'idzam (tulang belulang), lalu tulang dibungkus dengan lahm (daging)."
+  },
+  {
+    "id": 2,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan arti وَالله أَخرَجَكثمْ مِنْ بُطُونِ أُمَّهاتِكُمْ",
+    "stimulus": "Perhatikan potongan ayat QS. An-Nahl ayat 78 berikut:\nوَاللّٰهُ اَخْرَجَكُمْ مِّنْۢ بُطُوْنِ اُمَّهٰتِكُمْ لَا تَعْلَمُوْنَ شَيْـًٔا",
+    "question": "Arti yang tepat dari lafadz وَاللّٰهُ اَخْرَجَكُمْ مِّنْۢ بُطُوْنِ اُمَّهٰتِكُمْ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dan Allah mengeluarkan kamu dari perut ibumu"
+      },
+      {
+        "key": "B",
+        "text": "Dan Allah menundukkan bagimu bumi dan isinya"
+      },
+      {
+        "key": "C",
+        "text": "Dan Allah menjadikan bagimu pendengaran dan penglihatan"
+      },
+      {
+        "key": "D",
+        "text": "Dan Allah menciptakan kamu dari saripati tanah"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lafadz وَاللّٰهُ اَخْرَجَكُمْ مِّنْۢ بُطُوْنِ اُمَّهٰتِكُمْ berarti 'Dan Allah mengeluarkan kamu dari perut ibumu' (dalam keadaan tidak mengetahui sesuatu pun)."
+  },
+  {
+    "id": 3,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan indera yang pertama kali Allah ciptaan dalam penciptaan manusia berdasarkan QS. An-Nahl:78",
+    "stimulus": "Perhatikan lanjutan QS. An-Nahl ayat 78:\nوَّجَعَلَ لَكُمُ السَّمْعَ وَالْاَبْصَارَ وَالْاَفْـِٕدَةَ ۙ لَعَلَّكُمْ تَشْكُرُوْنَ",
+    "question": "Berdasarkan ayat tersebut, potensi indera yang pertama kali disebutkan Allah Swt. bagi manusia adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pendengaran (السَّمْعَ)"
+      },
+      {
+        "key": "B",
+        "text": "Penglihatan (الْاَبْصَارَ)"
+      },
+      {
+        "key": "C",
+        "text": "Hati nurani (الْاَفْـِٕدَةَ)"
+      },
+      {
+        "key": "D",
+        "text": "Indera peraba dan penciuman"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dalam QS. An-Nahl: 78, Allah menyebutkan secara berurutan: as-sam'a (pendengaran), al-abshar (penglihatan), dan al-af'idah (hati nurani/akal)."
+  },
+  {
+    "id": 4,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan maksud Allah Swt. menciptakan manusia sebagai khalifah",
+    "stimulus": "Allah Swt. berfirman dalam QS. Al-Baqarah ayat 30: اِنِّيْ جَاعِلٌ فِى الْاَرْضِ خَلِيْفَةً ۗ",
+    "question": "Maksud utama Allah Swt. menciptakan manusia sebagai khalifah di muka bumi adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagai pemimpin dan pengelola bumi untuk memakmurkan serta menegakkan aturan Allah Swt."
+      },
+      {
+        "key": "B",
+        "text": "Untuk mengeksploitasi seluruh sumber daya alam secara bebas tanpa batasan"
+      },
+      {
+        "key": "C",
+        "text": "Menggantikan tugas para malaikat dalam bertasbih di langit"
+      },
+      {
+        "key": "D",
+        "text": "Menjadi penguasa mutlak yang tidak perlu mempertanggungjawabkan amalnya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Khalifah fil ardh bermakna wakil/mandataris Allah di bumi yang bertugas menjaga, mengelola, dan memakmurkan alam sesuai ketentuan syariat."
+  },
+  {
+    "id": 5,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan tugas malaikat yang sesuai dengan QS. Al-Baqarah:30",
+    "stimulus": "Dalam QS. Al-Baqarah ayat 30, para malaikat berkata: وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ",
+    "question": "Tugas dan aktivitas utama para malaikat yang disebutkan dalam ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Senantiasa bertasbih memuji Allah dan menyucikan-Nya"
+      },
+      {
+        "key": "B",
+        "text": "Mengelola pergantian musim dan bercocok tanam di bumi"
+      },
+      {
+        "key": "C",
+        "text": "Mengajarkan nama-nama benda kepada Nabi Adam a.s."
+      },
+      {
+        "key": "D",
+        "text": "Menjadi hakim atas perselisihan manusia di dunia"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lafadz وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ berarti 'padahal kami senantiasa bertasbih dengan memuji Engkau dan menyucikan Engkau'."
+  },
+  {
+    "id": 6,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan sangkaan malaikat terhadap manusia (khalifah) yang akan Allah ciptakan berdasarkan QS. Al-Baqarah ayat 30-32",
+    "stimulus": "Ketika Allah menyampaikan rencana penciptaan khalifah di bumi, para malaikat bertanya: اَتَجْعَلُ فِيْهَا مَنْ يُّفْسِدُ فِيْهَا وَيَسْفِكُ الدِّمَاۤءَۚ",
+    "question": "Sangkaan para malaikat terhadap khalifah yang akan diciptakan Allah Swt. berdasarkan ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Manusia dikhawatirkan akan berbuat kerusakan di bumi dan menumpahkan darah"
+      },
+      {
+        "key": "B",
+        "text": "Manusia akan langsung menguasai seluruh ilmu pengetahuan tanpa diajari"
+      },
+      {
+        "key": "C",
+        "text": "Manusia tidak akan membutuhkan rezeki dari hasil bumi"
+      },
+      {
+        "key": "D",
+        "text": "Manusia akan hidup abadi di bumi tanpa mengalami kematian"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Malaikat mengira manusia akan berbuat kerusakan (يُفْسِدُ فِيْهَا) dan menumpahkan darah (يَسْفِكُ الدِّمَاۤءَ), lalu Allah membuktikan keunggulan Adam dengan mengajarkan nama-nama segala sesuatu."
+  },
+  {
+    "id": 7,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan tujuan Allah menciptakan jin dan manusia menurut QS. Az-Zariyat: 56",
+    "stimulus": "Perhatikan firman Allah Swt. dalam QS. Az-Zariyat ayat 56:\nوَمَا خَلَقْتُ الْجِنَّ وَالْاِنْسَ اِلَّا لِيَعْبُدُوْنِ",
+    "question": "Tujuan utama Allah Swt. menciptakan jin dan manusia menurut ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agar mereka beribadah dan mengabdi hanya kepada Allah Swt."
+      },
+      {
+        "key": "B",
+        "text": "Agar mereka berlomba-lomba mengumpulkan kekayaan dunia"
+      },
+      {
+        "key": "C",
+        "text": "Agar jin dan manusia saling menguasai satu sama lain"
+      },
+      {
+        "key": "D",
+        "text": "Agar mereka membangun kerajaan besar di muka bumi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "اِلَّا لِيَعْبُدُوْنِ berarti 'melainkan supaya mereka menyembah/beribadah kepada-Ku'."
+  },
+  {
+    "id": 8,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan kandungan QS. Al-Isra ayat 23",
+    "stimulus": "Perhatikan QS. Al-Isra' ayat 23:\nوَقَضٰى رَبُّكَ اَلَّا تَعْبُدُوْٓا اِلَّآ اِيَّاهُ وَبِالْوَالِدَيْنِ اِحْسَانًاۗ اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَآ اَوْ كِلٰهُمَا فَلَا تَقُلْ لَّهُمَآ اُفٍّ وَّلَا تَنْهَرْهُمَا وَقُلْ لَّهُمَا قَوْلًا كَرِيْمًا",
+    "question": "Kandungan pokok yang terdapat dalam QS. Al-Isra' ayat 23 tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perintah mengesakan Allah, berbuat baik kepada kedua orang tua, larangan berkata 'ah' atau membentak, serta perintah bertutur kata mulia kepada keduanya"
+      },
+      {
+        "key": "B",
+        "text": "Perintah menuntut ilmu agama ke negeri yang jauh meskipun tanpa izin orang tua"
+      },
+      {
+        "key": "C",
+        "text": "Kewajiban membagikan harta warisan secara adil kepada kerabat dekat"
+      },
+      {
+        "key": "D",
+        "text": "Larangan berbuat syirik dan perintah menegakkan shalat lima waktu"
+      }
+    ],
+    "answer": "A",
+    "explanation": "QS. Al-Isra': 23 menggabungkan tauhid dengan perintah berbakti kepada kedua orang tua, terutama ketika keduanya berusia lanjut, dengan melarang ucapan 'ah' (uffin) dan bentakan."
+  },
+  {
+    "id": 9,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan kandungan QS. Luqman:13",
+    "stimulus": "Perhatikan firman Allah Swt. dalam QS. Luqman ayat 13:\nوَاِذْ قَالَ لُقْمٰنُ لِابْنِهٖ وَهُوَ يَعِظُهٗ يٰبُنَيَّ لَا تُشْرِكْ بِاللّٰهِ ۗاِنَّ الشِّرْكَ لَظُلْمٌ عَظِيْمٌ",
+    "question": "Nasihat pertama dan utama yang disampaikan Luqman kepada anaknya dalam ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Larangan menyekutukan Allah (syirik), karena syirik merupakan kezaliman yang sangat besar"
+      },
+      {
+        "key": "B",
+        "text": "Perintah mendirikan shalat dan menunaikan zakat fitrah"
+      },
+      {
+        "key": "C",
+        "text": "Larangan berjalan di muka bumi dengan sikap sombong"
+      },
+      {
+        "key": "D",
+        "text": "Perintah melunakkan suara ketika berbicara dengan orang lain"
+      }
+    ],
+    "answer": "A",
+    "explanation": "يٰبُنَيَّ لَا تُشْرِكْ بِاللّٰهِ ۗاِنَّ الشِّرْكَ لَظُلْمٌ عَظِيْمٌ artinya 'Wahai anakku, janganlah engkau mempersekutukan Allah, sesungguhnya mempersekutukan (Allah) adalah benar-benar kezaliman yang besar.'"
+  },
+  {
+    "id": 10,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan arti dari kata حَمَلَتْهُ أُمُّهُ",
+    "stimulus": "Perhatikan potongan QS. Luqman ayat 14: حَمَلَتْهُ اُمُّهٗ وَهْنًا عَلٰى وَهْنٍ وَّفِصَالُهٗ فِيْ عَامَيْنِ",
+    "question": "Arti dari lafadz حَمَلَتْهُ اُمُّهٗ pada potongan ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ibunya telah mengandungnya"
+      },
+      {
+        "key": "B",
+        "text": "Ibunya telah menyapihnya"
+      },
+      {
+        "key": "C",
+        "text": "Ibunya telah mendidiknya"
+      },
+      {
+        "key": "D",
+        "text": "Ibunya telah mendoakannya"
+      }
+    ],
+    "answer": "A",
+    "explanation": "حَمَلَتْهُ اُمُّهٗ وَهْنًا عَلٰى وَهْنٍ berarti 'Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah'."
+  },
+  {
+    "id": 11,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan hal yang dilakukan seorang anak yang mendapati orang tuanya dalam kekafiran berdasarkan QS. Luqman:15",
+    "stimulus": "Perhatikan firman Allah Swt. dalam QS. Luqman ayat 15:\nوَاِنْ جَاهَدٰكَ عَلٰٓى اَنْ تُشْرِكَ بِيْ مَا لَيْسَ لَكَ بِهٖ عِلْمٌ فَلَا تُطِعْهُمَا وَصَاحِبْهُمَا فِى الدُّنْيَا مَعْرُوْفًا",
+    "question": "Sikap yang wajib dilakukan seorang anak apabila orang tuanya masih dalam kekafiran dan memaksanya berbuat syirik berdasarkan ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak ajakan berbuat syirik dengan santun, namun tetap mempergauli dan berbakti kepada keduanya dalam urusan dunia dengan baik"
+      },
+      {
+        "key": "B",
+        "text": "Memutuskan hubungan kekeluargaan dan tidak lagi menyapa kedua orang tuanya"
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti perintah orang tua berbuat syirik demi menjaga kerukunan keluarga"
+      },
+      {
+        "key": "D",
+        "text": "Membentak keduanya agar segera meninggalkan keyakinan mereka"
+      }
+    ],
+    "answer": "A",
+    "explanation": "QS. Luqman: 15 menegaskan tidak ada ketaatan dalam kemaksiatan/syirik (فَلَا تُطِعْهُمَا), tetapi kewajiban berbuat baik dalam urusan dunia tetap berlaku (وَصَاحِبْهُمَا فِى الدُّنْيَا مَعْرُوْفًا)."
+  },
+  {
+    "id": 12,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Arti dari kata فَتَكُنْ فِي صَخْرَةٍ pada QS. Luqman:16",
+    "stimulus": "Perhatikan potongan QS. Luqman ayat 16:\nيٰبُنَيَّ اِنَّهَآ اِنْ تَكُ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ فَتَكُنْ فِيْ صَخْرَةٍ اَوْ فِى السَّمٰوٰتِ اَوْ فِى الْاَرْضِ يَأْتِ بِهَا اللّٰهُ",
+    "question": "Arti dari potongan lafadz فَتَكُنْ فِيْ صَخْرَةٍ adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lalu ia berada di dalam batu (karang)"
+      },
+      {
+        "key": "B",
+        "text": "Lalu ia berada di dasar lautan"
+      },
+      {
+        "key": "C",
+        "text": "Lalu ia terbang di angkasa raya"
+      },
+      {
+        "key": "D",
+        "text": "Lalu ia tersembunyi di balik awan"
+      }
+    ],
+    "answer": "A",
+    "explanation": "فَتَكُنْ فِيْ صَخْرَةٍ berarti 'lalu berada dalam batu (karang)', menggambarkan betapa luasnya pengawasan dan ilmu Allah terhadap sekecil apa pun perbuatan manusia."
+  },
+  {
+    "id": 13,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PG",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan yang bukan merupakan nasihat Luqman kepada anaknya berdasarkan QS. Luqman ayat 13-17",
+    "stimulus": "QS. Luqman ayat 13–17 merangkum rangkaian nasihat mendasar dari Luqman al-Hakim kepada putranya dalam membangun akidah, akhlak kepada orang tua, kesadaran diawasi Allah, serta keteguhan ibadah dan dakwah.",
+    "question": "Berikut ini yang BUKAN merupakan bagian dari nasihat Luqman kepada anaknya berdasarkan QS. Luqman ayat 13–17 adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perintah mencari harta kekayaan sebanyak-banyaknya agar dihormati masyarakat"
+      },
+      {
+        "key": "B",
+        "text": "Larangan mempersekutukan Allah Swt. karena syirik adalah kezaliman besar"
+      },
+      {
+        "key": "C",
+        "text": "Perintah mendirikan shalat serta menyuruh berbuat ma'ruf dan mencegah kemungkaran"
+      },
+      {
+        "key": "D",
+        "text": "Perintah bersabar terhadap segala musibah yang menimpa"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Nasihat Luqman dalam ayat 13–17 berisi tauhid (13), berbakti kepada orang tua (14–15), kesadaran muraqabah/ilmu Allah (16), serta shalat, amar ma'ruf nahi munkar, dan sabar (17)."
+  },
+  {
+    "id": 14,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan Lafadz yang bergaris bawah pada suatu ayat",
+    "stimulus": "Perhatikan potongan QS. Al-Hujurat ayat 13 berikut:\nيٰٓاَيُّهَا النَّاسُ اِنَّا خَلَقْنٰكُمْ مِّنْ ذَكَرٍ وَّاُنْثٰى وَجَعَلْنٰكُمْ شُعُوْبًا وَّقَبَاۤىِٕلَ <u>لِتَعَارَفُوْا</u> ۚ",
+    "question": "Arti lafadz yang bergaris bawah (لِتَعَارَفُوْا) pada ayat tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agar kamu saling mengenal"
+      },
+      {
+        "key": "B",
+        "text": "Agar kamu saling bersaing"
+      },
+      {
+        "key": "C",
+        "text": "Agar kamu saling menguasai"
+      },
+      {
+        "key": "D",
+        "text": "Agar kamu saling berdebat"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lafadz لِتَعَارَفُوْا berasal dari kata ta'arafa yang berarti 'agar kalian saling mengenal' di tengah keberagaman bangsa dan suku."
+  },
+  {
+    "id": 15,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan kelanjutan suatu ayat",
+    "stimulus": "Perhatikan potongan QS. Al-Kafirun ayat 5–6 berikut:\nوَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ . . .",
+    "question": "Kelanjutan yang tepat untuk melengkapi ayat ke-6 dari surah Al-Kafirun tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ"
+      },
+      {
+        "key": "B",
+        "text": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْ"
+      },
+      {
+        "key": "C",
+        "text": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَ"
+      },
+      {
+        "key": "D",
+        "text": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَ"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Ayat penutup (ayat ke-6) QS. Al-Kafirun adalah لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ('Untukmu agamamu, dan untukku agamaku')."
+  },
+  {
+    "id": 16,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan Lafadz yang bergaris bawah pada suatu ayat",
+    "stimulus": "Perhatikan potongan QS. Al-Hujurat ayat 12 berikut:\nيٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اجْتَنِبُوْا كَثِيْرًا مِّنَ الظَّنِّۖ اِنَّ بَعْضَ الظَّنِّ اِثْمٌ <u>وَّلَا تَجَسَّسُوْا</u> وَلَا يَغْتَبْ بَّعْضُكُمْ بَعْضًاۗ",
+    "question": "Maksud larangan pada lafadz yang bergaris bawah (وَّلَا تَجَسَّسُوْا) adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Janganlah kamu mencari-cari kesalahan/aib orang lain"
+      },
+      {
+        "key": "B",
+        "text": "Janganlah kamu memakan harta riba"
+      },
+      {
+        "key": "C",
+        "text": "Janganlah kamu berputus asa dari rahmat Allah"
+      },
+      {
+        "key": "D",
+        "text": "Janganlah kamu melampaui batas dalam beribadah"
+      }
+    ],
+    "answer": "A",
+    "explanation": "وَّلَا تَجَسَّسُوْا (tajassus) artinya 'dan janganlah kalian mencari-cari keburukan/kesalahan orang lain'."
+  },
+  {
+    "id": 17,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan akhlaqul karimah yang melandasi kemaslahatan masyarakat",
+    "stimulus": "Dalam kehidupan bermasyarakat yang majemuk, persatuan akan terwujud apabila setiap anggota masyarakat menjaga lisan dari prasangka buruk, saling menghormati perbedaan, dan mengutamakan persaudaraan sesama mukmin (QS. Al-Hujurat: 10–13).",
+    "question": "Akhlaqul karimah utama yang melandasi terwujudnya kemaslahatan dan kerukunan masyarakat berdasarkan nilai-nilai Islam adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ukhuwah (persaudaraan), tasamuh (toleransi), husnuzhan (berbaik sangka), dan ishlah (mendamaikan perselisihan)"
+      },
+      {
+        "key": "B",
+        "text": "Su'uzhan (berburuk sangka), tajassus (mencari aib), dan ghibah"
+      },
+      {
+        "key": "C",
+        "text": "Takabbur (sombong), 'ujub (membanggakan diri), dan fanatisme golongan"
+      },
+      {
+        "key": "D",
+        "text": "Riya' (pamer amal), sum'ah, dan hasad (iri dengki)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Ukhuwah, tasamuh, husnuzhan, dan ishlah merupakan pilar akhlak terpuji yang menjaga keharmonisan dan kemaslahatan masyarakat."
+  },
+  {
+    "id": 18,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan ibarat orang yang suka membicarakan aib saudaranya dalam QS Al Hujurat:12",
+    "stimulus": "Perhatikan lanjutan QS. Al-Hujurat ayat 12:\nاَيُحِبُّ اَحَدُكُمْ اَنْ يَّأْكُلَ لَحْمَ اَخِيْهِ مَيْتًا فَكَرِهْتُمُوْهُۗ",
+    "question": "Dalam QS. Al-Hujurat ayat 12, orang yang suka menggunjing atau membicarakan aib saudaranya (ghibah) diibaratkan seperti...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Orang yang memakan daging saudaranya sendiri yang sudah mati"
+      },
+      {
+        "key": "B",
+        "text": "Orang yang membakar kayu kering hingga menjadi abu"
+      },
+      {
+        "key": "C",
+        "text": "Orang yang menjatuhkan dirinya ke dalam jurang yang dalam"
+      },
+      {
+        "key": "D",
+        "text": "Orang yang membangun rumah di atas pasir yang rapuh"
+      }
+    ],
+    "answer": "A",
+    "explanation": "اَنْ يَّأْكُلَ لَحْمَ اَخِيْهِ مَيْتًا artinya 'memakan daging saudaranya yang sudah mati', perumpamaan betapa menjijikkannya perbuatan ghibah."
+  },
+  {
+    "id": 19,
+    "category": "Menuntut Ilmu",
+    "type": "PG",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan lafadz dari surat at Taubah ayat 122 yang mengandung arti menuntut ilmu",
+    "stimulus": "Perhatikan QS. At-Taubah ayat 122:\nفَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَاۤىِٕفَةٌ لِّيَتَفَقَّهُوْا فِى الدِّيْنِ وَلِيُنْذِرُوْا قَوْمَهُمْ اِذَا رَجَعُوْٓا اِلَيْهِمْ",
+    "question": "Lafadz pada ayat tersebut yang mengandung arti 'untuk memperdalam ilmu pengetahuan agama (menuntut ilmu)' adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "لِّيَتَفَقَّهُوْا فِى الدِّيْنِ"
+      },
+      {
+        "key": "B",
+        "text": "وَلِيُنْذِرُوْا قَوْمَهُمْ"
+      },
+      {
+        "key": "C",
+        "text": "اِذَا رَجَعُوْٓا اِلَيْهِمْ"
+      },
+      {
+        "key": "D",
+        "text": "لَعَلَّهُمْ يَحْذَرُوْنَ"
+      }
+    ],
+    "answer": "A",
+    "explanation": "لِّيَتَفَقَّهُوْا فِى الدِّيْنِ berasal dari kata tafaqqaha fid-din yang berarti 'untuk memperdalam pengetahuan mereka tentang agama'."
+  },
+  {
+    "id": 20,
+    "category": "Menuntut Ilmu",
+    "type": "PG",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan penjelasan hadits طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+    "stimulus": "Rasulullah saw. bersabda:\nطَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ (رواه ابن ماجه)",
+    "question": "Penjelasan yang paling tepat mengenai makna hadits tersebut adalah...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menuntut ilmu hukumnya wajib bagi setiap muslim laki-laki maupun perempuan sepanjang hayat"
+      },
+      {
+        "key": "B",
+        "text": "Menuntut ilmu hanya diwajibkan bagi kalangan ulama dan pemimpin negara saja"
+      },
+      {
+        "key": "C",
+        "text": "Kewajiban belajar berhenti setelah seseorang lulus dari jenjang pendidikan formal"
+      },
+      {
+        "key": "D",
+        "text": "Ilmu pengetahuan hanya berguna untuk mengejar kedudukan duniawi"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata 'kulli muslim' mencakup setiap individu muslim baik laki-laki maupun perempuan untuk terus mempelajari ilmu yang bermanfaat bagi agama dan kehidupannya."
+  },
+  {
+    "id": 21,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "PGK",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan yang termasuk ibadah mahdhah",
+    "stimulus": "Dalam menjalankan tujuan penciptaan manusia (QS. Az-Zariyat: 56), ibadah dibagi menjadi ibadah mahdhah (ibadah murni yang tata cara dan waktunya ditetapkan langsung oleh syariat) dan ibadah ghairu mahdhah.",
+    "question": "Pilihlah semua amalan berikut yang termasuk kategori ibadah MAHDHAH! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Shalat fardhu lima waktu"
+      },
+      {
+        "key": "B",
+        "text": "Puasa wajib di bulan Ramadhan"
+      },
+      {
+        "key": "C",
+        "text": "Menunaikan ibadah haji ke Baitullah"
+      },
+      {
+        "key": "D",
+        "text": "Menyingkirkan duri dari jalan raya"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Shalat, puasa Ramadhan, dan haji merupakan ibadah mahdhah yang rukun, syarat, dan tata caranya telah ditetapkan secara baku oleh Allah dan Rasul-Nya. Menyingkirkan duri di jalan termasuk amal sosial/ibadah ghairu mahdhah."
+  },
+  {
+    "id": 22,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan pernyataan yang bukan termasuk sikap durhaka kepada orangtua",
+    "stimulus": "Islam mewajibkan anak berbakti kepada kedua orang tua (birrul walidain) dan melarang keras perbuatan durhaka ('uququl walidain).",
+    "question": "Pilihlah semua pernyataan berikut yang BUKAN termasuk sikap durhaka kepada orang tua! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak secara halus dan santun ketika orang tua mengajak pada perbuatan syirik"
+      },
+      {
+        "key": "B",
+        "text": "Mendoakan ampunan dan kasih sayang Allah untuk kedua orang tua setelah shalat"
+      },
+      {
+        "key": "C",
+        "text": "Merawat orang tua yang sedang sakit dengan penuh kesabaran dan kelembutan"
+      },
+      {
+        "key": "D",
+        "text": "Mengucapkan kata 'ah' dan bermuka masam saat dimintai pertolongan oleh ibu"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C adalah bentuk bakti dan kepatuhan syar'i (bukan durhaka), sedangkan D termasuk bentuk durhaka yang dilarang QS. Al-Isra': 23."
+  },
+  {
+    "id": 23,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan beberapa sikap yang harus dihindari sebagai seorang anak muslim",
+    "stimulus": "Sebagai seorang anak muslim yang mengamalkan QS. Al-Isra': 23–24 dan QS. Luqman: 13–17, ada sejumlah perilaku tercela yang wajib dijauhi.",
+    "question": "Pilihlah semua sikap yang HARUS DIHINDARI oleh seorang anak muslim! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membentak dan mengeraskan suara melebihi suara kedua orang tua"
+      },
+      {
+        "key": "B",
+        "text": "Mengeluh dengan ucapan kasar ('uffin') ketika orang tua membutuhkan bantuan"
+      },
+      {
+        "key": "C",
+        "text": "Menyekutukan Allah Swt. dalam bentuk apa pun"
+      },
+      {
+        "key": "D",
+        "text": "Merendahkan diri dengan penuh kasih sayang di hadapan ayah dan ibu"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Membentak orang tua (A), berkata kasar/ah (B), dan berbuat syirik (C) adalah larangan tegas dalam Al-Qur'an, sedangkan D merupakan perintah."
+  },
+  {
+    "id": 24,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan sikap dan perilaku yang bukan sebagai penghayatan dan pengamalan QS. al-Isra: 23-24",
+    "stimulus": "QS. Al-Isra' ayat 23–24 mengajarkan penghormatan tulus, tutur kata mulia, kerendahan hati, dan doa bagi kedua orang tua.",
+    "question": "Pilihlah semua perilaku yang BUKAN merupakan penghayatan dan pengamalan QS. Al-Isra' ayat 23–24! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menitipkan orang tua yang sudah renta ke panti jompo karena merasa terbebani merawatnya"
+      },
+      {
+        "key": "B",
+        "text": "Mengungkit-ungkit biaya pengobatan yang telah diberikan kepada orang tua"
+      },
+      {
+        "key": "C",
+        "text": "Mengabaikan nasihat baik orang tua demi kesenangan pribadi"
+      },
+      {
+        "key": "D",
+        "text": "Berbicara dengan lemah lembut dan memohonkan rahmat Allah untuk keduanya"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C bertentangan dengan perintah berbuat ihsan dan merendahkan sayap kasih sayang kepada orang tua dalam QS. Al-Isra': 23–24."
+  },
+  {
+    "id": 25,
+    "category": "Menghindari Pergaulan Bebas",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan yang termasuk perbuatan yang dihindari agar kita terhindar dari perbuatan zina",
+    "stimulus": "Allah Swt. berfirman dalam QS. Al-Isra' ayat 32: وَلَا تَقْرَبُوا الزِّنٰىٓ اِنَّهٗ كَانَ فَاحِشَةً ۗوَسَاۤءَ سَبِيْلًا. Larangan 'mendekati zina' bermakna menutup seluruh pintu yang dapat menjerumuskan pada perzinaan.",
+    "question": "Pilihlah semua perbuatan yang harus dihindari agar terhindar dari perbuatan zina! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Berkhalwat (berdua-duaan antara laki-laki dan perempuan bukan mahram di tempat sepi)"
+      },
+      {
+        "key": "B",
+        "text": "Ikhtilat bebas tanpa batas serta membuka aurat di depan umum"
+      },
+      {
+        "key": "C",
+        "text": "Mengakses konten pornografi dan tontonan yang membangkitkan syahwat"
+      },
+      {
+        "key": "D",
+        "text": "Menjaga pandangan (ghadhdhul bashar) dan aktif mengikuti majelis ilmu"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Khalwat (A), ikhtilat bebas/umbar aurat (B), dan konten pornografi (C) merupakan jalan mendekati zina yang wajib dijauhi."
+  },
+  {
+    "id": 26,
+    "category": "Menghindari Pergaulan Bebas",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan penjelasan hadits لَا يَزْنِي الزَّانِي حِيْنَ يَزْنِي . وَهُوَ مُؤْ مِنْ وَلَا يَشْرَبُ الْخَمْرَ حِينَ يَشْرَبُ وَهُوَ مُؤْ مِنْ وَلَا يَسْرِقُ السَّارِقُ حِيْنَ يَسْرِقُ وَهُوَ مُؤْ مِنْ وَلَا يَنْتَهِبُ نُهْبَةً يُرْفَعُ النَّاسُ إِلَيْهِ فِيهَا أَبْصَارَهُمْ وَهُوَ مُؤْمِنٌ.",
+    "stimulus": "Rasulullah saw. bersabda: لَا يَزْنِي الزَّانِي حِيْنَ يَزْنِي وَهُوَ مُؤْمِنٌ وَلَا يَشْرَبُ الْخَمْرَ حِينَ يَشْرَبُ وَهُوَ مُؤْمِنٌ وَلَا يَسْرِقُ السَّارِقُ حِيْنَ يَسْرِقُ وَهُوَ مُؤْمِنٌ وَلَا يَنْتَهِبُ نُهْبَةً يَرْفَعُ النَّاسُ إِلَيْهِ فِيهَا أَبْصَارَهُمْ وَهُوَ مُؤْمِنٌ (متفق عليه)",
+    "question": "Pilihlah semua penjelasan yang BENAR mengenai kandungan hadits tersebut! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ketika seseorang melakukan dosa besar (zina, minum khamar, mencuri, merampas), kesempurnaan imannya tercabut pada saat perbuatan itu dilakukan"
+      },
+      {
+        "key": "B",
+        "text": "Iman yang kokoh di dalam hati berfungsi sebagai benteng pencegah seseorang dari perbuatan keji dan maksiat"
+      },
+      {
+        "key": "C",
+        "text": "Hadits tersebut menyebutkan empat dosa besar yang merusak keimanan dan ketertiban sosial: zina, khamar, mencuri, dan merampas harta"
+      },
+      {
+        "key": "D",
+        "text": "Pelaku dosa besar otomatis keluar dari Islam selamanya dan tidak diterima taubatnya"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Menurut syarah ulama Ahlussunnah, maksud 'wa huwa mu'min' dalam hadits ini adalah tidak sempurna imannya saat bermaksiat (A, B, C benar); pintu taubat tetap terbuka bagi pelakunya (D salah)."
+  },
+  {
+    "id": 27,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan beberapa pernyataan yang merupakan wujud nyata contoh sikap toleransi dalam beragama di masyarakat",
+    "stimulus": "Islam mengajarkan tasamuh (toleransi) dalam kehidupan sosial bermasyarakat selama tidak melanggar batas akidah dan ibadah.",
+    "question": "Pilihlah semua pernyataan yang merupakan wujud nyata sikap toleransi beragama di masyarakat! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberikan kesempatan dan rasa aman kepada tetangga berbeda agama untuk menjalankan ibadahnya"
+      },
+      {
+        "key": "B",
+        "text": "Bekerja sama dalam kerja bakti lingkungan dan bantuan kemanusiaan tanpa membedakan agama"
+      },
+      {
+        "key": "C",
+        "text": "Tidak menghina atau merendahkan simbol dan keyakinan pemeluk agama lain"
+      },
+      {
+        "key": "D",
+        "text": "Ikut melaksanakan ritual peribadatan agama lain demi menunjukkan kerukunan"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "A, B, dan C adalah contoh toleransi sosial yang dianjurkan Islam. Adapun ikut dalam ritual ibadah agama lain (D) dilarang karena mencampuradukkan akidah."
+  },
+  {
+    "id": 28,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PGK",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan larangan bagi orang-orang yang beriman dalam QS. Al Hujurat:12",
+    "stimulus": "Perhatikan firman Allah Swt. dalam QS. Al-Hujurat ayat 12:\nيٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اجْتَنِبُوْا كَثِيْرًا مِّنَ الظَّنِّۖ اِنَّ بَعْضَ الظَّنِّ اِثْمٌ وَّلَا تَجَسَّسُوْا وَلَا يَغْتَبْ بَّعْضُكُمْ بَعْضًاۗ",
+    "question": "Pilihlah semua perbuatan yang DILARANG bagi orang-orang beriman berdasarkan QS. Al-Hujurat ayat 12! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Banyak berprasangka buruk (su'uzhan) terhadap sesama"
+      },
+      {
+        "key": "B",
+        "text": "Mencari-cari kesalahan atau aib orang lain (tajassus)"
+      },
+      {
+        "key": "C",
+        "text": "Menggunjing atau membicarakan keburukan saudara (ghibah)"
+      },
+      {
+        "key": "D",
+        "text": "Bertaubat dan bertakwa kepada Allah Swt."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Tiga larangan utama dalam QS. Al-Hujurat: 12 adalah prasangka buruk (zhann), mencari-cari kesalahan (tajassus), dan menggunjing (ghibah)."
+  },
+  {
+    "id": 29,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PGK",
+    "level": "C4 (Menganalisis)",
+    "kategori_kisi": "HOTS",
+    "indikator": "Menentukan hal yang dilarang dalam bertoleransi antarumat beragama pada surah al-Kafirun Ayat 1-6",
+    "stimulus": "Surah Al-Kafirun ayat 1–6 menegaskan prinsip ketegasan akidah di tengah keberagaman keyakinan.",
+    "question": "Pilihlah semua hal yang DILARANG dalam bertoleransi antarumat beragama berdasarkan QS. Al-Kafirun ayat 1–6! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sinkretisme atau mencampuradukkan ajaran akidah dan tata cara ibadah antaragama"
+      },
+      {
+        "key": "B",
+        "text": "Bergantian menyembah Tuhan agama lain sebagai bentuk kompromi keyakinan"
+      },
+      {
+        "key": "C",
+        "text": "Memaksakan keyakinan agama kepada orang lain dengan kekerasan"
+      },
+      {
+        "key": "D",
+        "text": "Hidup berdampingan secara damai dengan prinsip 'untukmu agamamu, untukku agamaku'"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "QS. Al-Kafirun melarang sinkretisme/kompromi dalam akidah dan ibadah (A, B) serta pemaksaan agama (C), sementara D adalah prinsip yang diajarkan ayat ke-6."
+  },
+  {
+    "id": 30,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "PGK",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan beberapa hal yang dapat kita jadikan bahan pemikiran dan perenungan dalam Qs. Al Baqarah:164",
+    "stimulus": "QS. Al-Baqarah ayat 164 memaparkan berbagai fenomena alam semesta sebagai tanda-tanda kebesaran Allah bagi kaum yang menggunakan akalnya (لِقَوْمٍ يَّعْقِلُوْنَ).",
+    "question": "Pilihlah semua fenomena alam yang disebutkan sebagai bahan perenungan dalam QS. Al-Baqarah ayat 164! (Pilihan jawaban lebih dari satu)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penciptaan langit dan bumi serta silih bergantinya malam dan siang"
+      },
+      {
+        "key": "B",
+        "text": "Bahtera yang berlayar di lautan membawa apa yang berguna bagi manusia"
+      },
+      {
+        "key": "C",
+        "text": "Air hujan yang diturunkan Allah dari langit lalu menghidupkan bumi yang mati"
+      },
+      {
+        "key": "D",
+        "text": "Pengisaran angin dan awan yang dikendalikan antara langit dan bumi"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Keempat fenomena tersebut (penciptaan langit-bumi, pergantian siang-malam, bahtera di laut, hujan yang menghidupkan bumi, serta angin dan awan) seluruhnya tercantum dalam QS. Al-Baqarah: 164."
+  },
+  {
+    "id": 31,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa maksud potongan ayat yang digaris bawahi pada QS. Al Mu’minun:13 adalah perut.",
+    "stimulus": "Pernyataan: Pada QS. Al-Mu'minun ayat 13 (ثُمَّ جَعَلْنٰهُ نُطْفَةً فِيْ قَرَارٍ مَّكِيْنٍ), maksud dari lafadz قَرَارٍ مَّكِيْنٍ (tempat yang kokoh) adalah rahim ibu, bukan perut secara umum.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Lafadz قَرَارٍ مَّكِيْنٍ dalam QS. Al-Mu'minun: 13 bermakna tempat yang kokoh dan terlindungi, yaitu rahim ibu."
+  },
+  {
+    "id": 32,
+    "category": "Hakikat Penciptaan Manusia",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa dalam perkembangan fungsi indera pada seorang bayi menurut ayat di atas, urutan perkembangannya adalah pendengaran, penglihatan, hati nurani.",
+    "stimulus": "Pernyataan: Berdasarkan QS. An-Nahl ayat 78 (وَّجَعَلَ لَكُمُ السَّمْعَ وَالْاَبْصَارَ وَالْاَفْـِٕدَةَ), urutan perkembangan potensi indera pada manusia adalah pendengaran, penglihatan, kemudian hati nurani.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Urutan dalam QS. An-Nahl: 78 adalah السَّمْعَ (pendengaran), الْاَبْصَارَ (penglihatan), lalu الْاَفْـِٕدَةَ (hati nurani)."
+  },
+  {
+    "id": 33,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa arti رَبَّيٰنِيْ adalah merawatku.",
+    "stimulus": "Pernyataan: Dalam doa untuk kedua orang tua pada QS. Al-Isra' ayat 24 (رَبِّ ارْحَمْهُمَا كَمَا رَبَّيٰنِيْ صَغِيْرًا), arti dari kata رَبَّيٰنِيْ adalah 'keduanya telah merawat/mendidikku'.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. كَمَا رَبَّيٰنِيْ صَغِيْرًا berarti 'sebagaimana keduanya telah merawat/mendidikku sewaktu kecil'."
+  },
+  {
+    "id": 34,
+    "category": "Hormat kepada Orang Tua & Guru",
+    "type": "B-S",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan benar/salah pernyataan bahwa salah satu bentuk bakti anak terhadap orangtua sesuai kandungan ayat وَقُلْ لَّهُمَا قَوْلًا كَرِيْمًا adalah mendoakan keduanya.",
+    "stimulus": "Pernyataan: Perintah mendoakan kedua orang tua secara eksplisit terdapat pada ayat ke-24 (وَقُلْ رَّبِّ ارْحَمْهُمَا...), sedangkan potongan ayat وَقُلْ لَّهُمَا قَوْلًا كَرِيْمًا pada ayat ke-23 mengandung perintah mengucapkan perkataan yang mulia dan santun kepada keduanya.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. وَّقُلْ لَّهُمَا قَوْلًا كَرِيْمًا berarti 'dan ucapkanlah kepada keduanya perkataan yang mulia', sedangkan doa untuk orang tua terdapat pada ayat berikutnya (ayat 24)."
+  },
+  {
+    "id": 35,
+    "category": "Menghindari Pergaulan Bebas",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa makna وَلَا تَقْرَبُوا الزِّنٰىٓ adalah kita diperintahkan untuk mendekati zina.",
+    "stimulus": "Pernyataan: Makna dari firman Allah Swt. وَلَا تَقْرَبُوا الزِّنٰىٓ dalam QS. Al-Isra' ayat 32 adalah kita diperintahkan untuk mendekati zina.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "SALAH. Huruf لَا pada وَلَا تَقْرَبُوا adalah la nahiyah (larangan), sehingga artinya 'Dan janganlah kamu mendekati zina'."
+  },
+  {
+    "id": 36,
+    "category": "Menghindari Pergaulan Bebas",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa berdasarkan QS. An-Nur:2 hukuman bagi pelaku zina (ghairu muhshan) adalah dicambuk seratus kali.",
+    "stimulus": "Pernyataan: Berdasarkan QS. An-Nur ayat 2 (فَاجْلِدُوْا كُلَّ وَاحِدٍ مِّنْهُمَا مِائَةَ جَلْدَةٍ), hukuman bagi pelaku zina ghairu muhshan (belum menikah) adalah dicambuk/didera sebanyak seratus kali.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. مِائَةَ جَلْدَةٍ berarti 'seratus kali deraan/cambukan' bagi pezina laki-laki dan perempuan yang belum menikah."
+  },
+  {
+    "id": 37,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa Allah menciptakan manusia di bumi ini secara majemuk agar saling mengenal.",
+    "stimulus": "Pernyataan: Berdasarkan QS. Al-Hujurat ayat 13, Allah Swt. menciptakan manusia berbangsa-bangsa dan bersuku-suku secara majemuk agar mereka saling mengenal (lita'arafu).",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. وَجَعَلْنٰكُمْ شُعُوْبًا وَّقَبَاۤىِٕلَ لِتَعَارَفُوْا menegaskan tujuan kemajemukan manusia adalah untuk saling mengenal dan bekerja sama dalam kebaikan."
+  },
+  {
+    "id": 38,
+    "category": "Toleransi & Etika Pergaulan",
+    "type": "B-S",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan benar/salah pernyataan bahwa yang dimaksud ucapan Nabi Muhammad SAW “bagiku pekerjaanku” dalam surat Yunus ayat 41 adalah tetap akan melaksanakan dakwah menyebarkan Islam.",
+    "stimulus": "Pernyataan: Ucapan Nabi Muhammad saw. 'Bagiku pekerjaanku dan bagimu pekerjaanmu' (لِيْ عَمَلِيْ وَلَكُمْ عَمَلُكُمْ) dalam QS. Yunus ayat 41 bermakna beliau tetap istiqamah melaksanakan tugas dakwah menyampaikan risalah Islam meskipun didustakan.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Ayat tersebut menegaskan keteguhan Nabi Muhammad saw. untuk terus berdakwah menyampaikan kebenaran tanpa memaksa orang lain beriman."
+  },
+  {
+    "id": 39,
+    "category": "Menuntut Ilmu",
+    "type": "B-S",
+    "level": "C2 (Memahami)",
+    "kategori_kisi": "Mudah",
+    "indikator": "Menentukan benar/salah pernyataan bahwa maksud potongan ayat yang bergaris bawah dalam potongan ayat وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَاۤفَّةًۗ adalah menuntut ilmu.",
+    "stimulus": "Pernyataan: Pada potongan ayat وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَاۤفَّةًۗ (QS. At-Taubah: 122), lafadz لِيَنْفِرُوْا كَاۤفَّةً berarti 'pergi semuanya (ke medan perang)', sedangkan lafadz yang bermakna memperdalam ilmu agama adalah لِّيَتَفَقَّهُوْا فِى الدِّيْنِ.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. لِيَنْفِرُوْا كَاۤفَّةً bermakna 'berangkat semuanya (ke medan perang)', sedangkan perintah mendalami ilmu agama terdapat pada kelanjutannya: لِّيَتَفَقَّهُوْا فِى الدِّيْنِ."
+  },
+  {
+    "id": 40,
+    "category": "Menuntut Ilmu",
+    "type": "B-S",
+    "level": "C3 (Menerapkan)",
+    "kategori_kisi": "Sedang",
+    "indikator": "Menentukan benar/salah pernyataan bahwa hadits عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ : قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ وَوَاضِعُ الْعِلْمِ عِنْدَ غَيْرِ أَهْلِهِ كَمُقَلِدِ الْخَنَازِيرِ الْجَوْهَرَ وَاللُّؤْلُوَ وَالذَّهَبَ menjelaskan bahwa meletakkan ilmu kepada orang yang bukan ahlinya seperti orang yang mengalungi beberapa anjing dengan beberapa permata, mutiara, dan emas.",
+    "stimulus": "Pernyataan: Dalam hadits riwayat Ibnu Majah dari Anas bin Malik, frasa كَمُقَلِّدِ الْخَنَازِيرِ الْجَوْهَرَ وَاللُّؤْلُؤَ وَالذَّهَبَ mengibaratkan orang yang meletakkan ilmu bukan pada ahlinya seperti mengalungi beberapa babi (الْخَنَازِيرِ) dengan permata, mutiara, dan emas—bukan anjing.",
+    "question": "Apakah pernyataan tersebut benar atau salah?",
+    "options": [
+      {
+        "key": "Benar",
+        "text": "Benar"
+      },
+      {
+        "key": "Salah",
+        "text": "Salah"
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "BENAR. Kata الْخَنَازِيرِ (al-khanazir, jamak dari khinzir) berarti 'babi-babi', bukan anjing (al-kilab)."
+  }
+];
+
 const SUBJECTS_CONFIG = {
   INDO: {
     accent: "#4f46e5",
@@ -9139,7 +11615,43 @@ const SUBJECTS_CONFIG = {
     summaryData: MTKW_SUMMARY,
     questionsData: MTKW_QUESTIONS,
     categories: ["Barisan & Deret", "Matematika Keuangan", "Transformasi Fungsi"]
-  }
+  },
+  PANCASILA: {
+    accent: "#dc2626",
+    code: "PKN",
+    name: "Pendidikan Pancasila XI",
+    icon: "🦅",
+    badgeBg: "linear-gradient(135deg, #b91c1c, #ef4444)",
+    desc: "40 Soal • Pancasila, Ideologi Negara, Periodisasi & Amandemen UUD 1945, & Demokrasi",
+    summaryData: PANCASILA_SUMMARY,
+    questionsData: PANCASILA_QUESTIONS,
+    categories: [
+      "Keterkaitan Antarsila Pancasila",
+      "Makna Sila-Sila Pancasila",
+      "Pancasila sebagai Ideologi Negara",
+      "Meja Statis & Leitstar Dinamis",
+      "Periodisasi UUD di Indonesia",
+      "Perubahan UUD NRI Tahun 1945",
+      "Perilaku Demokratis Era Informasi"
+    ]
+  },
+  QURDIS: {
+    accent: "#047857",
+    code: "QH",
+    name: "Al-Qur'an Hadits XI",
+    icon: "📖",
+    badgeBg: "linear-gradient(135deg, #065f46, #10b981)",
+    desc: "40 Soal • Khalifah di Bumi, Birrul Walidain, Jauhi Zina, Toleransi, & Menuntut Ilmu",
+    summaryData: QURDIS_SUMMARY,
+    questionsData: QURDIS_QUESTIONS,
+    categories: [
+      "Hakikat Penciptaan Manusia",
+      "Hormat kepada Orang Tua & Guru",
+      "Menghindari Pergaulan Bebas",
+      "Toleransi & Etika Pergaulan",
+      "Menuntut Ilmu"
+    ]
+  },
 };
 
 let activeExamInstance = null;
