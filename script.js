@@ -8897,12 +8897,35 @@ class ExamApp {
       `;
 
       sec.points.forEach(pt => {
-        // Render simple markdown **bold** and *italic*
-        const formatted = pt
-          .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
-          .replace(/\*(.*?)\*/g, "<em>$1</em>")
-          .replace(/([\u0600-\u06FF][\u0600-\u06FF\s،؛؟«»()\d]*)/g, '<span class="arabic-text">$1</span>');
-        html += `<li>${formatted}</li>`;
+        if (pt && typeof pt === "object" && pt.type === "formula") {
+          html += `<li class="summary-formula-item">
+            <h4 class="summary-point-title">∑ ${this.escapeHtml(pt.title || "Rumus")}</h4>
+            <div class="summary-formula">${this.escapeHtml("$" + (pt.formula || "") + "$")}</div>
+            ${pt.note ? `<p class="summary-note"><strong>Keterangan:</strong> ${this.escapeHtml(pt.note)}</p>` : ""}
+          </li>`;
+        } else if (pt && typeof pt === "object" && pt.type === "concept") {
+          html += `<li class="summary-concept-item">
+            <h4 class="summary-point-title">${this.escapeHtml(pt.title || "Konsep")}</h4>
+            <p>${this.escapeHtml(pt.body || "")}</p>
+          </li>`;
+        } else {
+          const rawPoint = String(pt);
+          const headingMatch = rawPoint.match(/^\s*\*\*(.+?)\*\*\s*:\s*([\s\S]*)$/);
+          if (headingMatch) {
+            const heading = headingMatch[1];
+            const body = headingMatch[2]
+              .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+              .replace(/\*(.*?)\*/g, "<em>$1</em>")
+              .replace(/([\u0600-\u06FF][\u0600-\u06FF\s،؛؟«»()\d]*)/g, '<span class="arabic-text">$1</span>');
+            html += `<li class="summary-concept-item"><h4 class="summary-point-title">${this.escapeHtml(heading)}</h4><p>${body}</p></li>`;
+          } else {
+            const formatted = rawPoint
+              .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+              .replace(/\*(.*?)\*/g, "<em>$1</em>")
+              .replace(/([\u0600-\u06FF][\u0600-\u06FF\s،؛؟«»()\d]*)/g, '<span class="arabic-text">$1</span>');
+            html += `<li>${formatted}</li>`;
+          }
+        }
       });
 
       html += `
@@ -11488,6 +11511,125 @@ const QURDIS_QUESTIONS = [
   }
 ];
 
+
+// ==========================================================
+// FISIKA KELAS XI - berdasarkan kisi-kisi SAS Ganjil MAN 2 Gresik
+// ==========================================================
+const FISIKA_SUMMARY = {
+  title: "Ringkasan Fisika Kelas XI (SAS Ganjil 2026/2027)",
+  sections: [
+    { category: "1. Gerak Lurus (GLB & GLBB)", points: [
+      {type:"concept", title:"Pengertian gerak", body:"Gerak adalah perubahan posisi benda terhadap titik acuan dalam selang waktu tertentu. Jarak merupakan panjang seluruh lintasan (skalar), sedangkan perpindahan adalah perubahan posisi dari titik awal ke titik akhir (vektor)."},
+      {type:"concept", title:"Gerak Lurus Beraturan (GLB)", body:"Gerak pada lintasan lurus dengan kecepatan tetap dan percepatan nol."},
+      {type:"formula", title:"Rumus mencari kecepatan rata-rata", formula:"v_{rata-rata}=\\frac{\\Delta x}{\\Delta t}", note:"Δx = perpindahan (m); Δt = selang waktu (s). Arah kecepatan mengikuti arah perpindahan."},
+      {type:"formula", title:"Rumus mencari jarak pada GLB", formula:"s=v\\times t", note:"s = jarak (m); v = kelajuan (m/s); t = waktu (s)."},
+      {type:"concept", title:"Gerak Lurus Berubah Beraturan (GLBB)", body:"Gerak lurus dengan percepatan tetap. Percepatan positif searah pilihan sumbu positif, sedangkan perlambatan berarti kelajuan berkurang."},
+      {type:"formula", title:"Rumus mencari percepatan", formula:"a=\\frac{v_t-v_0}{t}", note:"a = percepatan (m/s²); vt = kecepatan akhir; v0 = kecepatan awal; t = waktu."},
+      {type:"formula", title:"Rumus kecepatan akhir GLBB", formula:"v_t=v_0+at", note:"Gunakan saat diketahui kecepatan awal, percepatan, dan waktu."},
+      {type:"formula", title:"Rumus perpindahan GLBB", formula:"s=v_0t+\\frac{1}{2}at^2", note:"Gunakan saat diketahui kecepatan awal, percepatan, dan waktu."},
+      {type:"formula", title:"Rumus GLBB tanpa waktu", formula:"v_t^2=v_0^2+2as", note:"Berguna untuk soal pengereman atau perubahan kecepatan ketika waktu tidak diketahui."},
+      {type:"formula", title:"Rumus jarak pada lintasan melingkar", formula:"K=2\\pi r", note:"K = keliling lintasan; r = jari-jari. Jarak beberapa putaran = jumlah putaran × keliling."},
+      {type:"concept", title:"Membaca grafik gerak", body:"Kemiringan grafik posisi-waktu menunjukkan kecepatan. Kemiringan grafik kecepatan-waktu menunjukkan percepatan. Luas daerah di bawah grafik kecepatan-waktu menyatakan perpindahan."}
+    ]},
+    { category: "2. Gerak Jatuh Bebas & Gerak Parabola", points: [
+      {type:"concept", title:"Gerak jatuh bebas (GJB)", body:"Gerak benda yang dilepaskan dari keadaan diam dan hanya dipengaruhi gravitasi. Hambatan udara diabaikan. Gunakan g ≈ 10 m/s² jika soal tidak memberi nilai lain."},
+      {type:"formula", title:"Rumus kecepatan saat jatuh", formula:"v=gt", note:"v = kecepatan (m/s); g = percepatan gravitasi (m/s²); t = waktu (s)."},
+      {type:"formula", title:"Rumus ketinggian atau jarak jatuh", formula:"h=\\frac{1}{2}gt^2", note:"h = jarak vertikal yang ditempuh (m), untuk kecepatan awal nol."},
+      {type:"formula", title:"Rumus kecepatan dari ketinggian", formula:"v=\\sqrt{2gh}", note:"Dipakai jika tinggi jatuh diketahui dan waktu tidak diketahui."},
+      {type:"concept", title:"Gerak parabola", body:"Gerak dua dimensi yang merupakan gabungan GLB pada arah horizontal dan GLBB pada arah vertikal. Tanpa hambatan udara, komponen horizontal tetap, sedangkan komponen vertikal dipengaruhi gravitasi."},
+      {type:"formula", title:"Menguraikan kecepatan awal", formula:"v_{0x}=v_0\\cos\\theta,\\quad v_{0y}=v_0\\sin\\theta", note:"θ adalah sudut elevasi terhadap arah horizontal."},
+      {type:"formula", title:"Rumus waktu total kembali ke ketinggian awal", formula:"t=\\frac{2v_0\\sin\\theta}{g}", note:"Berlaku ketika titik jatuh setinggi titik peluncuran."},
+      {type:"formula", title:"Rumus jangkauan horizontal", formula:"R=\\frac{v_0^2\\sin 2\\theta}{g}", note:"Jangkauan maksimum pada kondisi ideal terjadi saat sudut 45°."}
+    ]},
+    { category: "3. Hukum Newton & Dinamika Partikel", points: [
+      {type:"concept", title:"Hukum I Newton", body:"Jika resultan gaya pada benda nol, benda tetap diam atau bergerak lurus beraturan. Kondisi keseimbangan translasi: ΣF = 0."},
+      {type:"formula", title:"Syarat benda seimbang", formula:"\\sum F_x=0,\\quad \\sum F_y=0", note:"Pisahkan gaya pada sumbu horizontal dan vertikal. Perhatikan arah setiap gaya."},
+      {type:"concept", title:"Hukum II Newton", body:"Percepatan benda sebanding dengan resultan gaya dan berbanding terbalik dengan massanya. Arah percepatan sama dengan arah resultan gaya."},
+      {type:"formula", title:"Rumus resultan gaya", formula:"\\sum F=ma", note:"ΣF = resultan gaya (N); m = massa (kg); a = percepatan (m/s²)."},
+      {type:"concept", title:"Hukum III Newton", body:"Setiap aksi memiliki reaksi yang sama besar dan berlawanan arah. Pasangan aksi-reaksi bekerja pada dua benda yang berbeda, sehingga tidak saling meniadakan pada satu diagram benda."},
+      {type:"concept", title:"Gaya berat dan gaya normal", body:"Gaya berat arahnya menuju pusat Bumi. Gaya normal adalah gaya kontak tegak lurus permukaan. Besar gaya normal tidak selalu sama dengan berat, misalnya pada lift yang dipercepat."},
+      {type:"formula", title:"Rumus gaya berat", formula:"w=mg", note:"w = berat (N); m = massa (kg); g = percepatan gravitasi (m/s²)."},
+      {type:"formula", title:"Gaya normal pada lift dipercepat ke atas", formula:"N=m(g+a)", note:"Berlaku jika percepatan lift ke atas. Jika percepatan ke bawah: N = m(g − a)."},
+      {type:"concept", title:"Gaya gesek", body:"Gaya gesek bekerja sejajar bidang sentuh dan melawan kecenderungan atau arah gerak relatif. Gaya gesek kinetik bekerja saat permukaan saling bergeser."},
+      {type:"formula", title:"Rumus gaya gesek kinetik", formula:"f_k=\\mu_k N", note:"μk = koefisien gesek kinetik; N = gaya normal (N)."},
+      {type:"formula", title:"Rumus tegangan tali pada sistem sederhana", formula:"\\sum F=ma", note:"Buat diagram gaya untuk setiap benda. Tegangan tali sama pada tali ideal dan katrol ideal; tentukan persamaan tiap benda sesuai arah positif."}
+    ]},
+    { category: "4. Momentum, Impuls & Tumbukan", points: [
+      {type:"concept", title:"Momentum", body:"Momentum adalah ukuran kuantitas gerak benda dan merupakan besaran vektor. Arahnya sama dengan arah kecepatan."},
+      {type:"formula", title:"Rumus mencari momentum", formula:"p=mv", note:"p = momentum (kg·m/s); m = massa (kg); v = kecepatan (m/s)."},
+      {type:"concept", title:"Impuls", body:"Impuls adalah hasil kali gaya dengan selang waktu bekerjanya gaya dan sama dengan perubahan momentum."},
+      {type:"formula", title:"Rumus impuls", formula:"I=F\\Delta t=\\Delta p", note:"I = impuls (N·s); F = gaya rata-rata (N); Δt = waktu kontak (s)."},
+      {type:"formula", title:"Rumus gaya rata-rata", formula:"F=\\frac{m(v_t-v_0)}{\\Delta t}", note:"Gunakan perubahan kecepatan bertanda sesuai arah gerak."},
+      {type:"concept", title:"Hukum kekekalan momentum", body:"Jika resultan gaya luar pada sistem dapat diabaikan, jumlah momentum sebelum tumbukan sama dengan jumlah momentum sesudah tumbukan."},
+      {type:"formula", title:"Rumus kekekalan momentum dua benda", formula:"m_1u_1+m_2u_2=m_1v_1+m_2v_2", note:"u = kecepatan sebelum tumbukan; v = kecepatan sesudah tumbukan. Tetapkan satu arah sebagai positif."},
+      {type:"concept", title:"Jenis tumbukan", body:"Lenting sempurna: energi kinetik total dan momentum kekal (e = 1). Lenting sebagian: momentum kekal, energi kinetik berkurang (0 < e < 1). Tidak lenting sama sekali: kedua benda menyatu setelah tumbukan (e = 0)."},
+      {type:"formula", title:"Rumus koefisien restitusi", formula:"e=\\frac{v_2-v_1}{u_1-u_2}", note:"Gunakan besar kecepatan relatif sesudah dan sebelum tumbukan dengan arah yang konsisten."},
+      {type:"formula", title:"Koefisien restitusi dari tinggi pantulan", formula:"e=\\sqrt{\\frac{h_{pantul}}{h_{jatuh}}}", note:"Berlaku untuk bola yang memantul vertikal pada permukaan diam."}
+    ]},
+    { category: "5. Dinamika Rotasi & Momen Inersia", points: [
+      {type:"concept", title:"Gerak rotasi", body:"Gerak rotasi adalah gerak benda mengelilingi suatu sumbu. Besaran yang digunakan antara lain sudut, kecepatan sudut, percepatan sudut, torsi, dan momen inersia."},
+      {type:"concept", title:"Momen gaya (torsi)", body:"Torsi menyatakan kemampuan gaya untuk memutar benda terhadap poros. Torsi dipengaruhi besar gaya, jarak titik kerja gaya dari poros, dan sudut antara gaya dengan lengan gaya."},
+      {type:"formula", title:"Rumus momen gaya", formula:"\\tau=rF\\sin\\theta", note:"τ = torsi (N·m); r = lengan gaya (m); F = gaya (N); θ = sudut antara r dan F."},
+      {type:"concept", title:"Momen inersia", body:"Momen inersia adalah ukuran kelembaman benda terhadap perubahan gerak rotasi. Bergantung pada massa dan sebaran massa terhadap sumbu putar. Massa yang lebih jauh dari sumbu memberi kontribusi lebih besar."},
+      {type:"formula", title:"Rumus umum momen inersia partikel", formula:"I=\\sum mr^2", note:"m = massa partikel; r = jarak tegak lurus partikel ke sumbu putar."},
+      {type:"formula", title:"Momen inersia silinder pejal pada sumbu pusat", formula:"I=\\frac{1}{2}MR^2", note:"M = massa silinder; R = jari-jari."},
+      {type:"formula", title:"Momen inersia bola pejal pada sumbu pusat", formula:"I=\\frac{2}{5}MR^2", note:"M = massa bola; R = jari-jari."},
+      {type:"formula", title:"Teorema sumbu sejajar", formula:"I=I_{cm}+Md^2", note:"Icm = momen inersia pada sumbu melalui pusat massa; d = jarak antarsumbu sejajar."},
+      {type:"formula", title:"Energi kinetik rotasi", formula:"E_{k(rot)}=\\frac{1}{2}I\\omega^2", note:"I = momen inersia; ω = kecepatan sudut (rad/s)."},
+      {type:"formula", title:"Momentum sudut", formula:"L=I\\omega", note:"L = momentum sudut; I = momen inersia; ω = kecepatan sudut. Jika torsi luar nol, momentum sudut kekal."}
+    ]},
+    { category: "6. Gravitasi Newton & Hukum Kepler", points: [
+      {type:"concept", title:"Hukum Gravitasi Newton", body:"Dua benda bermassa saling tarik-menarik. Besar gaya gravitasi sebanding dengan hasil kali massa dan berbanding terbalik dengan kuadrat jarak antara pusat kedua benda."},
+      {type:"formula", title:"Rumus gaya gravitasi", formula:"F=G\\frac{m_1m_2}{r^2}", note:"G = konstanta gravitasi; m1 dan m2 = massa (kg); r = jarak antarpusat (m)."},
+      {type:"formula", title:"Rumus percepatan gravitasi di permukaan planet", formula:"g=G\\frac{M}{R^2}", note:"M = massa planet; R = jari-jari planet."},
+      {type:"formula", title:"Rumus berat benda di planet", formula:"w=mg", note:"Gunakan nilai g planet tersebut, bukan otomatis g Bumi."},
+      {type:"concept", title:"Hukum Kepler I", body:"Planet bergerak mengelilingi Matahari pada orbit elips, dengan Matahari berada di salah satu titik fokus."},
+      {type:"concept", title:"Hukum Kepler II", body:"Garis penghubung planet dan Matahari menyapu luas yang sama dalam selang waktu yang sama. Planet bergerak lebih cepat ketika lebih dekat ke Matahari."},
+      {type:"concept", title:"Hukum Kepler III", body:"Kuadrat periode revolusi planet sebanding dengan pangkat tiga jarak rata-rata planet ke Matahari."},
+      {type:"formula", title:"Rumus Hukum III Kepler", formula:"\\frac{T_1^2}{T_2^2}=\\frac{r_1^3}{r_2^3}", note:"T = periode revolusi; r = jarak rata-rata planet ke Matahari. Berlaku untuk planet yang mengorbit benda pusat yang sama."}
+    ]}
+  ]
+};
+
+const FISIKA_QUESTIONS = [
+  {id:1,category:"Gerak Lurus",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Membedakan jarak dan perpindahan",stimulus:"Seorang siswa berjalan 8 m ke timur lalu 3 m ke barat.",question:"Jarak dan besar perpindahannya adalah...",options:[{key:"A",text:"11 m dan 5 m"},{key:"B",text:"5 m dan 11 m"},{key:"C",text:"8 m dan 3 m"},{key:"D",text:"11 m dan 11 m"}],answer:"A",explanation:"Jarak = 8 + 3 = 11 m. Perpindahan = 8 − 3 = 5 m ke timur."},
+  {id:2,category:"Gerak Lurus",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung kecepatan rata-rata dan arah",stimulus:"Seseorang berjalan 60 m ke utara lalu 20 m ke selatan selama 20 s.",question:"Kecepatan rata-rata orang tersebut adalah...",options:[{key:"A",text:"4 m/s ke utara"},{key:"B",text:"2 m/s ke utara"},{key:"C",text:"4 m/s ke selatan"},{key:"D",text:"2 m/s ke selatan"}],answer:"B",explanation:"Perpindahan = 60 − 20 = 40 m ke utara. v rata-rata = 40/20 = 2 m/s ke utara."},
+  {id:3,category:"GLBB",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung waktu pengereman",stimulus:"Sepeda motor melaju 20 m/s lalu direm dengan perlambatan 4 m/s² hingga berhenti.",question:"Waktu yang diperlukan hingga berhenti adalah...",options:[{key:"A",text:"4 s"},{key:"B",text:"5 s"},{key:"C",text:"6 s"},{key:"D",text:"8 s"}],answer:"B",explanation:"vt = v0 + at. 0 = 20 − 4t, sehingga t = 5 s."},
+  {id:4,category:"GLBB",type:"PG",level:"C4",kategori_kisi:"HOTS",indikator:"Menganalisis gerak susul GLB dan GLBB",stimulus:"Benda A bergerak GLB dengan kecepatan 4 m/s. Dua sekon kemudian benda B mulai dari titik yang sama dengan percepatan 2 m/s².",question:"Setelah B mulai bergerak, kapan B menyusul A?",options:[{key:"A",text:"2 s"},{key:"B",text:"4 s"},{key:"C",text:"5,46 s"},{key:"D",text:"8 s"}],answer:"C",explanation:"Saat t sekon setelah B mulai, posisi A = 4(t+2), posisi B = t². Persamaan t² = 4t+8 menghasilkan akar positif t = 2+2√3 ≈ 5,46 s."},
+  {id:5,category:"Gerak Lurus",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung jarak beberapa putaran",stimulus:"Pelari mengelilingi lintasan berbentuk lingkaran berjari-jari 35 m sebanyak 2 putaran. Gunakan π = 22/7.",question:"Jarak total yang ditempuh adalah...",options:[{key:"A",text:"110 m"},{key:"B",text:"220 m"},{key:"C",text:"440 m"},{key:"D",text:"770 m"}],answer:"C",explanation:"Keliling = 2πr = 2 × 22/7 × 35 = 220 m. Dua putaran = 440 m."},
+  {id:6,category:"Gerak Lurus",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Membandingkan percepatan",stimulus:"Benda P berubah dari 2 ke 10 m/s dalam 4 s; Q dari 0 ke 12 m/s dalam 6 s; R dari 5 ke 9 m/s dalam 2 s.",question:"Benda dengan percepatan terbesar adalah...",options:[{key:"A",text:"P"},{key:"B",text:"Q"},{key:"C",text:"R"},{key:"D",text:"P dan R"}],answer:"B",explanation:"aP=(10−2)/4=2; aQ=(15−0)/5=3; aR=(9−5)/2=2 m/s². Percepatan terbesar dimiliki Q."},
+  {id:7,category:"Gerak Lurus",type:"PG",level:"C4",kategori_kisi:"HOTS",indikator:"Menafsirkan grafik kecepatan-waktu",stimulus:"Benda bergerak dengan kecepatan tetap 6 m/s selama 5 s.",question:"Perpindahan benda selama interval tersebut adalah...",options:[{key:"A",text:"11 m"},{key:"B",text:"25 m"},{key:"C",text:"30 m"},{key:"D",text:"36 m"}],answer:"C",explanation:"Luas di bawah grafik v-t = v × t = 6 × 5 = 30 m."},
+  {id:8,category:"Gerak Jatuh Bebas",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Membandingkan kecepatan dua benda jatuh bebas",stimulus:"Dua benda dijatuhkan dari ketinggian 20 m dan 80 m. Hambatan udara diabaikan.",question:"Perbandingan kecepatan saat menyentuh tanah (benda pertama : kedua) adalah...",options:[{key:"A",text:"1 : 2"},{key:"B",text:"1 : 4"},{key:"C",text:"2 : 1"},{key:"D",text:"4 : 1"}],answer:"A",explanation:"v = √(2gh), sehingga perbandingan kecepatan = √20 : √80 = 1 : 2."},
+  {id:9,category:"Gerak Parabola",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung waktu gerak parabola",stimulus:"Bola ditendang dengan kecepatan awal 20 m/s pada sudut 30° dan kembali ke ketinggian semula. g = 10 m/s².",question:"Waktu total bola di udara adalah...",options:[{key:"A",text:"1 s"},{key:"B",text:"2 s"},{key:"C",text:"3 s"},{key:"D",text:"4 s"}],answer:"B",explanation:"t = 2v0 sinθ/g = 2×20×0,5/10 = 2 s."},
+  {id:10,category:"Hukum Newton",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menentukan gaya agar sistem seimbang",stimulus:"Tarik tambang seimbang. Dua gaya ke kanan masing-masing 100 N dan 80 N, sedangkan satu gaya ke kiri 120 N.",question:"Gaya tambahan ke kiri agar seimbang adalah...",options:[{key:"A",text:"40 N"},{key:"B",text:"50 N"},{key:"C",text:"60 N"},{key:"D",text:"80 N"}],answer:"C",explanation:"Total gaya kanan 180 N. Agar seimbang, total gaya kiri juga 180 N. Sudah ada 120 N, jadi gaya tambahan 60 N ke kiri."},
+  {id:11,category:"Hukum Newton",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menganalisis Hukum III Newton",stimulus:"Seorang perenang mendorong air ke belakang.",question:"Mengapa perenang bergerak maju?",options:[{key:"A",text:"Air tidak memberikan gaya pada perenang"},{key:"B",text:"Air memberikan gaya reaksi ke depan pada perenang"},{key:"C",text:"Gaya aksi lebih besar daripada reaksi"},{key:"D",text:"Gaya aksi dan reaksi bekerja pada benda yang sama"}],answer:"B",explanation:"Perenang mendorong air ke belakang; air memberikan gaya sama besar dan berlawanan arah pada perenang."},
+  {id:12,category:"Dinamika Partikel",type:"PG",level:"C4",kategori_kisi:"HOTS",indikator:"Menganalisis sistem benda terhubung",stimulus:"Balok di meja kasar dihubungkan tali melalui katrol dengan beban yang menggantung.",question:"Jika berat beban gantung lebih besar daripada gaya gesek maksimum dan sistem dilepas, maka...",options:[{key:"A",text:"Sistem tetap diam"},{key:"B",text:"Beban bergerak turun dan balok bergerak mendatar"},{key:"C",text:"Kedua benda bergerak ke atas"},{key:"D",text:"Tegangan tali pasti nol"}],answer:"B",explanation:"Gaya berat beban mengatasi gaya gesek sehingga sistem bergerak; kedua benda memiliki besar percepatan sama pada tali ideal."},
+  {id:13,category:"Gaya Normal",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung gaya normal pada lift",stimulus:"Siswa bermassa 50 kg berada dalam lift yang dipercepat ke atas 2 m/s². Gunakan g = 10 m/s².",question:"Gaya normal lantai lift pada siswa adalah...",options:[{key:"A",text:"400 N"},{key:"B",text:"500 N"},{key:"C",text:"600 N"},{key:"D",text:"700 N"}],answer:"C",explanation:"N = m(g+a) = 50(10+2) = 600 N."},
+  {id:14,category:"Dinamika Partikel",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung tegangan tali pada katrol",stimulus:"Dua massa 3 kg dan 2 kg tergantung pada katrol ideal (mesin Atwood). Gunakan g = 10 m/s².",question:"Besar tegangan tali adalah...",options:[{key:"A",text:"12 N"},{key:"B",text:"20 N"},{key:"C",text:"24 N"},{key:"D",text:"30 N"}],answer:"C",explanation:"a=(3−2)10/(3+2)=2 m/s². Untuk massa 3 kg: T=3(10−2)=24 N."},
+  {id:15,category:"Tumbukan",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menganalisis hukum kekekalan momentum dan restitusi",stimulus:"Dalam tumbukan dua benda pada sistem tertutup, gaya luar diabaikan.",question:"Pernyataan yang selalu benar untuk tumbukan tersebut adalah...",options:[{key:"A",text:"Energi kinetik selalu kekal"},{key:"B",text:"Momentum total kekal"},{key:"C",text:"Kedua benda selalu menyatu"},{key:"D",text:"Kecepatan kedua benda selalu tetap"}],answer:"B",explanation:"Momentum total kekal jika resultan impuls gaya luar pada sistem dapat diabaikan. Energi kinetik hanya kekal pada tumbukan lenting sempurna."},
+  {id:16,category:"Tumbukan",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Mengidentifikasi tumbukan tidak lenting sama sekali",stimulus:"Mobil boks dan sedan bertabrakan lalu bergerak bersama setelah tumbukan.",question:"Ciri tumbukan tersebut adalah...",options:[{key:"A",text:"Koefisien restitusi 1"},{key:"B",text:"Kedua benda memiliki kecepatan akhir sama"},{key:"C",text:"Energi kinetik total tetap"},{key:"D",text:"Momentum tidak kekal"}],answer:"B",explanation:"Pada tumbukan tidak lenting sama sekali, kedua benda menyatu atau bergerak bersama sehingga kecepatan akhirnya sama."},
+  {id:17,category:"Impuls dan Momentum",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung gaya dari perubahan momentum",stimulus:"Bola 0,2 kg berubah kecepatan dari 5 m/s menjadi 15 m/s dalam 0,1 s searah gerak.",question:"Gaya rata-rata yang bekerja pada bola adalah...",options:[{key:"A",text:"10 N"},{key:"B",text:"20 N"},{key:"C",text:"30 N"},{key:"D",text:"40 N"}],answer:"B",explanation:"F=mΔv/Δt = 0,2(15−5)/0,1 = 20 N."},
+  {id:18,category:"Dinamika Rotasi",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menganalisis konsep dinamika rotasi",stimulus:"Sebuah benda tegar dapat berotasi terhadap poros tetap.",question:"Pernyataan yang tepat tentang momen inersia adalah...",options:[{key:"A",text:"Tidak dipengaruhi distribusi massa"},{key:"B",text:"Semakin jauh massa dari poros, kontribusi momen inersia semakin besar"},{key:"C",text:"Selalu sama dengan massa"},{key:"D",text:"Tidak memiliki satuan"}],answer:"B",explanation:"Momen inersia bergantung pada massa dan kuadrat jarak massa terhadap sumbu putar."},
+  {id:19,category:"Dinamika Rotasi",type:"PG",level:"C4",kategori_kisi:"HOTS",indikator:"Membandingkan momen inersia silinder dan bola pejal",stimulus:"Silinder pejal dan bola pejal memiliki massa M dan jari-jari R sama, berputar pada sumbu pusat.",question:"Perbandingan I silinder : I bola adalah...",options:[{key:"A",text:"5 : 4"},{key:"B",text:"4 : 5"},{key:"C",text:"1 : 2"},{key:"D",text:"2 : 5"}],answer:"A",explanation:"I silinder=1/2 MR² dan I bola=2/5 MR². Perbandingan = 1/2 : 2/5 = 5 : 4."},
+  {id:20,category:"Hukum Newton",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menguraikan gaya tarik pada bidang datar",stimulus:"Balok 10 kg ditarik mendatar tanpa percepatan vertikal. Berat 100 N dan gaya normal 80 N. Gaya tarik membentuk sudut θ ke atas terhadap horizontal.",question:"Besar komponen vertikal gaya tarik adalah...",options:[{key:"A",text:"10 N"},{key:"B",text:"20 N"},{key:"C",text:"80 N"},{key:"D",text:"180 N"}],answer:"B",explanation:"Keseimbangan vertikal: N + F sinθ = w, maka komponen vertikal gaya = 100−80 = 20 N."},
+  {id:21,category:"Gaya Gesek",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menghitung percepatan pada bidang kasar",stimulus:"Balok 5 kg ditarik mendatar dengan gaya 30 N. Koefisien gesek kinetik 0,2 dan g=10 m/s².",question:"Percepatan balok adalah...",options:[{key:"A",text:"2 m/s²"},{key:"B",text:"4 m/s²"},{key:"C",text:"6 m/s²"},{key:"D",text:"8 m/s²"}],answer:"B",explanation:"N=mg=50 N; fk=0,2×50=10 N. Resultan=30−10=20 N, a=20/5=4 m/s²."},
+  {id:22,category:"Gaya Normal",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung gaya normal dalam lift",stimulus:"Siswa bermassa 40 kg berada dalam lift yang dipercepat ke atas 1,5 m/s². g=10 m/s².",question:"Gaya normal yang dialami siswa adalah...",options:[{key:"A",text:"340 N"},{key:"B",text:"400 N"},{key:"C",text:"460 N"},{key:"D",text:"500 N"}],answer:"C",explanation:"N=m(g+a)=40(10+1,5)=460 N."},
+  {id:23,category:"Momentum",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menentukan kecepatan akhir dari perubahan momentum",stimulus:"Benda bermassa 2 kg memiliki kecepatan awal 3 m/s. Momentumnya bertambah 8 kg m/s searah gerak.",question:"Kecepatan akhirnya adalah...",options:[{key:"A",text:"5 m/s"},{key:"B",text:"7 m/s"},{key:"C",text:"8 m/s"},{key:"D",text:"11 m/s"}],answer:"B",explanation:"Momentum awal=2×3=6. Momentum akhir=6+8=14. v akhir=14/2=7 m/s."},
+  {id:24,category:"Impuls dan Momentum",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung gaya rata-rata dari impuls",stimulus:"Bola bermassa 0,5 kg berubah kecepatan dari 2 m/s menjadi 10 m/s dalam 0,2 s.",question:"Gaya rata-rata yang bekerja adalah...",options:[{key:"A",text:"10 N"},{key:"B",text:"15 N"},{key:"C",text:"20 N"},{key:"D",text:"25 N"}],answer:"C",explanation:"F=mΔv/Δt=0,5(8)/0,2=20 N."},
+  {id:25,category:"Jenis Tumbukan",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Mengidentifikasi tumbukan setelah benda menyatu",stimulus:"Dua benda bertumbukan kemudian menempel dan bergerak bersama.",question:"Jenis tumbukan yang terjadi adalah...",options:[{key:"A",text:"Lenting sempurna"},{key:"B",text:"Lenting sebagian"},{key:"C",text:"Tidak lenting sama sekali"},{key:"D",text:"Tidak terjadi tumbukan"}],answer:"C",explanation:"Benda menyatu setelah tumbukan merupakan ciri tumbukan tidak lenting sama sekali, dengan e=0."},
+  {id:26,category:"Tumbukan",type:"PG",level:"C4",kategori_kisi:"HOTS",indikator:"Menghitung kecepatan setelah tumbukan tidak lenting sama sekali",stimulus:"Benda 2 kg bergerak ke kanan 4 m/s menumbuk benda 2 kg yang diam. Keduanya menyatu.",question:"Kecepatan gabungan setelah tumbukan adalah...",options:[{key:"A",text:"1 m/s ke kanan"},{key:"B",text:"2 m/s ke kanan"},{key:"C",text:"4 m/s ke kanan"},{key:"D",text:"8 m/s ke kanan"}],answer:"B",explanation:"v=(2×4+2×0)/(2+2)=2 m/s ke kanan."},
+  {id:27,category:"Koefisien Restitusi",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menghitung koefisien restitusi dari tinggi pantulan",stimulus:"Bola dijatuhkan dari ketinggian 5 m dan memantul hingga 1,25 m.",question:"Koefisien restitusi bola adalah...",options:[{key:"A",text:"0,25"},{key:"B",text:"0,5"},{key:"C",text:"0,75"},{key:"D",text:"1"}],answer:"B",explanation:"e=√(h pantul/h jatuh)=√(1,25/5)=√0,25=0,5."},
+  {id:28,category:"Gravitasi Newton",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menganalisis pengaruh massa dan jarak terhadap gravitasi",stimulus:"Massa salah satu benda dibuat 2 kali, sedangkan jarak antarpusat kedua benda dibuat 2 kali.",question:"Gaya gravitasi baru dibanding semula menjadi...",options:[{key:"A",text:"1/4 kali"},{key:"B",text:"1/2 kali"},{key:"C",text:"2 kali"},{key:"D",text:"4 kali"}],answer:"B",explanation:"F sebanding m/r². Perubahan = 2/(2²)=1/2 kali."},
+  {id:29,category:"Hukum Kepler",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menganalisis kecepatan planet pada orbit",stimulus:"Sebuah planet bergerak pada orbit elips mengelilingi Matahari.",question:"Menurut Hukum Kepler II, planet bergerak paling cepat ketika...",options:[{key:"A",text:"Paling jauh dari Matahari"},{key:"B",text:"Paling dekat dari Matahari"},{key:"C",text:"Berada di titik mana pun dengan kecepatan tetap"},{key:"D",text:"Tidak dipengaruhi jarak"}],answer:"B",explanation:"Planet menyapu luas yang sama dalam waktu sama; ketika dekat Matahari, kecepatannya lebih besar."},
+  {id:30,category:"Gravitasi Planet",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menghitung berat benda pada planet lain",stimulus:"Sebuah planet memiliki massa 2 kali massa Bumi dan jari-jari 2 kali jari-jari Bumi.",question:"Berat benda di permukaan planet dibanding beratnya di Bumi adalah...",options:[{key:"A",text:"1/2 kali"},{key:"B",text:"1 kali"},{key:"C",text:"2 kali"},{key:"D",text:"4 kali"}],answer:"A",explanation:"g planet/g Bumi = (2)/(2²)=1/2. Berat juga menjadi setengah."},
+  {id:31,category:"Hukum III Kepler",type:"PG",level:"C3",kategori_kisi:"Sedang",indikator:"Menggunakan Hukum III Kepler",stimulus:"Planet A berjarak 1 satuan astronomi dan periodenya 1 tahun. Planet B berjarak 4 satuan astronomi dari Matahari.",question:"Periode revolusi planet B adalah...",options:[{key:"A",text:"2 tahun"},{key:"B",text:"4 tahun"},{key:"C",text:"8 tahun"},{key:"D",text:"16 tahun"}],answer:"C",explanation:"T² ∝ r³, sehingga T=√(4³)=√64=8 tahun."},
+  {id:32,category:"Momen Inersia",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Mengidentifikasi faktor momen inersia",stimulus:"Dua sistem memiliki bentuk berbeda tetapi massa total sama.",question:"Faktor yang menentukan momen inersia adalah...",options:[{key:"A",text:"Massa dan distribusinya terhadap sumbu"},{key:"B",text:"Warna benda"},{key:"C",text:"Suhu ruangan saja"},{key:"D",text:"Kecepatan translasi saja"}],answer:"A",explanation:"Momen inersia ditentukan massa dan kuadrat jarak tiap bagian massa terhadap sumbu putar."},
+  {id:33,category:"Momen Gaya",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menganalisis pengaruh sudut gaya pada torsi",stimulus:"Gaya sama diberikan pada kunci pas dengan panjang lengan gaya tetap.",question:"Torsi terbesar diperoleh ketika gaya membentuk sudut ... terhadap lengan gaya.",options:[{key:"A",text:"0°"},{key:"B",text:"30°"},{key:"C",text:"60°"},{key:"D",text:"90°"}],answer:"D",explanation:"τ=rF sinθ. Nilai sinθ maksimum 1 saat θ=90°."},
+  {id:34,category:"Teorema Sumbu Sejajar",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menerapkan teorema sumbu sejajar",stimulus:"Sumbu putar baru sejajar dengan sumbu melalui pusat massa dan berjarak d.",question:"Momen inersia terhadap sumbu baru adalah...",options:[{key:"A",text:"I=Icm−Md²"},{key:"B",text:"I=Icm+Md²"},{key:"C",text:"I=Md"},{key:"D",text:"I=Icm/Md²"}],answer:"B",explanation:"Teorema sumbu sejajar menyatakan I=Icm+Md²."},
+  {id:35,category:"Momentum Sudut",type:"PG",level:"C4",kategori_kisi:"Sedang",indikator:"Menerapkan kekekalan momentum sudut",stimulus:"Penari berputar lalu menarik kedua tangannya mendekati tubuh. Torsi eksternal diabaikan.",question:"Apa yang terjadi pada kecepatan sudut penari?",options:[{key:"A",text:"Berkurang karena momen inersia berkurang"},{key:"B",text:"Bertambah karena momentum sudut tetap"},{key:"C",text:"Tetap karena massa tetap"},{key:"D",text:"Menjadi nol"}],answer:"B",explanation:"L=Iω tetap. Saat tangan ditarik, I berkurang sehingga ω bertambah."}
+];
+
+
 const SUBJECTS_CONFIG = {
   INDO: {
     accent: "#4f46e5",
@@ -11615,6 +11757,17 @@ const SUBJECTS_CONFIG = {
     summaryData: MTKW_SUMMARY,
     questionsData: MTKW_QUESTIONS,
     categories: ["Barisan & Deret", "Matematika Keuangan", "Transformasi Fungsi"]
+  },
+  FISIKA: {
+    accent: "#0f766e",
+    code: "FIS",
+    name: "Fisika Kelas XI",
+    icon: "⚛️",
+    badgeBg: "linear-gradient(135deg, #0f766e, #14b8a6)",
+    desc: "35 Soal • Gerak, Hukum Newton, Momentum, Rotasi, & Gravitasi",
+    summaryData: FISIKA_SUMMARY,
+    questionsData: FISIKA_QUESTIONS,
+    categories: ["Gerak Lurus", "GLBB", "Gerak Jatuh Bebas", "Gerak Parabola", "Hukum Newton", "Dinamika Partikel", "Gaya Gesek", "Gaya Normal", "Tumbukan", "Impuls dan Momentum", "Dinamika Rotasi", "Gravitasi Newton", "Hukum Kepler", "Momen Inersia", "Momen Gaya", "Momentum Sudut"]
   },
   PANCASILA: {
     accent: "#dc2626",
